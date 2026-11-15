@@ -1,18 +1,17 @@
 # Tree amplituhedron positive geometry exploration
 
-The exploration began on 2026-11-15 after a full reading of [ENTRY.md](../ENTRY.md), the [input provenance](../input/README.md), and the [specified proposition](../input/06-tree-amplituhedron-positive-geometry.md). **The current derivation proves the full positive-geometry statement for $(k,n)=(2,7)$, for every positive external matrix; independent review is pending. The general proposition remains unresolved.** Three exploration batches have also produced incidence reductions, uniform geometry through codimension two, an exact rank-two catalog, and structural results on corank-one images. No novelty or priority claim is made.
+The exploration began on 2026-11-15 after a full reading of [ENTRY.md](../ENTRY.md), the [input provenance](../input/README.md), and the [specified proposition](../input/06-tree-amplituhedron-positive-geometry.md). **The current derivation proves the full specified statement for $k=2$ and every $n\geq6$, with the required Zariski-generic positive-data quantifier; independent review is pending. It also proves the stronger all-positive statement for $n=6,7,8$. The universal proposition remains unresolved for higher rank.** Four exploration batches have also produced incidence reductions, a facet-to-ambient extension theorem, and corank-one image results. No novelty or priority claim is made.
 
-## Resolved parameter pair
+## Resolved rank
 
-The [seven-point theorem](seven-point-theorem.md) assembles a proof for $(2,7)$ with the following ingredients:
+The [rank-two theorem](rank-two-theorem.md) assembles the proof for all $n\geq6$:
 
-* An explicit six-term rational eight-form with exactly fourteen physical simple poles; all eight spurious factors cancel.
-* Cyclic invariance, including the target Jacobian.
-* Full positive geometry and matching canonical residues for the seven separated-pair facets, using ambient isomorphisms from loop-containing positroid regions.
-* A complete compactification and recursive induction for the seven consecutive-four facets. Their smaller interval boundaries, loop faces, and auxiliary product images are all accounted for, with no additional divisorial poles and unit residue normalization.
-* Nonvanishing and uniqueness on the Grassmannian.
+* Every cyclic-interval incidence region with interval size at most four is a positive geometry for every positive external matrix and every $n$. The proof includes its closure, all first boundaries, and unit residues.
+* A physical facet is the regularized union of at most two such interval phases on selected external configurations.
+* Generic strict gluing follows by decreasing the supported interval size. Horizontal boundary varieties from different phases are generically distinct; shared vertical boundaries are smaller unions with nonzero canonical forms. A finite exceptional-locus construction supplies one nonempty real Zariski-open set.
+* Canonical facet forms glue by oriented residue balance and lift uniquely through the boundary dualizing sheaf. This proves ambient existence and all recursive axioms without requiring an explicit general numerator.
 
-The proof includes closed boundary pairs and all recursive residues, rather than just a dense polytope fibration. The previously known elementary families $k=1$ and $n=k+4$ remain established inputs. No claim here resolves other parameter pairs.
+The [seven-point theorem](seven-point-theorem.md) additionally gives an explicit six-term eight-form and exact denominator calculations. The [eight-point facet proof](../work/eight-point-facet.md) removes the generic restriction in the new two-phase case at $n=8$. The previously known elementary families $k=1$ and $n=k+4$ remain established inputs. No claim here resolves the higher-rank nontrivial range.
 
 ## Strongest partial result
 
@@ -105,23 +104,31 @@ In the concrete $(2,7)$ separated-support intersection, the raw set $B(\mathbb R
 
 For arbitrary corank-one $n=k+5$, [the image-structure argument](../work/global-obstruction.md) proves stable rationality of positroid image closures, degree one for generically finite projections, and normality and rational singularities on the maximal coefficient-rank locus. Every positive target point has a fiber vertex giving a local isomorphism from a positroid image chart. These charts can have different dimensions and are not automatically the recursively prescribed boundary pairs.
 
+The [rank-three fiber argument](../work/rank-three-fiber.md) now proves constant fiber dimension on every positive positroid cell for $(k,n)=(3,8)$. Each cell image is smooth and contractible. The proof uses a complete rank-three case split, not a finite catalog test. This removes interior fiber-rank jumping as an obstruction in that case, but does not identify the frontier or the recursively regularized boundary pairs.
+
+## Facet extension
+
+The [extension theorem](../work/facet-extension.md) proves that, for tree amplituhedra, full positive geometry of every actual oriented facet pair is sufficient for the full ambient statement. Normal Schubert facets and generic transversality of their pair intersections provide the local setting. The oriented boundary-of-boundary identity, together with signed canonical-form additivity, balances the further residues. An explicit local logarithmic construction glues the forms in $\omega_D$, and $H^0(X,K_X)=H^1(X,K_X)=0$ supplies the unique lift.
+
+The hypothesis requires the full facet recursion and the induced orientations. It does not infer positivity from unoriented regions or from a top-level residue formula alone.
+
 ## Current obstruction
 
 The recent $m=2$ proof removes residual strata and uses a recursive Hodge criterion, with unirational face varieties and rational singularities. Its target positroid stratification does not transfer directly to the separated-pair equations for $m=4$. The version-locked author source is retained and its metadata corrected in the input record.
 
-The main unresolved requirement is a description of actual recursive boundary pairs that is closed under taking their Euclidean boundaries. The hidden-boundary example rules out closure using only the original physical vanishing sets. Two-divisor components and consecutive interval rank flags are now accessible, but deeper component intersections and noninterval incidence configurations still need control.
+For higher rank, the main unresolved requirement is positive geometry of the actual oriented facet pairs, with a boundary description closed under taking their Euclidean boundaries. The hidden-boundary example rules out closure using only the original physical vanishing sets. The noninterval rank counterexample also prevents a universal basis-only description. The extension theorem removes a separate ambient-form existence obligation once those facet questions are settled.
 
 Corank-one positive fibers are convex polytopes, yet coverage by images of loop-containing source cells fails even near a smooth physical facet. The [consecutive-four construction](../work/consecutive-facet.md) gives a dense chart over a positive three-simplex with fiber $\mathcal A_{n-1,k-1,4}$ and positive quotient data. Its full compactification is now proved for $(2,7)$ in [the closure argument](../work/consecutive-facet-closure.md). A rank-three counterexample still prevents unqualified extension of the source-coordinate reduction through higher-rank singular incidence.
 
-For rank two at larger $n$, [the two-phase decomposition](../work/rank-two-facet-decomposition.md) reduces a generic separated-pair facet to consecutive-four facets on smaller configurations. At eight points a symmetric facet already combines two known positive-Grassmannian regions; their recursive oriented gluing is a concrete next question. Normality, boundary closure, residue compatibility, nonvanishing, and unit normalization outside the established cases remain unresolved.
+For rank two, the previously open larger-$n$ gluing is now proved in [the strict gluing theorem](../work/rank-two-gluing.md), using [the real-interior lemma](../work/interval-union-interior.md) at singular as well as smooth contacts. The generic restriction excludes coincident horizontal boundary varieties from different phases. Resolving exceptional positive rank-two data would be stronger than the specified proposition and is not the current priority.
 
 ## Next investigation
 
-Continue from the $(2,7)$ proof and the uniform incidence results; do not rerun the unchanged proof calculations as a substitute for new progress.
+Continue toward the higher-rank part of the universal proposition; do not rerun unchanged lower-rank proofs as a substitute for new progress.
 
-1. Analyze oriented gluing for the two phases of the eight-point facet with support $\{1,2,5,6\}$, including their lower-dimensional contacts.
-2. Extend the consecutive-interval induction for rank two to larger $n$. Horizontal fiber facets involve at most eight external labels, suggesting a finite extension of the auxiliary product-image argument.
-3. For higher $k$, study the corank-one interval-span fiber test and the rank-drop locus, while retaining parent-specific boundary regularization.
-4. Seek a uniform boundary and residue theorem, or a genuine recursive counterexample; the seven-point theorem does not decide the universal proposition.
+1. Study the complete consecutive-four facet closure for $(k,n)=(3,8)$. Its dense lower-rank fiber is the now established all-positive $(2,7)$ amplituhedron.
+2. Determine the rank-three separated-pair facet decomposition, including possible rank allocations across the two gaps and induced orientations.
+3. Use the constant-rank image theorem to organize the actual boundary regions, without assuming that smooth contractible cell images form a frontier stratification.
+4. Extend the facet construction or find a genuine recursive obstruction for higher $k$ and larger external corank. The rank-two theorem does not decide the universal proposition.
 
 Keep the general proof route open: a uniform description of these boundary varieties, together with a compatible dualizing section or the residual-deletion criterion, could avoid an exhaustive enumeration. The next batch should develop that description rather than rerun the unchanged catalog or recheck the established partial lemmas.

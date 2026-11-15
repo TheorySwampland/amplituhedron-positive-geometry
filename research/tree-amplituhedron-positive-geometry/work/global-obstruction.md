@@ -155,7 +155,7 @@ Intervals with full possible rank impose no condition. It is enough to use a def
 
 Equation (9) gives a focused test for the unresolved locus: find a fixed positive positroid cell on which the dimension of this intersection of interval column spans increases, or prove that it is constant. The ranks of the individual spans are fixed by the source matroid; the dimension of a multiple intersection is not automatically determined by those individual ranks. Positivity may impose further restrictions, but none is asserted here.
 
-For rank two, the only nontrivial proper column spans are parallel-class lines. Distinct such lines have zero intersection, while a single line gives a one-dimensional fiber direction. Thus the fiber direction is constant on every rank-two positive positroid cell. This helps explain the tractability of the earlier \(k=2,n=7\) catalog; it is not a proof of the higher-rank statement.
+For rank two, the only nontrivial proper column spans are parallel-class lines. Distinct such lines have zero intersection, while a single line gives a one-dimensional fiber direction. Thus the fiber direction is constant on every rank-two positive positroid cell. The subsequent [rank-three argument](rank-three-fiber.md) proves constancy also for every positive rank-three positroid cell, with the corank-one application $(k,n)=(3,8)$. An interior rank-jump search based on (9) must therefore start at $k\geq4$.
 
 ## A vertex image chart through every positive point
 

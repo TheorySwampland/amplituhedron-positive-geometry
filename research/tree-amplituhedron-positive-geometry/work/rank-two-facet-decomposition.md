@@ -95,4 +95,4 @@ Their closed line regions can meet only when one complete adjacent pair of coeff
 
 This observation does not finish recursive positive geometry. Their induced lower boundary pairs can have the same complex closure, and their orientations and canonical forms must be combined according to the boundary definition. A union of positive geometries only guarantees the appropriate pseudo-positive statement without further control of null components and recursive residues.
 
-The first useful gluing target is the symmetric $n=8$ facet with support $\{1,2,5,6\}$. Both phases are already known positive-Grassmannian images. Its codimension-two contacts isolate the remaining orientation and residue question without requiring a new generic facet parametrization.
+The symmetric $n=8$ facet with support $\{1,2,5,6\}$ isolates the orientation and residue question using two known positive-Grassmannian images. The subsequent [eight-point proof](eight-point-facet.md) resolves that case for every positive external matrix, and [the generic strict gluing theorem](rank-two-gluing.md) resolves all larger rank-two facets on a common nonempty Zariski-open set.
