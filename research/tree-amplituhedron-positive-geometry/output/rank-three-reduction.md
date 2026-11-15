@@ -2,6 +2,8 @@
 
 The full $(k,n)=(3,8)$ positive-geometry statement remains unresolved. This batch proves one of its three facet classes, controls the vertical behavior of a rational consecutive-facet form, and reduces the remaining first-boundary problem to explicit finite families. **The new deductions await independent review.** The established rank-two theorem is unchanged.
 
+The subsequent [closure checkpoint](rank-three-closure.md) strengthens this reduction: it proves the birational rank-three frontier theorem, reduces the U recursion to image normality, and corrects a missing cyclic case in the shorter-interval H list. The present report retains the preceding facet construction and should be read with that update.
+
 ## Facet classification
 
 For every positive $8\times7$ external matrix, the actual regularized eleven-dimensional facet has one full-dimensional source phase:
@@ -30,7 +32,7 @@ There are eighteen first-boundary components: four vertical and fourteen horizon
 
 The other horizontal components fall into two families:
 
-* **Height family H.** Seven components organize into four largest endpoint-block types. Their base is a six-dimensional rank-two positroid geometry on $5,6,7$, or $8$ supporting labels, with endpoint parallel blocks of size $1,2,3$, or $4$. Each dense residual fiber is a cyclic four-polytope on six explicitly constructed height rays. Positivity of every ordered five-minor is proved, with an exact symbolic certificate. The shorter-interval induction requires the finite asymmetric versions listed in the interval note.
+* **Height family H.** Seven components organize into four largest endpoint-block types. Their base is a six-dimensional rank-two positroid geometry on $5,6,7$, or $8$ supporting labels, with endpoint parallel blocks of size $1,2,3$, or $4$. Each dense residual fiber is a cyclic four-polytope on six explicitly constructed height rays. Positivity of every ordered five-minor is proved, with an exact symbolic certificate. The shorter-interval induction also requires cyclic base classes beyond the initially proposed asymmetric endpoint list; the correction is preserved in the interval note.
 * **Parallel-pair family U.** Three representatives have parent parallel pairs $(12,56)$, $(23,67)$, or $(34,78)$, together with exterior rank at most two. They are the shared horizontal regions between consecutive and balanced facets.
 
 Their ambient ten-dimensional varieties are normal Schubert or two-divisor varieties. Their full real boundary closures and recursive residues have not been proved. A positive base and positive dense fiber alone do not supply that conclusion.

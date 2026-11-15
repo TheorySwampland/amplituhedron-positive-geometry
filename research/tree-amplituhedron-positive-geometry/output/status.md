@@ -1,6 +1,6 @@
 # Tree amplituhedron positive geometry exploration
 
-The exploration began on 2026-11-15 after a full reading of [ENTRY.md](../ENTRY.md), the [input provenance](../input/README.md), and the [specified proposition](../input/06-tree-amplituhedron-positive-geometry.md). **The current derivation proves the full specified statement for $k=2$ and every $n\geq6$, with the required Zariski-generic positive-data quantifier; independent review is pending. It also proves the stronger all-positive statement for $n=6,7,8$. The universal proposition remains unresolved for higher rank.** Five exploration batches now include a complete rank-three short-gap facet and a finite reduction of the remaining $(3,8)$ facet boundaries. No novelty or priority claim is made.
+The exploration began on 2026-11-15 after a full reading of [ENTRY.md](../ENTRY.md), the [input provenance](../input/README.md), and the [specified proposition](../input/06-tree-amplituhedron-positive-geometry.md). **The current derivation proves the full specified statement for $k=2$ and every $n\geq6$, with the required Zariski-generic positive-data quantifier; independent review is pending. It also proves the stronger all-positive statement for $n=6,7,8$. The universal proposition remains unresolved for higher rank.** Six exploration batches now include a complete rank-three short-gap facet, a frontier theorem for every birational $(3,8)$ positroid image, and a reduction of its recursive positive geometry to image normality. No novelty or priority claim is made.
 
 ## Resolved rank
 
@@ -29,7 +29,7 @@ More than $k$ pairwise disjoint supports therefore have no common zero in the am
 
 ## Rank-three boundary reduction
 
-The [rank-three checkpoint](rank-three-reduction.md) records the current $(3,8)$ state. Each of its three facet types has one full-dimensional source phase:
+The [facet reduction](rank-three-reduction.md) and the newer [closure checkpoint](rank-three-closure.md) record the current $(3,8)$ state. Each of its three facet types has one full-dimensional source phase:
 
 | Support | Source description | Current result |
 | --- | --- | --- |
@@ -43,7 +43,15 @@ The [exact facet catalog](../work/rank-three-facet-catalog.md) enumerates all 26
 
 The [adjacent-row collision calculation](../work/rank-two-collision.md) proves that the lower seven-point canonical form tends to the normalized positive-Grassmannian form without a collision pole. Combined with the single-cofactor limit in [the rank-three interval reduction](../work/rank-three-interval.md), it settles vertical pole control of the consecutive-facet candidate.
 
-The remaining horizontal regions are the H endpoint-block height families and the U parallel-pair families. Their dense fibers and ambient varieties are controlled; the full base degeneration and boundary recursion are not. The six balanced horizontal boundaries are the same U-type regions encountered from consecutive facets, so a proof cannot use the two unfinished facet theorems circularly.
+The remaining horizontal regions are the H height families and the U parallel-pair families. The U frontier and recursive region matching are now proved; their remaining obligations are normality of intermediate image varieties. The [closure catalog](../work/rank-three-closure-catalog.md) organizes that finite algebraic problem. The [three-block theorem](../work/rank-three-block-image.md) supplies full positive geometry for its entire bottom family, including nonconsecutive blocks.
+
+The [disjoint-product theorem](../work/disjoint-product-theorem.md) proves a further full family: a rank-two positroid on a cyclic block of three through six labels, together with a positive line on the complementary block. It includes all base positroid faces. The [four-block theorem](../work/rank-three-four-block.md) establishes normality for every uniform four-direction source, and all nine-dimensional U boundary varieties are now normal. The closure catalog distinguishes completed recursive pairs from normal higher nodes whose children remain open.
+
+Of the U recursion's 87 marked-symmetry classes, 66 now have normal images and 56 have full positive-geometry proofs. The remaining 21 normality models have dimension seven or eight and fall into four explicit connected source configurations. These are source-class counts, not distinct target-face counts.
+
+For H₁, the [height-closure calculation](../work/rank-three-height-closure.md) identifies all fourteen first boundaries and their nonzero generic residues. Seven loop-containing horizontal pairs are known; five vertical total families and two nonloop product pairs remain. The shorter-interval H list in the preceding batch omitted a cyclic antiparallel base class. That claim is explicitly corrected in the interval note; the four symmetric q=4 types remain valid. The [unit source-form calculation](../work/rank-three-height-form.md) supplies the height candidate's exact normalization and its expression as three birational positroid forms.
+
+The six balanced horizontal boundaries are the same U-type regions encountered from consecutive facets. Their proof remains independent of the two unfinished facet theorems, avoiding circular use of either one.
 
 ## Incidence and rationality
 
@@ -122,11 +130,13 @@ The [noninterval calculation](../work/noninterval-incidence.md) proves that a fi
 
 In the concrete $(2,7)$ separated-support intersection, the raw set $B(\mathbb R)\cap\mathcal A$ contains a four-dimensional appendage outside its closed positive-Grassmannian region. The [parent-pair calculation](../work/boundary-regularization.md) proves that the genuine recursive boundary region is the regularized positive Grassmannian; the appendage is not part of that pair. A nonface complex component can therefore meet the positive region. The rule of deleting every nonface intersection component, used as an assumption in the earlier conditional Hodge reduction, fails in this example.
 
-For arbitrary corank-one $n=k+5$, [the image-structure argument](../work/global-obstruction.md) proves stable rationality of positroid image closures, degree one for generically finite projections, and normality and rational singularities on the maximal coefficient-rank locus. Every positive target point has a fiber vertex giving a local isomorphism from a positroid image chart. These charts can have different dimensions and are not automatically the recursively prescribed boundary pairs.
+For arbitrary corank-one projection, the new [completed-graph theorem](../work/corank-one-normality-route.md) proves that the full graph is normal with rational singularities and has projective-linear fibers. Every image satisfies $R_1$, including along divisors missed by the original affine projection domain. Fiber vertices give a finite cover by birational descendant images; irreducibility shows that one such descendant has the whole complex image. Thus all these image varieties are rational, strengthening the previous stable-rationality result. These covering charts can have different dimensions and are not automatically the recursively prescribed boundary pairs.
 
-The [rank-three fiber argument](../work/rank-three-fiber.md) now proves constant fiber dimension on every positive positroid cell for $(k,n)=(3,8)$. Each cell image is smooth and contractible. The proof uses a complete rank-three case split, not a finite catalog test. This removes interior fiber-rank jumping as an obstruction in that case, but does not identify the frontier or the recursively regularized boundary pairs.
+The [rank-three fiber argument](../work/rank-three-fiber.md) proves constant fiber dimension on every positive positroid cell for $(k,n)=(3,8)$. Combined with $R_1$, the closed-ball source topology, and compact convex fibers, the [Vietoris–Begle argument](../work/rank-three-u-closure.md) now identifies the actual interior of every positroid closure image with the image of its open cell. For birational projections, its actual first boundary pairs are exactly the dimension-preserving source-facet images, recursively. That boundary recursion is not extended to maps with positive-dimensional generic fibers, and no global disjoint stratification by all positroid images is asserted.
 
-The [normality investigation](../work/projected-image-normality.md) gives explicit counterexamples to inferring global image normality from a normal affine-linear source, or even from a smooth proper source with reduced projective-space fibers. The relevant sufficient replacements require image depth conditions, regular local sections, or specific sheaf and formal-neighborhood identities. No general normality descent is assumed in the rank-three reduction.
+The completed-graph note also proves $H^0(W,\omega_W)=0$ for every normal positive-dimensional corank-one positroid image. Formal fiber-layer vanishing and Leray give this without requiring image rational singularities. Hence normality of the image closures along noncollapsed source-facet chains is sufficient for full positive geometry of every birational $(3,8)$ image. Since $R_1$ is already known, the remaining condition is $S_2$.
+
+The [normality investigation](../work/projected-image-normality.md) gives explicit counterexamples to inferring global image normality from a normal affine-linear source, or even from a smooth proper source with reduced projective-space fibers. The stronger [projected-Veronese example](../work/linear-incidence-normality.md) also has a globally prime homogeneous linear-incidence ideal. These shortcuts remain invalid. A new complete-intersection criterion proves normality and rational singularities when the source is cut out by the expected number of nonbasis Plücker hyperplanes; general sources require further structure.
 
 ## Facet extension
 
@@ -148,9 +158,9 @@ For rank two, the previously open larger-$n$ gluing is now proved in [the strict
 
 Continue toward the higher-rank part of the universal proposition; do not rerun unchanged lower-rank proofs as a substitute for new progress.
 
-1. Prove the closed H height-family recursion, starting with its six-dimensional base $\operatorname{Gr}_{\geq0}(2,5)$. Handle adjacent parallelism and loop degenerations of that base, not only its open convex-height cone.
-2. Prove the U parallel-pair boundary families independently. Use the finite core catalog to organize their first boundaries; do not assume the balanced facet's positivity to prove a boundary needed for that same facet.
-3. Identify the H and U canonical forms with the candidate residues with unit normalization. These results would complete the $(3,8)$ facet proof and permit ambient extension.
-4. Develop the positroid-specific normality or formal-neighborhood mechanism, or find a genuine recursive obstruction for higher rank. The general proposition remains active.
+1. Prove normality for the remaining U descendant image models in the closure catalog. Common-basis positroid, determinantal, and quiver descriptions can supply $S_2$; the real frontier, pole control, and uniqueness are already available.
+2. Complete the seven unresolved H₁ first-boundary pairs and the corrected cyclic height class, then extend the closed family to the other H types. The new unit forms and residue limits should be used rather than rederived.
+3. Assemble H and U into the $(3,8)$ consecutive and balanced facets, then use the established facet-extension theorem. Normality of a higher-dimensional node alone does not prove positive geometry until its required descendants are covered.
+4. Develop a uniform positroid-specific $S_2$ mechanism or an actual higher-rank obstruction. The general proposition remains active.
 
 Keep the general proof route open: a uniform description of these boundary varieties, together with a compatible dualizing section or the residual-deletion criterion, could avoid an exhaustive enumeration. The next batch should develop that description rather than rerun the unchanged catalog or recheck the established partial lemmas.
