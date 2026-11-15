@@ -1,6 +1,6 @@
 # Tree amplituhedron positive geometry exploration
 
-The exploration began on 2026-11-15 after a full reading of [ENTRY.md](../ENTRY.md), the [input provenance](../input/README.md), and the [specified proposition](../input/06-tree-amplituhedron-positive-geometry.md). **The current derivation proves the full specified statement for $k=2$ and every $n\geq6$, with the required Zariski-generic positive-data quantifier; independent review is pending. It also proves the stronger all-positive statement for $n=6,7,8$. The universal proposition remains unresolved for higher rank.** Four exploration batches have also produced incidence reductions, a facet-to-ambient extension theorem, and corank-one image results. No novelty or priority claim is made.
+The exploration began on 2026-11-15 after a full reading of [ENTRY.md](../ENTRY.md), the [input provenance](../input/README.md), and the [specified proposition](../input/06-tree-amplituhedron-positive-geometry.md). **The current derivation proves the full specified statement for $k=2$ and every $n\geq6$, with the required Zariski-generic positive-data quantifier; independent review is pending. It also proves the stronger all-positive statement for $n=6,7,8$. The universal proposition remains unresolved for higher rank.** Five exploration batches now include a complete rank-three short-gap facet and a finite reduction of the remaining $(3,8)$ facet boundaries. No novelty or priority claim is made.
 
 ## Resolved rank
 
@@ -26,6 +26,24 @@ Let $Z$ have positive ordered maximal minors and let $\mathcal F$ be a finite fa
 This follows from the sign-definite Cauchy–Binet expansion of each physical bracket. For necessity, any nonzero source Plücker basis meets every support. For sufficiency, the coordinate $k$-plane indexed by $T$ gives a witness. The underlying positivity lemma is established literature; the full deduction is in [the obstruction route](../work/obstruction-route.md).
 
 More than $k$ pairwise disjoint supports therefore have no common zero in the amplituhedron. In particular, the higher-genus curve constructed from $4k-1$ disjoint supports in the supplied Koefler–Pavlov–Sinn paper is disjoint from the positive region. This establishes the suggested disjointness statement for that construction. Membership in a particular formal definition of the “residual arrangement” is a separate issue.
+
+## Rank-three boundary reduction
+
+The [rank-three checkpoint](rank-three-reduction.md) records the current $(3,8)$ state. Each of its three facet types has one full-dimensional source phase:
+
+| Support | Source description | Current result |
+| --- | --- | --- |
+| $1234$ | Exterior block $5678$ of rank at most two | Closed source, small incidence model, vertical form limits, eighteen first-boundary targets |
+| $1245$ | Loop 3 and cyclic minor $\Delta_{678}=0$ | Full positive geometry under an invertible seven-row map |
+| $1256$ | Parallel adjacent pairs $34$ and $78$ | Exact compact positroid image, quadrilateral–Grassmannian incidence model, ten first-boundary targets |
+
+The short-gap result holds for every positive external matrix and its cyclic copies. The other two facets are not yet proved positive geometries.
+
+The [exact facet catalog](../work/rank-three-facet-catalog.md) enumerates all 26,799 rank-three positroids on eight labels and identifies these maximal phases and their image dimensions. The [core catalog](../work/rank-three-core-catalog.md) records the 302 loop-free descendants of the balanced phase, including the twenty-one nine-dimensional images in eight marked-symmetry classes. These are source and image descriptions, not a substitute for recursive boundary proofs.
+
+The [adjacent-row collision calculation](../work/rank-two-collision.md) proves that the lower seven-point canonical form tends to the normalized positive-Grassmannian form without a collision pole. Combined with the single-cofactor limit in [the rank-three interval reduction](../work/rank-three-interval.md), it settles vertical pole control of the consecutive-facet candidate.
+
+The remaining horizontal regions are the H endpoint-block height families and the U parallel-pair families. Their dense fibers and ambient varieties are controlled; the full base degeneration and boundary recursion are not. The six balanced horizontal boundaries are the same U-type regions encountered from consecutive facets, so a proof cannot use the two unfinished facet theorems circularly.
 
 ## Incidence and rationality
 
@@ -71,6 +89,8 @@ The [affine configuration model](../work/affine-configuration.md) makes the exam
 
 The explicit rational BCFW candidates are sums of wedges of $d\log$ functions. A local uniformizer calculation proves that they have at most simple divisorial poles, including on smooth birational models, and that their complete iterated residues are integers. It does not force those integers to be $\pm1$, cancel all unwanted poles, or prove nonzero residues on every actual boundary. See [the boundary route](../work/boundary-route.md).
 
+The [positroid pole-center theorem](../work/positroid-pole-center.md) now proves a stronger source statement: every polar valuation of a positroid canonical form is centered on a positroid subvariety. For a birational amplituhedron projection to a normal image, no new poles can arise over complex indeterminacy. Its target poles are precisely dimension-preserving source-facet images, with birational residue matching and coefficient one. This controls poles; the target's closed real boundary pairs still require their own positive-geometry proofs.
+
 Top-level uniqueness follows from $K_{\operatorname{Gr}(k,k+4)}=-(k+4)H$. Each physical Schubert divisor is normal and also has no regular top forms, so first-boundary uniqueness is available as well. More generally, the top residue map identifies
 
 \[
@@ -106,6 +126,8 @@ For arbitrary corank-one $n=k+5$, [the image-structure argument](../work/global-
 
 The [rank-three fiber argument](../work/rank-three-fiber.md) now proves constant fiber dimension on every positive positroid cell for $(k,n)=(3,8)$. Each cell image is smooth and contractible. The proof uses a complete rank-three case split, not a finite catalog test. This removes interior fiber-rank jumping as an obstruction in that case, but does not identify the frontier or the recursively regularized boundary pairs.
 
+The [normality investigation](../work/projected-image-normality.md) gives explicit counterexamples to inferring global image normality from a normal affine-linear source, or even from a smooth proper source with reduced projective-space fibers. The relevant sufficient replacements require image depth conditions, regular local sections, or specific sheaf and formal-neighborhood identities. No general normality descent is assumed in the rank-three reduction.
+
 ## Facet extension
 
 The [extension theorem](../work/facet-extension.md) proves that, for tree amplituhedra, full positive geometry of every actual oriented facet pair is sufficient for the full ambient statement. Normal Schubert facets and generic transversality of their pair intersections provide the local setting. The oriented boundary-of-boundary identity, together with signed canonical-form additivity, balances the further residues. An explicit local logarithmic construction glues the forms in $\omega_D$, and $H^0(X,K_X)=H^1(X,K_X)=0$ supplies the unique lift.
@@ -126,9 +148,9 @@ For rank two, the previously open larger-$n$ gluing is now proved in [the strict
 
 Continue toward the higher-rank part of the universal proposition; do not rerun unchanged lower-rank proofs as a substitute for new progress.
 
-1. Study the complete consecutive-four facet closure for $(k,n)=(3,8)$. Its dense lower-rank fiber is the now established all-positive $(2,7)$ amplituhedron.
-2. Determine the rank-three separated-pair facet decomposition, including possible rank allocations across the two gaps and induced orientations.
-3. Use the constant-rank image theorem to organize the actual boundary regions, without assuming that smooth contractible cell images form a frontier stratification.
-4. Extend the facet construction or find a genuine recursive obstruction for higher $k$ and larger external corank. The rank-two theorem does not decide the universal proposition.
+1. Prove the closed H height-family recursion, starting with its six-dimensional base $\operatorname{Gr}_{\geq0}(2,5)$. Handle adjacent parallelism and loop degenerations of that base, not only its open convex-height cone.
+2. Prove the U parallel-pair boundary families independently. Use the finite core catalog to organize their first boundaries; do not assume the balanced facet's positivity to prove a boundary needed for that same facet.
+3. Identify the H and U canonical forms with the candidate residues with unit normalization. These results would complete the $(3,8)$ facet proof and permit ambient extension.
+4. Develop the positroid-specific normality or formal-neighborhood mechanism, or find a genuine recursive obstruction for higher rank. The general proposition remains active.
 
 Keep the general proof route open: a uniform description of these boundary varieties, together with a compatible dualizing section or the residual-deletion criterion, could avoid an exhaustive enumeration. The next batch should develop that description rather than rerun the unchanged catalog or recheck the established partial lemmas.
