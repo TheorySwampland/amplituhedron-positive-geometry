@@ -1,6 +1,6 @@
 # Tree amplituhedron positive geometry exploration
 
-The exploration began on 2026-11-15 after a full reading of [ENTRY.md](../ENTRY.md), the [input provenance](../input/README.md), and the [specified proposition](../input/06-tree-amplituhedron-positive-geometry.md). **The current derivation proves the specified statement for $k=2$ and every $n\geq6$ with the required generic-positive-data quantifier, and now proves the full $(k,n)=(3,8)$ statement for every positive external matrix. Independent review is pending. The rank-two cases $n=6,7,8$ also have the stronger all-positive result. The universal proposition remains unresolved outside the established families.** Eight exploration batches include all twenty rank-three eight-point facets and their full recursion. Uniform corank-one fiber rigidity and separated-facet source theorems supply further all-rank reductions. No novelty or priority claim is made.
+The exploration began on 2026-11-15 after a full reading of [ENTRY.md](../ENTRY.md), the [input provenance](../input/README.md), and the [specified proposition](../input/06-tree-amplituhedron-positive-geometry.md). **The current derivation proves the specified statement for $k=2$ and every $n\geq6$ with the required generic-positive-data quantifier, and now proves the full $(k,n)=(3,8)$ statement for every positive external matrix. Independent review is pending. The rank-two cases $n=6,7,8$ also have the stronger all-positive result. The universal proposition remains unresolved outside the established families.** Nine exploration batches include all twenty rank-three eight-point facets and their full recursion, a uniform separated-phase classification, and a disjoint-block image-normality theorem. An exact higher-corank example also identifies where the fiber-rigidity route fails. No novelty or priority claim is made.
 
 ## Established parameter
 
@@ -150,6 +150,18 @@ The [extension theorem](../work/facet-extension.md) proves that, for tree amplit
 
 The hypothesis requires the full facet recursion and the induced orientations. It does not infer positivity from unoriented regions or from a top-level residue formula alone.
 
+## Higher rank frontier
+
+The [new frontier report](higher-rank-progress.md) records three uniform advances beyond the completed $(3,8)$ case. First, the [separated-phase theorem](../work/separated-phase-sign.md) classifies every full allocation for arbitrary n,k. With exterior gap sizes g,h, the ranks r,s satisfy $r+s=k-1$, and the image is a full facet exactly when $g\geq r+1$ and $h\geq s+1$. Its generic fiber dimension is $r(g-r-1)+s(h-s-1)$. A selected $k+5$-row source proves fullness for every positive external matrix.
+
+The [closed contact theorem](../work/rank-three-larger-n-phase.md) recovers the phase allocation through upper sign variation and places intersections of different full phase closures inside the singular physical locus, of codimension three in the divisor. This rules out full-dimensional phase overlap. It does not prove recursive gluing; an explicit [opposite-cube example](../work/codimension-three-gluing-obstruction.md) shows why contact codimension alone is insufficient.
+
+The [nine-point mixed-phase example](../work/rank-three-eight-row-cover-obstruction.md) rules out another shortcut: its entire positive fiber retains all nine labels, so it has no lift in the proposed cover by balanced eight-row sources. The two fiber endpoints occur on core-minor boundaries. Thus the selected-row fullness argument does not also prove coverage by the completed small-row cases.
+
+Second, the [disjoint-block theorem](../work/separated-descendant-normality.md) proves normality and rational singularities of every corank-one image whose source is defined by rank bounds on disjoint coordinate blocks. A common-line incidence and explicit Bott inequalities prove coordinate-ring surjectivity and higher direct-image vanishing. The number of blocks is unrestricted. The [two-chain extension](../work/separated-quiver-extension.md) handles two disjoint nested chains at arbitrary length and supplies new thirteen- and twelve-dimensional rank-four descendants. A simplex-product class also has its full recursive positive geometry. Arbitrary crossing conditions remain unresolved.
+
+Third, the [higher-corank construction](../work/higher-corank-fiber.md) proves that a fixed positive positroid cell can have one-dimensional fibers and nearby singleton fibers for every positive external matrix at $n=k+6$, for every $k\geq2$. This is an actual fixed-target curve, not only a tangent-rank drop. Its positroid-restricted affine fiber is nonconvex, and an explicit missing-target perturbation proves that an open source-cell point maps to the boundary of its closed image. Thus both fiber rigidity and the open-image/interior equality fail beyond corank one. The rank-two instance is compatible with the established positive-geometry theorem, so this obstruction concerns the method rather than the universal proposition.
+
 ## Current obstruction
 
 The recent $m=2$ proof removes residual strata and uses a recursive Hodge criterion, with unirational face varieties and rational singularities. Its target positroid stratification does not transfer directly to the separated-pair equations for $m=4$. The version-locked author source is retained and its metadata corrected in the input record.
@@ -164,9 +176,9 @@ For rank two, the previously open larger-$n$ gluing is now proved in [the strict
 
 Continue toward the higher-rank part of the universal proposition; do not rerun unchanged lower-rank proofs as a substitute for new progress.
 
-1. Extend the rank-three result to larger n. The dense consecutive-facet fiber is already a proved rank-two amplituhedron, but the larger closed height families and separated-phase image overlaps need new arguments.
-2. Develop higher-rank corank-one facet recursion. The uniform source theorem handles separated full phases and proves all one-gap facets; the new $(3,8)$ theorem supplies the lower fiber for the next consecutive case $(4,9)$.
-3. Develop a uniform positroid-specific $S_2$ mechanism. The twist theorem removes interior fiber-rank jumping in the corank-one family; the Lam–Brion, complete-intersection, and exact chart criteria do not yet constitute a general image-normality theorem.
-4. Investigate higher-corank projection and gluing mechanisms for $n>k+5$. The original universal goal remains active; the optional standalone normality of model 7597 is recorded separately and is not a gap in the completed $(3,8)$ theorem.
+1. Extend the rank-three result to larger n. The full separated phases and their pairwise contact locus are now classified, but their closed positive geometry and recursive gluing still require new arguments.
+2. Develop higher-rank corank-one facet recursion. The uniform source theorem handles separated full phases and proves all one-gap facets; the new $(3,8)$ theorem supplies the lower fiber for the next consecutive case $(4,9)$, where explicit rank-two height reductions are now available.
+3. Extend the disjoint-block normality theorem to the coupled interval constraints required by full descendant recursion. The new Bott mechanism is uniform, while arbitrary crossing source conditions remain outside its scope.
+4. Replace the failed fiber-rigidity input in higher corank. The exact $n=k+6$ construction shows that this is a real obstruction to the method. The original universal goal remains active; optional model 7597 is a separate image-normality question and is not a gap in the completed $(3,8)$ theorem.
 
 Keep the general proof route open: a uniform description of these boundary varieties, together with a compatible dualizing section or the residual-deletion criterion, could avoid an exhaustive enumeration. The next batch should develop that description rather than rerun the unchanged catalog or recheck the established partial lemmas.
