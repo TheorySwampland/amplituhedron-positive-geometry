@@ -2,6 +2,8 @@
 
 The universal tree amplituhedron proposition remains unresolved. The new [positive-twist argument](../work/twist-fiber-rigidity.md) proves a uniform fiber-rigidity theorem for every $k$ in the corank-one family $n=k+5$. It extends the positive-interior theorem and the normality-based recursive proof from rank three to every rank. **These are current derivations awaiting independent review; no novelty claim is made.**
 
+Subsequent update: the [eight-point rank-three theorem](eight-point-rank-three-theorem.md) now completes H₂–H₄, the consecutive facets, and the full $(3,8)$ result. The present note retains the preceding corank-one checkpoint and its then-outstanding height-family targets.
+
 ## Combinatorial fiber theorem
 
 Let C lie in a positive positroid cell with matroid $\mathcal M$. For a cyclic interval $J=[a,b]$, let $I_a$ be the forward cyclic greedy basis and put $B_J=I_a\setminus J$. The columns of the Muller–Speyer left twist indexed by $B_J$ form a basis of $\operatorname{span}(C_J)^\perp$. The twist preserves the positive cell, so for any fixed family of cyclic intervals,

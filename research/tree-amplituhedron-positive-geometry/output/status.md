@@ -1,8 +1,8 @@
 # Tree amplituhedron positive geometry exploration
 
-The exploration began on 2026-11-15 after a full reading of [ENTRY.md](../ENTRY.md), the [input provenance](../input/README.md), and the [specified proposition](../input/06-tree-amplituhedron-positive-geometry.md). **The current derivation proves the full specified statement for $k=2$ and every $n\geq6$, with the required Zariski-generic positive-data quantifier; independent review is pending. It also proves the stronger all-positive statement for $n=6,7,8$. The universal proposition remains unresolved for higher rank.** Seven exploration batches now prove the rank-three short-gap and balanced facet classes and the H₁ incidence family. A positive-twist argument gives fiber rigidity and a normality-based recursive reduction in every rank of the corank-one tree family. No novelty or priority claim is made.
+The exploration began on 2026-11-15 after a full reading of [ENTRY.md](../ENTRY.md), the [input provenance](../input/README.md), and the [specified proposition](../input/06-tree-amplituhedron-positive-geometry.md). **The current derivation proves the specified statement for $k=2$ and every $n\geq6$ with the required generic-positive-data quantifier, and now proves the full $(k,n)=(3,8)$ statement for every positive external matrix. Independent review is pending. The rank-two cases $n=6,7,8$ also have the stronger all-positive result. The universal proposition remains unresolved outside the established families.** Eight exploration batches include all twenty rank-three eight-point facets and their full recursion. Uniform corank-one fiber rigidity and separated-facet source theorems supply further all-rank reductions. No novelty or priority claim is made.
 
-## Resolved rank
+## Established parameter
 
 The [rank-two theorem](rank-two-theorem.md) assembles the proof for all $n\geq6$:
 
@@ -11,7 +11,7 @@ The [rank-two theorem](rank-two-theorem.md) assembles the proof for all $n\geq6$
 * Generic strict gluing follows by decreasing the supported interval size. Horizontal boundary varieties from different phases are generically distinct; shared vertical boundaries are smaller unions with nonzero canonical forms. A finite exceptional-locus construction supplies one nonempty real Zariski-open set.
 * Canonical facet forms glue by oriented residue balance and lift uniquely through the boundary dualizing sheaf. This proves ambient existence and all recursive axioms without requiring an explicit general numerator.
 
-The [seven-point theorem](seven-point-theorem.md) additionally gives an explicit six-term eight-form and exact denominator calculations. The [eight-point facet proof](../work/eight-point-facet.md) removes the generic restriction in the new two-phase case at $n=8$. The previously known elementary families $k=1$ and $n=k+4$ remain established inputs. No claim here resolves the higher-rank nontrivial range.
+The [seven-point theorem](seven-point-theorem.md) additionally gives an explicit six-term eight-form and exact denominator calculations. The [eight-point facet proof](../work/eight-point-facet.md) removes the generic restriction in the new two-phase case at $n=8$. The new [eight-point rank-three theorem](eight-point-rank-three-theorem.md) proves every recursive axiom for $(3,8)$ and every positive Z. The previously known elementary families $k=1$ and $n=k+4$ remain established inputs. Rank three with $n>8$ and the nontrivial higher-rank range are still open in this exploration.
 
 ## Strongest partial result
 
@@ -29,15 +29,15 @@ More than $k$ pairwise disjoint supports therefore have no common zero in the am
 
 ## Rank-three boundary reduction
 
-The [current corank-one checkpoint](corank-one-reduction.md) updates the earlier [facet reduction](rank-three-reduction.md) and [closure checkpoint](rank-three-closure.md). Each of the three $(3,8)$ facet types has one full-dimensional source phase:
+The [rank-three theorem](eight-point-rank-three-theorem.md) completes the earlier [corank-one checkpoint](corank-one-reduction.md), [facet reduction](rank-three-reduction.md), and [closure checkpoint](rank-three-closure.md). Each of the three $(3,8)$ facet types has one full-dimensional source phase:
 
 | Support | Source description | Current result |
 | --- | --- | --- |
-| $1234$ | Exterior block $5678$ of rank at most two | Closed source, small incidence model, vertical form limits, eighteen first-boundary targets |
+| $1234$ | Exterior block $5678$ of rank at most two | Full positive geometry through H-family and interval induction |
 | $1245$ | Loop 3 and cyclic minor $\Delta_{678}=0$ | Full positive geometry under an invertible seven-row map |
 | $1256$ | Parallel adjacent pairs $34$ and $78$ | Full positive geometry; all ten first boundaries and their recursion established |
 
-The short-gap and [balanced-facet theorems](../work/rank-three-balanced-theorem.md) hold for every positive external matrix and their cyclic copies. They cover twelve of the twenty physical facets. The eight consecutive-four facets remain unresolved.
+The short-gap and [balanced-facet theorems](../work/rank-three-balanced-theorem.md) cover twelve physical facets. The completed H₂–H₄ proofs and [endpoint inheritance](../work/interval-endpoint-inheritance.md) now prove the eight consecutive-four facets as well. The [assembly argument](../work/rank-three-assembly.md) applies facet extension to all twenty and proves the full all-positive $(3,8)$ theorem.
 
 The [exact facet catalog](../work/rank-three-facet-catalog.md) enumerates all 26,799 rank-three positroids on eight labels and identifies these maximal phases and their image dimensions. The [core catalog](../work/rank-three-core-catalog.md) records the 302 loop-free descendants of the balanced phase, including the twenty-one nine-dimensional images in eight marked-symmetry classes. These are source and image descriptions, not a substitute for recursive boundary proofs.
 
@@ -49,7 +49,11 @@ The recursive ingredients include the [three-block theorem](../work/rank-three-b
 
 The H₁ five-label incidence region is now a full positive geometry. The [shared-endpoint theorem](../work/shared-endpoint-product.md) proves its two nonloop horizontal pairs. The [vertical-boundary analysis](../work/rank-three-height-boundary.md) provides all 131 symbolic base-height cones and the complete 135-cell birational-section catalog. The [fiber-one gluing proof](../work/fiber-one-gluing.md) then establishes endpoint and cyclic vertical families by base-face induction, with unit residues and explicit compactification control. All fourteen first-boundary pairs are covered. The shorter-interval cyclic class omitted in an earlier batch is included in this proof; its correction remains recorded.
 
-The remaining height obligations are H₂, H₃, H₄ and the associated mixed endpoint-block families for shorter intervals. Their larger supported bases are not covered automatically by the H₁ theorem. The completed U proof is independent of the unfinished consecutive-facet theorem.
+The [endpoint-height theorem](../work/endpoint-height-gluing.md) now completes H₂, H₃, and H₄. Its geometric inputs handle non-small incidence maps and contracted divisors, and its boundary closures retain inherited loops. Exact source residue Jacobians give unit normalization. H₂ and H₄ use completed full-parent image-normality lists; H₃ uses a proved loop/coloop-4/selected-section classification of actual boundary sources. The optional broader image 7597 is not a required boundary case, so its standalone normality is not assumed.
+
+The [H catalog](../work/rank-three-h-catalog.md) separates the complete boundary requirements from this stronger open image-normality question. [Exact depth certificates](../work/endpoint-height-cm.md) cover ten new complex models through all 350 affine-chart records, directly or by verified source-coordinate symmetries. The endpoint-inheritance theorem supplies every shorter-q mixed and wrapping horizontal pair as an actual recursive boundary, then the ascending q-induction completes the interval theorem.
+
+The U and H proofs are independent of the consecutive-facet theorem they supply. Their unit horizontal residue comparison is recorded in the endpoint-inheritance note, and the ambient extension consequently has the full closed recursion required by the original axioms.
 
 ## Incidence and rationality
 
@@ -136,6 +140,8 @@ Together with $R_1$, closed-ball source topology, and compact convex fibers, thi
 
 The completed-graph note also proves $H^0(W,\omega_W)=0$ for every normal positive-dimensional corank-one positroid image. Formal fiber-layer vanishing and Leray give this without requiring image rational singularities. Consequently normality of the image closures along noncollapsed source-facet chains is sufficient for full positive geometry of a birational image in every corank-one tree rank. Since $R_1$ is already known, the remaining algebraic condition is $S_2$.
 
+The new [separated-facet source theorem](../work/corank-one-separated-facet.md) identifies every nonconsecutive physical facet for $n=k+5$. If the two exterior cyclic gaps have sizes g,h, their unique full source phase has ranks at most $g-1,h-1$, dimension $4k-1$, and a birational projection. Positivity fixes the parity of the gap count in every exterior basis; basis exchange forces the two gap ranks to add to $k-1$. The two other possible corank-one allocations have lower-dimensional images. A one-label gap deletes a loop and gives a minimal-row positroid divisor, proving that entire facet family positive in every rank.
+
 The [normality investigation](../work/projected-image-normality.md) gives explicit counterexamples to inferring global image normality from a normal affine-linear source, or even from a smooth proper source with reduced projective-space fibers. The stronger [projected-Veronese example](../work/linear-incidence-normality.md) also has a globally prime homogeneous linear-incidence ideal. These shortcuts remain invalid. A new complete-intersection criterion proves normality and rational singularities when the source is cut out by the expected number of nonbasis Plücker hyperplanes; general sources require further structure.
 
 ## Facet extension
@@ -158,9 +164,9 @@ For rank two, the previously open larger-$n$ gluing is now proved in [the strict
 
 Continue toward the higher-rank part of the universal proposition; do not rerun unchanged lower-rank proofs as a substitute for new progress.
 
-1. Extend the height-family closure argument to H₂, H₃, H₄ and the mixed endpoint-block bases needed by the shorter-interval induction. Reuse the completed H₁, U, shared-endpoint, and disjoint-product theorems.
-2. Identify the resulting full closed boundary forms with the established consecutive-facet residues. Completing this recursion would prove the eight remaining $(3,8)$ physical facets and permit ambient extension.
-3. Develop a uniform positroid-specific $S_2$ mechanism in the corank-one family. The twist theorem removes interior fiber-rank jumping as an obstruction in every rank there; the Lam–Brion and complete-intersection criteria are useful but not universal.
-4. Investigate higher-corank projection and gluing mechanisms for $n>k+5$. The general proposition remains active.
+1. Extend the rank-three result to larger n. The dense consecutive-facet fiber is already a proved rank-two amplituhedron, but the larger closed height families and separated-phase image overlaps need new arguments.
+2. Develop higher-rank corank-one facet recursion. The uniform source theorem handles separated full phases and proves all one-gap facets; the new $(3,8)$ theorem supplies the lower fiber for the next consecutive case $(4,9)$.
+3. Develop a uniform positroid-specific $S_2$ mechanism. The twist theorem removes interior fiber-rank jumping in the corank-one family; the Lam–Brion, complete-intersection, and exact chart criteria do not yet constitute a general image-normality theorem.
+4. Investigate higher-corank projection and gluing mechanisms for $n>k+5$. The original universal goal remains active; the optional standalone normality of model 7597 is recorded separately and is not a gap in the completed $(3,8)$ theorem.
 
 Keep the general proof route open: a uniform description of these boundary varieties, together with a compatible dualizing section or the residual-deletion criterion, could avoid an exhaustive enumeration. The next batch should develop that description rather than rerun the unchanged catalog or recheck the established partial lemmas.
