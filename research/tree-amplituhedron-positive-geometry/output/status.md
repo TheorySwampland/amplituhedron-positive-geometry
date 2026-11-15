@@ -1,6 +1,18 @@
 # Tree amplituhedron positive geometry exploration
 
-The exploration began on 2026-11-15 after a full reading of [ENTRY.md](../ENTRY.md), the [input provenance](../input/README.md), and the [specified proposition](../input/06-tree-amplituhedron-positive-geometry.md). **The general proposition remains unresolved.** Two exploration batches have produced incidence reductions, uniform geometry through codimension two, an exact rank-two catalog, and a successful residue calculation on a recursive boundary missed by the original physical zero pattern. These deductions await independent review; no claim of novelty is made.
+The exploration began on 2026-11-15 after a full reading of [ENTRY.md](../ENTRY.md), the [input provenance](../input/README.md), and the [specified proposition](../input/06-tree-amplituhedron-positive-geometry.md). **The current derivation proves the full positive-geometry statement for $(k,n)=(2,7)$, for every positive external matrix; independent review is pending. The general proposition remains unresolved.** Three exploration batches have also produced incidence reductions, uniform geometry through codimension two, an exact rank-two catalog, and structural results on corank-one images. No novelty or priority claim is made.
+
+## Resolved parameter pair
+
+The [seven-point theorem](seven-point-theorem.md) assembles a proof for $(2,7)$ with the following ingredients:
+
+* An explicit six-term rational eight-form with exactly fourteen physical simple poles; all eight spurious factors cancel.
+* Cyclic invariance, including the target Jacobian.
+* Full positive geometry and matching canonical residues for the seven separated-pair facets, using ambient isomorphisms from loop-containing positroid regions.
+* A complete compactification and recursive induction for the seven consecutive-four facets. Their smaller interval boundaries, loop faces, and auxiliary product images are all accounted for, with no additional divisorial poles and unit residue normalization.
+* Nonvanishing and uniqueness on the Grassmannian.
+
+The proof includes closed boundary pairs and all recursive residues, rather than just a dense polytope fibration. The previously known elementary families $k=1$ and $n=k+4$ remain established inputs. No claim here resolves other parameter pairs.
 
 ## Strongest partial result
 
@@ -85,21 +97,31 @@ the explicit six-term candidate has double residue along $ch-dg=0$, then $h=0$, 
 
 This is exactly the canonical form of the component $S_{\geq0}$ above; its pole at $g=0$ detects the hidden recursive boundary. The determinant expression and exact symbolic calculation are retained in [the corank-one route](../work/corank-one-route.md). This verifies one recursive branch, not all branches of the candidate.
 
+## Regularization and image structure
+
+The [noninterval calculation](../work/noninterval-incidence.md) proves that a five-plane incidence rank can change inside one positive source positroid cell, for every $k\geq2$ and $n\geq k+5$. Thus the interval formula cannot be extended merely by dropping its interval hypothesis.
+
+In the concrete $(2,7)$ separated-support intersection, the raw set $B(\mathbb R)\cap\mathcal A$ contains a four-dimensional appendage outside its closed positive-Grassmannian region. The [parent-pair calculation](../work/boundary-regularization.md) proves that the genuine recursive boundary region is the regularized positive Grassmannian; the appendage is not part of that pair. A nonface complex component can therefore meet the positive region. The rule of deleting every nonface intersection component, used as an assumption in the earlier conditional Hodge reduction, fails in this example.
+
+For arbitrary corank-one $n=k+5$, [the image-structure argument](../work/global-obstruction.md) proves stable rationality of positroid image closures, degree one for generically finite projections, and normality and rational singularities on the maximal coefficient-rank locus. Every positive target point has a fiber vertex giving a local isomorphism from a positroid image chart. These charts can have different dimensions and are not automatically the recursively prescribed boundary pairs.
+
 ## Current obstruction
 
 The recent $m=2$ proof removes residual strata and uses a recursive Hodge criterion, with unirational face varieties and rational singularities. Its target positroid stratification does not transfer directly to the separated-pair equations for $m=4$. The version-locked author source is retained and its metadata corrected in the input record.
 
 The main unresolved requirement is a description of actual recursive boundary pairs that is closed under taking their Euclidean boundaries. The hidden-boundary example rules out closure using only the original physical vanishing sets. Two-divisor components and consecutive interval rank flags are now accessible, but deeper component intersections and noninterval incidence configurations still need control.
 
-Corank-one positive fibers are convex polytopes, yet coverage by images of loop-containing source cells fails even near a smooth physical facet. The [consecutive-four facet construction](../work/consecutive-facet.md) gives a dense incidence chart over a positive three-simplex with fiber $\mathcal A_{n-1,k-1,4}$ and explicit positive quotient data. For $(2,7)$ the fiber is a six-vertex cyclic four-polytope. Its generic base-boundary degenerations are computed, but a rank-three example shows that the source-coordinate reduction cannot extend unqualified through singular incidence. A full boundary compactification is still necessary. Normality, residue compatibility, nonvanishing, and unit normalization beyond the established cases remain unresolved.
+Corank-one positive fibers are convex polytopes, yet coverage by images of loop-containing source cells fails even near a smooth physical facet. The [consecutive-four construction](../work/consecutive-facet.md) gives a dense chart over a positive three-simplex with fiber $\mathcal A_{n-1,k-1,4}$ and positive quotient data. Its full compactification is now proved for $(2,7)$ in [the closure argument](../work/consecutive-facet-closure.md). A rank-three counterexample still prevents unqualified extension of the source-coordinate reduction through higher-rank singular incidence.
+
+For rank two at larger $n$, [the two-phase decomposition](../work/rank-two-facet-decomposition.md) reduces a generic separated-pair facet to consecutive-four facets on smaller configurations. At eight points a symmetric facet already combines two known positive-Grassmannian regions; their recursive oriented gluing is a concrete next question. Normality, boundary closure, residue compatibility, nonvanishing, and unit normalization outside the established cases remain unresolved.
 
 ## Next investigation
 
-Continue from the computed $(k,n)=(2,7)$ model and the uniform incidence results.
+Continue from the $(2,7)$ proof and the uniform incidence results; do not rerun the unchanged proof calculations as a substitute for new progress.
 
-1. Enlarge the boundary description to include component-specific rank flags, starting with the separated adjacent-pair plus three-label-block configuration.
-2. Extend the consecutive-four facet incidence chart across its degenerations, preserving the real boundary and residue data.
-3. Use the exact candidate to follow branches beyond the demonstrated positive-Grassmannian component, including their contacts and normalization where needed.
-4. Seek a uniform closure theorem for these boundary operations, rather than treating the catalog as a proof of the general proposition.
+1. Analyze oriented gluing for the two phases of the eight-point facet with support $\{1,2,5,6\}$, including their lower-dimensional contacts.
+2. Extend the consecutive-interval induction for rank two to larger $n$. Horizontal fiber facets involve at most eight external labels, suggesting a finite extension of the auxiliary product-image argument.
+3. For higher $k$, study the corank-one interval-span fiber test and the rank-drop locus, while retaining parent-specific boundary regularization.
+4. Seek a uniform boundary and residue theorem, or a genuine recursive counterexample; the seven-point theorem does not decide the universal proposition.
 
 Keep the general proof route open: a uniform description of these boundary varieties, together with a compatible dualizing section or the residual-deletion criterion, could avoid an exhaustive enumeration. The next batch should develop that description rather than rerun the unchanged catalog or recheck the established partial lemmas.

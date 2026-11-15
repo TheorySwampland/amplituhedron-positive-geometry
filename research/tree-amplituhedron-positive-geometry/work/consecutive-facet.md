@@ -1,6 +1,6 @@
 # Consecutive facet factorization
 
-Status: constructive derivation, 2026-11-15; awaiting independent review. This gives an exact open incidence description of the consecutive-four physical facet. It does not establish the full recursive positive geometry of the facet or of the amplituhedron.
+Status: constructive derivation, 2026-11-15; awaiting independent review. This gives an exact open incidence description of the consecutive-four physical facet for general $k$. The subsequent [closure proof](consecutive-facet-closure.md) establishes full recursive positive geometry for $(k,n)=(2,7)$; the higher-rank compactification remains unresolved.
 
 ## Result
 

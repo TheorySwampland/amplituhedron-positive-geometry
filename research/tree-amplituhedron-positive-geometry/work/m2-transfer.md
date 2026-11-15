@@ -79,7 +79,7 @@ The lemma does **not** assert that every complex component of \(\bigcap D_I\) is
 
 ## Conditional reduction
 
-Here is a concrete route to the target theorem, stated to expose the remaining assumptions. Put \(X=\operatorname{Gr}_{\mathbb C}(k,k+4)\), \(S=\mathcal A_{n,k,4}(Z)\), and let D be its known physical algebraic boundary. Let \(\mathcal L(D)\) be the closure of its irreducible components under taking irreducible components of intersections. Suppose the following can be proved on a common nonempty Zariski-open set of positive external data.
+Here is a sufficient route to the target theorem, stated to expose its assumptions. The later [regularization example](boundary-regularization.md) shows that assumption 2, interpreted as deleting all full closed nonface components, is false for $m=4$ already at $(2,7)$; this route therefore needs revision, rather than merely a proof of that assumption. Put \(X=\operatorname{Gr}_{\mathbb C}(k,k+4)\), \(S=\mathcal A_{n,k,4}(Z)\), and let D be its known physical algebraic boundary. Let \(\mathcal L(D)\) be the closure of its irreducible components under taking irreducible components of intersections. The following hypotheses would suffice on a common nonempty Zariski-open set of positive external data.
 
 1. The recursive faces have closures in \(\mathcal L(D)\), and form a graded poset of rank \(4k\).
 2. The union R of strata that are not face closures is disjoint from S.
