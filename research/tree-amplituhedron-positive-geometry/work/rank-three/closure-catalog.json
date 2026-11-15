@@ -13,13 +13,13 @@
   },
   "contracting_source_facet_parent_cell_count": 48,
   "contracting_source_facet_parent_orbit_count": 12,
-  "known_normality_orbit_count": 66,
-  "known_normality_cell_count": 214,
-  "proved_positive_geometry_orbit_count": 56,
-  "proved_positive_geometry_cell_count": 187,
-  "remaining_normality_orbit_count": 21,
-  "remaining_normality_cell_count": 76,
-  "remaining_normality_target": [
+  "known_normality_orbit_count": 87,
+  "known_normality_cell_count": 290,
+  "proved_positive_geometry_orbit_count": 87,
+  "proved_positive_geometry_cell_count": 290,
+  "remaining_normality_orbit_count": 0,
+  "remaining_normality_cell_count": 0,
+  "original_normality_target": [
     {
       "id": 10806,
       "source_dimension": 7,
@@ -27,7 +27,11 @@
       "model": "connected_5_direction_line_pattern_3-3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 522348
+      "core_basis_mask": 522348,
+      "normality_reason": "weighted two-line configuration normality theorem",
+      "normality_reference": "rank-three-two-line.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 11373,
@@ -36,7 +40,11 @@
       "model": "connected_5_direction_line_pattern_3-3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 228478
+      "core_basis_mask": 228478,
+      "normality_reason": "weighted two-line configuration normality theorem",
+      "normality_reference": "rank-three-two-line.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 12515,
@@ -45,7 +53,11 @@
       "model": "connected_5_direction_line_pattern_3-3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 32254
+      "core_basis_mask": 32254,
+      "normality_reason": "weighted two-line configuration normality theorem",
+      "normality_reference": "rank-three-two-line.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 19065,
@@ -54,7 +66,11 @@
       "model": "connected_5_direction_line_pattern_3-3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 32243
+      "core_basis_mask": 32243,
+      "normality_reason": "weighted two-line configuration normality theorem",
+      "normality_reference": "rank-three-two-line.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 19073,
@@ -63,7 +79,11 @@
       "model": "connected_5_direction_line_pattern_3-3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 57207
+      "core_basis_mask": 57207,
+      "normality_reason": "complete 35-chart exact Cohen-Macaulay certificate and R1 theorem",
+      "normality_reference": "rank-three-two-line-cm.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 21012,
@@ -72,7 +92,11 @@
       "model": "connected_5_direction_line_pattern_3-3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 227827
+      "core_basis_mask": 227827,
+      "normality_reason": "weighted two-line configuration normality theorem",
+      "normality_reference": "rank-three-two-line.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 21026,
@@ -81,7 +105,11 @@
       "model": "connected_5_direction_line_pattern_3-3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 227455
+      "core_basis_mask": 227455,
+      "normality_reason": "weighted two-line configuration normality theorem",
+      "normality_reference": "rank-three-two-line.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 23094,
@@ -90,7 +118,11 @@
       "model": "connected_5_direction_line_pattern_3-3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 447351
+      "core_basis_mask": 447351,
+      "normality_reason": "complete 35-chart exact Cohen-Macaulay certificate and R1 theorem",
+      "normality_reference": "rank-three-two-line-cm.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 23104,
@@ -99,7 +131,11 @@
       "model": "connected_5_direction_line_pattern_3-3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 446591
+      "core_basis_mask": 446591,
+      "normality_reason": "weighted two-line configuration normality theorem",
+      "normality_reference": "rank-three-two-line.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 10780,
@@ -108,7 +144,11 @@
       "model": "connected_6_direction_line_pattern_3-4",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 523244
+      "core_basis_mask": 523244,
+      "normality_reason": "six-direction incidence/Cartier-section Cohen-Macaulay theorem",
+      "normality_reference": "rank-three-six-direction.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 11349,
@@ -117,7 +157,11 @@
       "model": "connected_5_direction_line_pattern_3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 228862
+      "core_basis_mask": 228862,
+      "normality_reason": "five-direction eight-dimensional positroid/linkage/flag-collapse theorem",
+      "normality_reference": "rank-three-eight-image.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 18413,
@@ -126,7 +170,11 @@
       "model": "connected_5_direction_line_pattern_3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 228851
+      "core_basis_mask": 228851,
+      "normality_reason": "five-direction eight-dimensional positroid/linkage/flag-collapse theorem",
+      "normality_reference": "rank-three-eight-image.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 18427,
@@ -135,7 +183,11 @@
       "model": "connected_5_direction_line_pattern_3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 228479
+      "core_basis_mask": 228479,
+      "normality_reason": "five-direction eight-dimensional positroid/linkage/flag-collapse theorem",
+      "normality_reference": "rank-three-eight-image.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 18683,
@@ -144,7 +196,11 @@
       "model": "connected_5_direction_line_pattern_3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 450423
+      "core_basis_mask": 450423,
+      "normality_reason": "five-direction eight-dimensional positroid/linkage/flag-collapse theorem",
+      "normality_reference": "rank-three-eight-image.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 19055,
@@ -153,7 +209,11 @@
       "model": "connected_6_direction_line_pattern_3-4",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 65527
+      "core_basis_mask": 65527,
+      "normality_reason": "six-direction incidence/Cartier-section Cohen-Macaulay theorem",
+      "normality_reference": "rank-three-six-direction.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 19061,
@@ -162,7 +222,11 @@
       "model": "connected_5_direction_line_pattern_3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 32255
+      "core_basis_mask": 32255,
+      "normality_reason": "five-direction eight-dimensional positroid/linkage/flag-collapse theorem",
+      "normality_reference": "rank-three-eight-image.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 19071,
@@ -171,7 +235,11 @@
       "model": "connected_5_direction_line_pattern_3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 57215
+      "core_basis_mask": 57215,
+      "normality_reason": "five-direction eight-dimensional positroid/linkage/flag-collapse theorem",
+      "normality_reference": "five-direction-model.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 21002,
@@ -180,7 +248,11 @@
       "model": "connected_6_direction_line_pattern_3-3-3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 523255
+      "core_basis_mask": 523255,
+      "normality_reason": "six-direction incidence/Cartier-section Cohen-Macaulay theorem",
+      "normality_reference": "rank-three-six-direction.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 21008,
@@ -189,7 +261,11 @@
       "model": "connected_5_direction_line_pattern_3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 227839
+      "core_basis_mask": 227839,
+      "normality_reason": "five-direction eight-dimensional positroid/linkage/flag-collapse theorem",
+      "normality_reference": "rank-three-eight-image.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 21018,
@@ -198,7 +274,11 @@
       "model": "connected_6_direction_line_pattern_3-4",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 522367
+      "core_basis_mask": 522367,
+      "normality_reason": "six-direction incidence/Cartier-section Cohen-Macaulay theorem",
+      "normality_reference": "rank-three-six-direction.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     },
     {
       "id": 23092,
@@ -207,9 +287,14 @@
       "model": "connected_5_direction_line_pattern_3",
       "line_factor_size": null,
       "rank_two_class_size": null,
-      "core_basis_mask": 447359
+      "core_basis_mask": 447359,
+      "normality_reason": "five-direction eight-dimensional positroid/linkage/flag-collapse theorem",
+      "normality_reference": "five-direction-model.md",
+      "normality_known": true,
+      "positive_geometry_proved": true
     }
   ],
+  "remaining_normality_target": [],
   "model_count": {
     "connected_6_direction_line_pattern_3": {
       "orbit_count": 2,
@@ -469,7 +554,7 @@
           "source_cell_count": 1
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 20964,
@@ -709,7 +794,7 @@
           "source_cell_count": 1
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 19053,
@@ -925,7 +1010,7 @@
           "source_cell_count": 1
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 18409,
@@ -1091,7 +1176,7 @@
           "source_cell_count": 1
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 18681,
@@ -1201,7 +1286,7 @@
           "source_cell_count": 7
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 21000,
@@ -1434,7 +1519,7 @@
           "source_cell_count": 1
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 18419,
@@ -1614,7 +1699,7 @@
           "source_cell_count": 1
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 18403,
@@ -1758,7 +1843,7 @@
           "source_cell_count": 2
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 11341,
@@ -1901,7 +1986,7 @@
           "source_cell_count": 2
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 20970,
@@ -2170,7 +2255,7 @@
           "source_cell_count": 2
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 26345,
@@ -2493,8 +2578,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "five-direction eight-dimensional positroid/linkage/flag-collapse theorem",
+      "normality_known": true,
       "source_facet_count": 11,
       "loop_source_facet_count": 5,
       "loop_free_source_facet_count": 6,
@@ -2599,7 +2684,7 @@
           "source_cell_count": 1
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 19071,
@@ -2686,8 +2771,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "five-direction eight-dimensional positroid/linkage/flag-collapse theorem",
+      "normality_known": true,
       "source_facet_count": 12,
       "loop_source_facet_count": 6,
       "loop_free_source_facet_count": 6,
@@ -2738,7 +2823,7 @@
           "source_cell_count": 7
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 19055,
@@ -2834,8 +2919,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "six-direction incidence/Cartier-section Cohen-Macaulay theorem",
+      "normality_known": true,
       "source_facet_count": 11,
       "loop_source_facet_count": 4,
       "loop_free_source_facet_count": 7,
@@ -2919,7 +3004,7 @@
           "source_cell_count": 2
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 21008,
@@ -2995,8 +3080,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "five-direction eight-dimensional positroid/linkage/flag-collapse theorem",
+      "normality_known": true,
       "source_facet_count": 11,
       "loop_source_facet_count": 5,
       "loop_free_source_facet_count": 6,
@@ -3096,7 +3181,7 @@
           "source_cell_count": 1
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 18427,
@@ -3167,8 +3252,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "five-direction eight-dimensional positroid/linkage/flag-collapse theorem",
+      "normality_known": true,
       "source_facet_count": 11,
       "loop_source_facet_count": 5,
       "loop_free_source_facet_count": 6,
@@ -3268,7 +3353,7 @@
           "source_cell_count": 1
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 18413,
@@ -3345,8 +3430,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "five-direction eight-dimensional positroid/linkage/flag-collapse theorem",
+      "normality_known": true,
       "source_facet_count": 11,
       "loop_source_facet_count": 5,
       "loop_free_source_facet_count": 6,
@@ -3410,7 +3495,7 @@
           "source_cell_count": 1
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 11349,
@@ -3486,8 +3571,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "five-direction eight-dimensional positroid/linkage/flag-collapse theorem",
+      "normality_known": true,
       "source_facet_count": 11,
       "loop_source_facet_count": 5,
       "loop_free_source_facet_count": 6,
@@ -3551,7 +3636,7 @@
           "source_cell_count": 1
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 23092,
@@ -3625,8 +3710,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "five-direction eight-dimensional positroid/linkage/flag-collapse theorem",
+      "normality_known": true,
       "source_facet_count": 12,
       "loop_source_facet_count": 6,
       "loop_free_source_facet_count": 6,
@@ -3680,7 +3765,7 @@
           "source_cell_count": 7
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 18683,
@@ -3753,8 +3838,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "five-direction eight-dimensional positroid/linkage/flag-collapse theorem",
+      "normality_known": true,
       "source_facet_count": 12,
       "loop_source_facet_count": 6,
       "loop_free_source_facet_count": 6,
@@ -3771,7 +3856,7 @@
       "relative_complex_jump_source_stratum_count": 0,
       "maximal_relative_complex_jump_source_stratum": [],
       "relative_complex_jump_dimension_count": [],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 18437,
@@ -3963,8 +4048,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "six-direction incidence/Cartier-section Cohen-Macaulay theorem",
+      "normality_known": true,
       "source_facet_count": 12,
       "loop_source_facet_count": 5,
       "loop_free_source_facet_count": 7,
@@ -4065,7 +4150,7 @@
           "source_cell_count": 1
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 10780,
@@ -4142,8 +4227,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "six-direction incidence/Cartier-section Cohen-Macaulay theorem",
+      "normality_known": true,
       "source_facet_count": 12,
       "loop_source_facet_count": 5,
       "loop_free_source_facet_count": 7,
@@ -4208,7 +4293,7 @@
           "source_cell_count": 1
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 21002,
@@ -4291,8 +4376,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "six-direction incidence/Cartier-section Cohen-Macaulay theorem",
+      "normality_known": true,
       "source_facet_count": 15,
       "loop_source_facet_count": 6,
       "loop_free_source_facet_count": 9,
@@ -4365,7 +4450,7 @@
           "source_cell_count": 2
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 26353,
@@ -5756,8 +5841,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "weighted two-line configuration normality theorem",
+      "normality_known": true,
       "source_facet_count": 11,
       "loop_source_facet_count": 5,
       "loop_free_source_facet_count": 6,
@@ -5830,7 +5915,7 @@
           "source_cell_count": 1
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 12515,
@@ -5933,8 +6018,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "weighted two-line configuration normality theorem",
+      "normality_known": true,
       "source_facet_count": 11,
       "loop_source_facet_count": 5,
       "loop_free_source_facet_count": 6,
@@ -6007,7 +6092,7 @@
           "source_cell_count": 1
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 19073,
@@ -6107,8 +6192,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "complete 35-chart exact Cohen-Macaulay certificate and R1 theorem",
+      "normality_known": true,
       "source_facet_count": 12,
       "loop_source_facet_count": 6,
       "loop_free_source_facet_count": 6,
@@ -6125,7 +6210,7 @@
       "relative_complex_jump_source_stratum_count": 0,
       "maximal_relative_complex_jump_source_stratum": [],
       "relative_complex_jump_dimension_count": [],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 9031,
@@ -6592,8 +6677,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "weighted two-line configuration normality theorem",
+      "normality_known": true,
       "source_facet_count": 12,
       "loop_source_facet_count": 6,
       "loop_free_source_facet_count": 6,
@@ -6647,7 +6732,7 @@
           "source_cell_count": 7
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 10793,
@@ -6846,8 +6931,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "weighted two-line configuration normality theorem",
+      "normality_known": true,
       "source_facet_count": 12,
       "loop_source_facet_count": 6,
       "loop_free_source_facet_count": 6,
@@ -6901,7 +6986,7 @@
           "source_cell_count": 7
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 18431,
@@ -7111,8 +7196,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "weighted two-line configuration normality theorem",
+      "normality_known": true,
       "source_facet_count": 12,
       "loop_source_facet_count": 6,
       "loop_free_source_facet_count": 6,
@@ -7166,7 +7251,7 @@
           "source_cell_count": 7
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 7498,
@@ -7472,8 +7557,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "weighted two-line configuration normality theorem",
+      "normality_known": true,
       "source_facet_count": 12,
       "loop_source_facet_count": 6,
       "loop_free_source_facet_count": 6,
@@ -7524,7 +7609,7 @@
           "source_cell_count": 7
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 23094,
@@ -7611,8 +7696,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "complete 35-chart exact Cohen-Macaulay certificate and R1 theorem",
+      "normality_known": true,
       "source_facet_count": 13,
       "loop_source_facet_count": 7,
       "loop_free_source_facet_count": 6,
@@ -7629,7 +7714,7 @@
       "relative_complex_jump_source_stratum_count": 0,
       "maximal_relative_complex_jump_source_stratum": [],
       "relative_complex_jump_dimension_count": [],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 8099,
@@ -7934,8 +8019,8 @@
           6
         ]
       ],
-      "normality_reason": null,
-      "normality_known": false,
+      "normality_reason": "weighted two-line configuration normality theorem",
+      "normality_known": true,
       "source_facet_count": 12,
       "loop_source_facet_count": 6,
       "loop_free_source_facet_count": 6,
@@ -7986,7 +8071,7 @@
           "source_cell_count": 7
         }
       ],
-      "positive_geometry_proved": false
+      "positive_geometry_proved": true
     },
     {
       "id": 26381,

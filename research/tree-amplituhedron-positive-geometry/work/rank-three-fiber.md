@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. Scope: the corank-one case \((k,n,m)=(3,8,4)\). Status: complete case argument for constancy of the positive-cell fiber dimension, with geometric consequences; independent review pending. No novelty claim is made.
 
+The later [positive-twist argument](twist-fiber-rigidity.md) extends this conclusion to every rank in the corank-one tree family and gives a uniform matroid formula. The present note retains the explicit rank-three polygon and antiparallel case analysis.
+
 ## Result
 
 Let \(\Pi_{\mathcal M}^{>0}\) be any positive rank-three positroid cell, and let \(Z\) be any positive \(8\times7\) external matrix. The dimension of the fiber of
@@ -211,4 +213,4 @@ All ordered \(3\times3\) minors and all ranks are computed exactly over the rati
 
 This closes the proposed interior rank-jump search at \(k=3,n=8\). Rank changes for a fixed larger positroid variety can still occur when the source approaches one of its boundary cells; the theorem concerns each cell with its own minimal positroid variety.
 
-The unresolved issues are image overlap, frontier compatibility, parent-specific regularization, and recursive residues. Smooth contractible cell images do not by themselves prove that all boundary pairs are positive geometries. A genuinely new interior fiber-jump mechanism, if it exists in the corank-one tree family, must first occur at \(k\geq4\).
+Subsequent work resolves the frontier and recursive-region identification for birational images through the [Vietoris–Begle theorem](rank-three-u-closure.md). The positive-twist argument excludes this interior fiber-jump mechanism in every rank of the corank-one tree family. Normality of the relevant image closures, gluing for positive-dimensional generic fibers, and higher-corank projections remain unresolved in general; smooth contractible cell images alone do not prove the full positive-geometry proposition.

@@ -153,9 +153,9 @@ r_J<\min(k,|J|)}}
 
 Intervals with full possible rank impose no condition. It is enough to use a defining family of cyclic-interval rank conditions for \(\Pi\).
 
-Equation (9) gives a focused test for the unresolved locus: find a fixed positive positroid cell on which the dimension of this intersection of interval column spans increases, or prove that it is constant. The ranks of the individual spans are fixed by the source matroid; the dimension of a multiple intersection is not automatically determined by those individual ranks. Positivity may impose further restrictions, but none is asserted here.
+Equation (9) originally supplied a rank-jump search: the dimension of a multiple intersection is not determined by the individual ranks for arbitrary configurations. The subsequent [twist formula](twist-fiber-rigidity.md) resolves that search for positive positroid cells in every rank. Each interval annihilator has a basis of selected columns of the positive left twist, so the intersection dimension is a matroid rank calculation and is constant on the cell.
 
-For rank two, the only nontrivial proper column spans are parallel-class lines. Distinct such lines have zero intersection, while a single line gives a one-dimensional fiber direction. Thus the fiber direction is constant on every rank-two positive positroid cell. The subsequent [rank-three argument](rank-three-fiber.md) proves constancy also for every positive rank-three positroid cell, with the corank-one application $(k,n)=(3,8)$. An interior rank-jump search based on (9) must therefore start at $k\geq4$.
+For rank two, the only nontrivial proper column spans are parallel-class lines. Distinct such lines have zero intersection, while a single line gives a one-dimensional fiber direction. The [rank-three argument](rank-three-fiber.md) gave a separate polygon proof. The newer twist theorem covers both cases and every $k\geq4$ for $n=k+5$; no interior fiber jump of this kind remains available as a corank-one obstruction.
 
 ## A vertex image chart through every positive point
 
@@ -237,6 +237,6 @@ The earlier consecutive-five contact illustrates this criterion. \(D_{1245}\) va
 
 ## Remaining target
 
-The strongest concrete target from this route is the interval-span intersection (9), followed by the real geometry of its image rank-drop locus. A positive cell with nonconstant \(\dim U(C)\) would identify a controlled place to investigate normalization and recursive residue behavior. Conversely, a constant-rank theorem on positive positroid cells, combined with a theorem governing how their images cover regularized boundaries, would substantially weaken both universality and oriented-multiplicity obstruction routes.
+The interval-span target (9) is now settled by [twist-fiber-rigidity.md](twist-fiber-rigidity.md), including relative closed-parent fibers along every positive descendant cell. Combined with the completed-graph $R_1$ theorem and the Vietoris–Begle argument, it identifies every positive-cell image with the actual interior of its closed image throughout $n=k+5$. For birational projections, the actual recursive boundary pairs follow noncollapsed source-facet chains. Their remaining algebraic requirement is normality, equivalently $S_2$.
 
-Even if every individual image is well behaved on its maximal-rank open set, boundary regularization and overlap can select proper semialgebraic portions of an image. Those selections are not covered by stable rationality of the whole image. Establishing their structure remains essential.
+For positive-dimensional generic fibers, source-boundary images can still cover target-interior points, so the birational boundary rule is not extended to those maps. Gluing, regularization for such images, and projections with higher-dimensional external kernel remain separate issues in the universal proposition.

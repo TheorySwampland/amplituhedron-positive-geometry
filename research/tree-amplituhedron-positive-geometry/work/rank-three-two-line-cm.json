@@ -1,0 +1,3394 @@
+{
+  "19073_ones_heuristic": {
+    "case": 19073,
+    "model": {
+      "parallel_class": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "rank_two_flat": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "central_class": [
+        3,
+        4
+      ],
+      "original_to_computed_label": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        3,
+        4
+      ]
+    },
+    "kernel": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "external_matrix": "first seven rows I_7; row eight (-1,-1,-1,-1,-1,-1,-1)",
+    "base_field": "QQ",
+    "sage_version": "10.9",
+    "source_nonbases": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        1,
+        7,
+        8
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        5,
+        6
+      ],
+      [
+        2,
+        7,
+        8
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        3,
+        4,
+        7
+      ],
+      [
+        3,
+        4,
+        8
+      ],
+      [
+        3,
+        5,
+        6
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        3,
+        5,
+        8
+      ],
+      [
+        3,
+        6,
+        7
+      ],
+      [
+        3,
+        6,
+        8
+      ],
+      [
+        3,
+        7,
+        8
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        4,
+        5,
+        8
+      ],
+      [
+        4,
+        6,
+        7
+      ],
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        4,
+        7,
+        8
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        5,
+        6,
+        8
+      ],
+      [
+        5,
+        7,
+        8
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "incidence_monomial_order": "lex, u1,u2,u3 before all target variables",
+    "groebner_algorithm": "singular:slimgb",
+    "image_monomial_order": "degrevlex",
+    "resolution_algorithm": "heuristic",
+    "singular_resolution_command": "minres(res(std(module),0))",
+    "executed_command": "/usr/local/bin/sage /tmp/two_line_19073_all.sage",
+    "archived_executed_script": "work/rank-three-two-line-cm-19073.sage",
+    "archived_script_sha256": "7d92f499585c67ea0ad82e1750e66532af5fa4943d95e52a4c284fa30d4e4f72",
+    "reproduction_command": "uv run sage -python work/rank-three-two-line-cm.py --case 19073 --kernel ones",
+    "complete_standard_chart_cover": true,
+    "nonempty_chart_count": 25,
+    "empty_chart_count": 10,
+    "chart": [
+      {
+        "pivot": [
+          1,
+          2,
+          3
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          9,
+          20,
+          19,
+          9,
+          2
+        ],
+        "generator_count": 10,
+        "generators": [
+          "y14 + y24 + y34 - 1",
+          "y24*y15 + y24*y25 + y34*y25 - y25",
+          "y24*y25*y36*y37 - y24*y25*y37 - y24*y35*y26*y37 + y24*y35*y27 + y24*y26*y37 - y24*y36*y27 - y34*y25*y36*y27 + y34*y35*y26*y27 + y25*y36*y27 - y35*y26*y27",
+          "y24*y16 + y24*y26 + y34*y26 - y26",
+          "y24*y17 + y24*y27 + y34*y27 - y27",
+          "y15*y26 - y25*y16",
+          "y15*y36*y17 + y15*y36*y37 - y15*y37 - y25*y36*y27 - y25*y36*y37 + y25*y37 - y35*y16*y17 - y35*y16*y37 + y35*y26*y27 + y35*y26*y37 + y35*y17 - y35*y27 + y16*y37 - y26*y37 - y36*y17 + y36*y27",
+          "y15*y27 - y25*y17",
+          "y25*y36*y17 + y25*y36*y27 + y25*y36*y37 - y25*y37 - y35*y26*y17 - y35*y26*y27 - y35*y26*y37 + y35*y27 + y26*y37 - y36*y27",
+          "y16*y27 - y26*y17"
+        ],
+        "seconds": 0.3087301254272461,
+        "ambient_dimension": 12,
+        "variables": [
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          1,
+          2,
+          4
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          9,
+          20,
+          19,
+          9,
+          2
+        ],
+        "generator_count": 10,
+        "generators": [
+          "y13 + y23 + y33 - 1",
+          "y23*y15 + y23*y25 + y33*y25 - y25",
+          "y23*y25*y36*y37 - y23*y25*y37 - y23*y35*y26*y37 + y23*y35*y27 + y23*y26*y37 - y23*y36*y27 - y33*y25*y36*y27 + y33*y35*y26*y27 + y25*y36*y27 - y35*y26*y27",
+          "y23*y16 + y23*y26 + y33*y26 - y26",
+          "y23*y17 + y23*y27 + y33*y27 - y27",
+          "y15*y26 - y25*y16",
+          "y15*y36*y17 + y15*y36*y37 - y15*y37 - y25*y36*y27 - y25*y36*y37 + y25*y37 - y35*y16*y17 - y35*y16*y37 + y35*y26*y27 + y35*y26*y37 + y35*y17 - y35*y27 + y16*y37 - y26*y37 - y36*y17 + y36*y27",
+          "y15*y27 - y25*y17",
+          "y25*y36*y17 + y25*y36*y27 + y25*y36*y37 - y25*y37 - y35*y26*y17 - y35*y26*y27 - y35*y26*y37 + y35*y27 + y26*y37 - y36*y27",
+          "y16*y27 - y26*y17"
+        ],
+        "seconds": 0.024693965911865234,
+        "ambient_dimension": 12,
+        "variables": [
+          "y13",
+          "y23",
+          "y33",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          1,
+          2,
+          5
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          11,
+          26,
+          26,
+          14,
+          4
+        ],
+        "generator_count": 17,
+        "generators": [
+          "y13*y24 - y23*y14",
+          "y13*y34 + y23*y34 - y33*y14 - y33*y24 + y33 - y34",
+          "y13*y16*y37 - y23*y26*y37 - y33*y16*y17 + y33*y16*y37 + y33*y26*y27 - y33*y26*y37 - y33*y36*y17 + y33*y36*y27 + y33*y17 - y33*y27 - y16*y37 + y26*y37",
+          "y13*y26 - y23*y16",
+          "y13*y27 - y23*y17",
+          "y23*y14*y34 + y23*y24*y34 - y33*y14*y24 - y33*y24^2 + y33*y24 - y24*y34",
+          "y23*y34*y16 + y23*y34*y26 - y33*y24*y16 - y33*y24*y26 + y33*y26 - y34*y26",
+          "y23*y34*y26*y37 - y23*y34*y36*y27 + y23*y34*y27 - y23*y26*y37 - y33*y24*y26*y37 + y33*y24*y36*y27 - y33*y24*y27 + y33*y26*y27 + y24*y26*y37 - y34*y26*y27",
+          "y23*y34*y17 + y23*y34*y27 - y33*y24*y17 - y33*y24*y27 + y33*y27 - y34*y27",
+          "y23*y16*y37 + y23*y26*y37 - y33*y26*y17 - y33*y26*y27 + y33*y26*y37 - y33*y36*y27 + y33*y27 - y26*y37",
+          "y23*y26*y17*y37 + y23*y26*y27*y37 - y33*y26*y17*y27 - y33*y26*y27^2 + y33*y26*y27*y37 - y33*y36*y27^2 + y33*y27^2 - y26*y27*y37",
+          "y14*y16*y37 - y24*y26*y37 - y34*y16*y17 + y34*y16*y37 + y34*y26*y27 - y34*y26*y37 - y34*y36*y17 + y34*y36*y27 + y34*y17 - y34*y27 - y16*y37 + y26*y37",
+          "y14*y26 - y24*y16",
+          "y14*y27 - y24*y17",
+          "y24*y16*y37 + y24*y26*y37 - y34*y26*y17 - y34*y26*y27 + y34*y26*y37 - y34*y36*y27 + y34*y27 - y26*y37",
+          "y24*y26*y17*y37 + y24*y26*y27*y37 - y34*y26*y17*y27 - y34*y26*y27^2 + y34*y26*y27*y37 - y34*y36*y27^2 + y34*y27^2 - y26*y27*y37",
+          "y16*y27 - y26*y17"
+        ],
+        "seconds": 130.42672419548035,
+        "ambient_dimension": 12,
+        "variables": [
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          1,
+          2,
+          6
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          11,
+          26,
+          26,
+          14,
+          4
+        ],
+        "generator_count": 17,
+        "generators": [
+          "y13*y24 - y23*y14",
+          "y13*y34 + y23*y34 - y33*y14 - y33*y24 + y33 - y34",
+          "y13*y15*y37 - y23*y25*y37 - y33*y15*y17 + y33*y15*y37 + y33*y25*y27 - y33*y25*y37 - y33*y35*y17 + y33*y35*y27 + y33*y17 - y33*y27 - y15*y37 + y25*y37",
+          "y13*y25 - y23*y15",
+          "y13*y27 - y23*y17",
+          "y23*y14*y34 + y23*y24*y34 - y33*y14*y24 - y33*y24^2 + y33*y24 - y24*y34",
+          "y23*y34*y15 + y23*y34*y25 - y33*y24*y15 - y33*y24*y25 + y33*y25 - y34*y25",
+          "y23*y34*y25*y37 - y23*y34*y35*y27 + y23*y34*y27 - y23*y25*y37 - y33*y24*y25*y37 + y33*y24*y35*y27 - y33*y24*y27 + y33*y25*y27 + y24*y25*y37 - y34*y25*y27",
+          "y23*y34*y17 + y23*y34*y27 - y33*y24*y17 - y33*y24*y27 + y33*y27 - y34*y27",
+          "y23*y15*y37 + y23*y25*y37 - y33*y25*y17 - y33*y25*y27 + y33*y25*y37 - y33*y35*y27 + y33*y27 - y25*y37",
+          "y23*y25*y17*y37 + y23*y25*y27*y37 - y33*y25*y17*y27 - y33*y25*y27^2 + y33*y25*y27*y37 - y33*y35*y27^2 + y33*y27^2 - y25*y27*y37",
+          "y14*y15*y37 - y24*y25*y37 - y34*y15*y17 + y34*y15*y37 + y34*y25*y27 - y34*y25*y37 - y34*y35*y17 + y34*y35*y27 + y34*y17 - y34*y27 - y15*y37 + y25*y37",
+          "y14*y25 - y24*y15",
+          "y14*y27 - y24*y17",
+          "y24*y15*y37 + y24*y25*y37 - y34*y25*y17 - y34*y25*y27 + y34*y25*y37 - y34*y35*y27 + y34*y27 - y25*y37",
+          "y24*y25*y17*y37 + y24*y25*y27*y37 - y34*y25*y17*y27 - y34*y25*y27^2 + y34*y25*y27*y37 - y34*y35*y27^2 + y34*y27^2 - y25*y27*y37",
+          "y15*y27 - y25*y17"
+        ],
+        "seconds": 149.73558497428894,
+        "ambient_dimension": 12,
+        "variables": [
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          1,
+          2,
+          7
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          11,
+          24,
+          22,
+          11,
+          3
+        ],
+        "generator_count": 17,
+        "generators": [
+          "y13*y24 - y23*y14",
+          "y13*y34 + y23*y34 - y33*y14 - y33*y24 + y33 - y34",
+          "y13*y15*y36 - y13*y35*y16 - y23*y25*y36 + y23*y35*y26 + y33*y15 - y33*y25 - y33*y16 + y33*y26 - y15*y36 + y25*y36 + y35*y16 - y35*y26",
+          "y13*y25 - y23*y15",
+          "y13*y26 - y23*y16",
+          "y23*y14*y34 + y23*y24*y34 - y33*y14*y24 - y33*y24^2 + y33*y24 - y24*y34",
+          "y23*y34*y15 + y23*y34*y26 + y23*y25*y36 - y23*y35*y26 - y33*y24*y15 - y33*y24*y26 + y33*y25 - y24*y25*y36 + y24*y35*y26 - y34*y25",
+          "y23*y34*y25 - y23*y34*y26 - y23*y25*y36 + y23*y35*y26 - y33*y24*y25 + y33*y24*y26 + y24*y25*y36 - y24*y35*y26",
+          "y23*y34*y16 + y23*y34*y26 - y33*y24*y16 - y33*y24*y26 + y33*y26 - y34*y26",
+          "y23*y15*y36 + y23*y25*y36 - y23*y35*y16 - y23*y35*y26 + y33*y25 - y33*y26 - y25*y36 + y35*y26",
+          "y23*y25*y16*y36 + y23*y25*y26*y36 - y23*y35*y16*y26 - y23*y35*y26^2 + y33*y25*y26 - y33*y26^2 - y25*y26*y36 + y35*y26^2",
+          "y14*y15*y36 - y14*y35*y16 - y24*y25*y36 + y24*y35*y26 + y34*y15 - y34*y25 - y34*y16 + y34*y26 - y15*y36 + y25*y36 + y35*y16 - y35*y26",
+          "y14*y25 - y24*y15",
+          "y14*y26 - y24*y16",
+          "y24*y15*y36 + y24*y25*y36 - y24*y35*y16 - y24*y35*y26 + y34*y25 - y34*y26 - y25*y36 + y35*y26",
+          "y24*y25*y16*y36 + y24*y25*y26*y36 - y24*y35*y16*y26 - y24*y35*y26^2 + y34*y25*y26 - y34*y26^2 - y25*y26*y36 + y35*y26^2",
+          "y15*y26 - y25*y16"
+        ],
+        "seconds": 22.58803915977478,
+        "ambient_dimension": 12,
+        "variables": [
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          1,
+          3,
+          4
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          5,
+          10,
+          10,
+          5,
+          1
+        ],
+        "generator_count": 5,
+        "generators": [
+          "y12 + y22 + y32 - 1",
+          "y15",
+          "y25*y36*y27 + y25*y36*y37 - y25*y37 - y35*y26*y27 - y35*y26*y37 + y35*y27 + y26*y37 - y36*y27",
+          "y16",
+          "y17"
+        ],
+        "seconds": 0.02280116081237793,
+        "ambient_dimension": 12,
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          1,
+          3,
+          5
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 6,
+        "generators": [
+          "y12*y34 + y22*y34 - y32*y24 + y32 - y34",
+          "y12*y26*y37 + y22*y26*y37 - y32*y26*y27 + y32*y26*y37 - y32*y36*y27 + y32*y27 - y26*y37",
+          "y14",
+          "y24*y26*y37 - y34*y26*y27 + y34*y26*y37 - y34*y36*y27 + y34*y27 - y26*y37",
+          "y16",
+          "y17"
+        ],
+        "seconds": 0.02379894256591797,
+        "ambient_dimension": 12,
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y14",
+          "y24",
+          "y34",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          1,
+          3,
+          6
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 6,
+        "generators": [
+          "y12*y34 + y22*y34 - y32*y24 + y32 - y34",
+          "y12*y25*y37 + y22*y25*y37 - y32*y25*y27 + y32*y25*y37 - y32*y35*y27 + y32*y27 - y25*y37",
+          "y14",
+          "y24*y25*y37 - y34*y25*y27 + y34*y25*y37 - y34*y35*y27 + y34*y27 - y25*y37",
+          "y15",
+          "y17"
+        ],
+        "seconds": 0.023038864135742188,
+        "ambient_dimension": 12,
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          1,
+          3,
+          7
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 6,
+        "generators": [
+          "y12*y34 + y22*y34 - y32*y24 + y32 - y34",
+          "y12*y25*y36 - y12*y35*y26 + y22*y25*y36 - y22*y35*y26 + y32*y25 - y32*y26 - y25*y36 + y35*y26",
+          "y14",
+          "y24*y25*y36 - y24*y35*y26 + y34*y25 - y34*y26 - y25*y36 + y35*y26",
+          "y15",
+          "y16"
+        ],
+        "seconds": 0.02225470542907715,
+        "ambient_dimension": 12,
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          1,
+          4,
+          5
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 6,
+        "generators": [
+          "y12*y33 + y22*y33 - y32*y23 + y32 - y33",
+          "y12*y26*y37 + y22*y26*y37 - y32*y26*y27 + y32*y26*y37 - y32*y36*y27 + y32*y27 - y26*y37",
+          "y13",
+          "y23*y26*y37 - y33*y26*y27 + y33*y26*y37 - y33*y36*y27 + y33*y27 - y26*y37",
+          "y16",
+          "y17"
+        ],
+        "seconds": 0.022984981536865234,
+        "ambient_dimension": 12,
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          1,
+          4,
+          6
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 6,
+        "generators": [
+          "y12*y33 + y22*y33 - y32*y23 + y32 - y33",
+          "y12*y25*y37 + y22*y25*y37 - y32*y25*y27 + y32*y25*y37 - y32*y35*y27 + y32*y27 - y25*y37",
+          "y13",
+          "y23*y25*y37 - y33*y25*y27 + y33*y25*y37 - y33*y35*y27 + y33*y27 - y25*y37",
+          "y15",
+          "y17"
+        ],
+        "seconds": 0.022431135177612305,
+        "ambient_dimension": 12,
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y15",
+          "y25",
+          "y35",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          1,
+          4,
+          7
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 6,
+        "generators": [
+          "y12*y33 + y22*y33 - y32*y23 + y32 - y33",
+          "y12*y25*y36 - y12*y35*y26 + y22*y25*y36 - y22*y35*y26 + y32*y25 - y32*y26 - y25*y36 + y35*y26",
+          "y13",
+          "y23*y25*y36 - y23*y35*y26 + y33*y25 - y33*y26 - y25*y36 + y35*y26",
+          "y15",
+          "y16"
+        ],
+        "seconds": 0.021841049194335938,
+        "ambient_dimension": 12,
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          1,
+          5,
+          6
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 7,
+        "generators": [
+          "y12*y23*y34 - y12*y33*y24 - y22*y33 + y22*y34 + y32*y23 - y32*y24 - y23*y34 + y33*y24",
+          "y12*y23*y37 - y12*y33*y27 - y22*y33*y27 - y22*y33*y37 + y22*y37 + y32*y23*y27 + y32*y23*y37 - y32*y27 - y23*y37 + y33*y27",
+          "y12*y24*y37 - y12*y34*y27 - y22*y34*y27 - y22*y34*y37 + y22*y37 + y32*y24*y27 + y32*y24*y37 - y32*y27 - y24*y37 + y34*y27",
+          "y13",
+          "y23*y34*y27 + y23*y34*y37 - y23*y37 - y33*y24*y27 - y33*y24*y37 + y33*y27 + y24*y37 - y34*y27",
+          "y14",
+          "y17"
+        ],
+        "seconds": 0.024716854095458984,
+        "ambient_dimension": 12,
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          1,
+          5,
+          7
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 7,
+        "generators": [
+          "y12*y23*y34 - y12*y33*y24 - y22*y33 + y22*y34 + y32*y23 - y32*y24 - y23*y34 + y33*y24",
+          "y12*y23*y36 + y22*y33*y26 - y22*y33 + y22*y36 - y32*y23*y26 + y32*y23 - y23*y36",
+          "y12*y24*y36 + y22*y34*y26 - y22*y34 + y22*y36 - y32*y24*y26 + y32*y24 - y24*y36",
+          "y13",
+          "y23*y34*y26 - y23*y34 + y23*y36 - y33*y24*y26 + y33*y24 - y24*y36",
+          "y14",
+          "y16"
+        ],
+        "seconds": 0.027566194534301758,
+        "ambient_dimension": 12,
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y16",
+          "y26",
+          "y36"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          1,
+          6,
+          7
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 7,
+        "generators": [
+          "y12*y23*y34 - y12*y33*y24 - y22*y33 + y22*y34 + y32*y23 - y32*y24 - y23*y34 + y33*y24",
+          "y12*y23*y35 + y22*y33*y25 - y22*y33 + y22*y35 - y32*y23*y25 + y32*y23 - y23*y35",
+          "y12*y24*y35 + y22*y34*y25 - y22*y34 + y22*y35 - y32*y24*y25 + y32*y24 - y24*y35",
+          "y13",
+          "y23*y34*y25 - y23*y34 + y23*y35 - y33*y24*y25 + y33*y24 - y24*y35",
+          "y14",
+          "y15"
+        ],
+        "seconds": 0.030642986297607422,
+        "ambient_dimension": 12,
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          2,
+          3,
+          4
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          5,
+          10,
+          10,
+          5,
+          1
+        ],
+        "generator_count": 5,
+        "generators": [
+          "y11 + y21 + y31 - 1",
+          "y15",
+          "y25*y36*y27 + y25*y36*y37 - y25*y37 - y35*y26*y27 - y35*y26*y37 + y35*y27 + y26*y37 - y36*y27",
+          "y16",
+          "y17"
+        ],
+        "seconds": 0.02805614471435547,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          2,
+          3,
+          5
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 6,
+        "generators": [
+          "y11*y34 + y21*y34 - y31*y24 + y31 - y34",
+          "y11*y26*y37 + y21*y26*y37 - y31*y26*y27 + y31*y26*y37 - y31*y36*y27 + y31*y27 - y26*y37",
+          "y14",
+          "y24*y26*y37 - y34*y26*y27 + y34*y26*y37 - y34*y36*y27 + y34*y27 - y26*y37",
+          "y16",
+          "y17"
+        ],
+        "seconds": 0.03252816200256348,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y14",
+          "y24",
+          "y34",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          2,
+          3,
+          6
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 6,
+        "generators": [
+          "y11*y34 + y21*y34 - y31*y24 + y31 - y34",
+          "y11*y25*y37 + y21*y25*y37 - y31*y25*y27 + y31*y25*y37 - y31*y35*y27 + y31*y27 - y25*y37",
+          "y14",
+          "y24*y25*y37 - y34*y25*y27 + y34*y25*y37 - y34*y35*y27 + y34*y27 - y25*y37",
+          "y15",
+          "y17"
+        ],
+        "seconds": 0.02528095245361328,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          2,
+          3,
+          7
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 6,
+        "generators": [
+          "y11*y34 + y21*y34 - y31*y24 + y31 - y34",
+          "y11*y25*y36 - y11*y35*y26 + y21*y25*y36 - y21*y35*y26 + y31*y25 - y31*y26 - y25*y36 + y35*y26",
+          "y14",
+          "y24*y25*y36 - y24*y35*y26 + y34*y25 - y34*y26 - y25*y36 + y35*y26",
+          "y15",
+          "y16"
+        ],
+        "seconds": 0.023942947387695312,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          2,
+          4,
+          5
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 6,
+        "generators": [
+          "y11*y33 + y21*y33 - y31*y23 + y31 - y33",
+          "y11*y26*y37 + y21*y26*y37 - y31*y26*y27 + y31*y26*y37 - y31*y36*y27 + y31*y27 - y26*y37",
+          "y13",
+          "y23*y26*y37 - y33*y26*y27 + y33*y26*y37 - y33*y36*y27 + y33*y27 - y26*y37",
+          "y16",
+          "y17"
+        ],
+        "seconds": 0.023650169372558594,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y13",
+          "y23",
+          "y33",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          2,
+          4,
+          6
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 6,
+        "generators": [
+          "y11*y33 + y21*y33 - y31*y23 + y31 - y33",
+          "y11*y25*y37 + y21*y25*y37 - y31*y25*y27 + y31*y25*y37 - y31*y35*y27 + y31*y27 - y25*y37",
+          "y13",
+          "y23*y25*y37 - y33*y25*y27 + y33*y25*y37 - y33*y35*y27 + y33*y27 - y25*y37",
+          "y15",
+          "y17"
+        ],
+        "seconds": 0.025141000747680664,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y13",
+          "y23",
+          "y33",
+          "y15",
+          "y25",
+          "y35",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          2,
+          4,
+          7
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 6,
+        "generators": [
+          "y11*y33 + y21*y33 - y31*y23 + y31 - y33",
+          "y11*y25*y36 - y11*y35*y26 + y21*y25*y36 - y21*y35*y26 + y31*y25 - y31*y26 - y25*y36 + y35*y26",
+          "y13",
+          "y23*y25*y36 - y23*y35*y26 + y33*y25 - y33*y26 - y25*y36 + y35*y26",
+          "y15",
+          "y16"
+        ],
+        "seconds": 0.022363901138305664,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y13",
+          "y23",
+          "y33",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          2,
+          5,
+          6
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 7,
+        "generators": [
+          "y11*y23*y34 - y11*y33*y24 - y21*y33 + y21*y34 + y31*y23 - y31*y24 - y23*y34 + y33*y24",
+          "y11*y23*y37 - y11*y33*y27 - y21*y33*y27 - y21*y33*y37 + y21*y37 + y31*y23*y27 + y31*y23*y37 - y31*y27 - y23*y37 + y33*y27",
+          "y11*y24*y37 - y11*y34*y27 - y21*y34*y27 - y21*y34*y37 + y21*y37 + y31*y24*y27 + y31*y24*y37 - y31*y27 - y24*y37 + y34*y27",
+          "y13",
+          "y23*y34*y27 + y23*y34*y37 - y23*y37 - y33*y24*y27 - y33*y24*y37 + y33*y27 + y24*y37 - y34*y27",
+          "y14",
+          "y17"
+        ],
+        "seconds": 0.023600101470947266,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          2,
+          5,
+          7
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 7,
+        "generators": [
+          "y11*y23*y34 - y11*y33*y24 - y21*y33 + y21*y34 + y31*y23 - y31*y24 - y23*y34 + y33*y24",
+          "y11*y23*y36 + y21*y33*y26 - y21*y33 + y21*y36 - y31*y23*y26 + y31*y23 - y23*y36",
+          "y11*y24*y36 + y21*y34*y26 - y21*y34 + y21*y36 - y31*y24*y26 + y31*y24 - y24*y36",
+          "y13",
+          "y23*y34*y26 - y23*y34 + y23*y36 - y33*y24*y26 + y33*y24 - y24*y36",
+          "y14",
+          "y16"
+        ],
+        "seconds": 0.023538827896118164,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y16",
+          "y26",
+          "y36"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          2,
+          6,
+          7
+        ],
+        "empty": false,
+        "dimension": 7,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "generator_count": 7,
+        "generators": [
+          "y11*y23*y34 - y11*y33*y24 - y21*y33 + y21*y34 + y31*y23 - y31*y24 - y23*y34 + y33*y24",
+          "y11*y23*y35 + y21*y33*y25 - y21*y33 + y21*y35 - y31*y23*y25 + y31*y23 - y23*y35",
+          "y11*y24*y35 + y21*y34*y25 - y21*y34 + y21*y35 - y31*y24*y25 + y31*y24 - y24*y35",
+          "y13",
+          "y23*y34*y25 - y23*y34 + y23*y35 - y33*y24*y25 + y33*y24 - y24*y35",
+          "y14",
+          "y15"
+        ],
+        "seconds": 0.023238182067871094,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35"
+        ],
+        "codimension": 5
+      },
+      {
+        "pivot": [
+          3,
+          4,
+          5
+        ],
+        "empty": true,
+        "seconds": 0.012241125106811523,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ]
+      },
+      {
+        "pivot": [
+          3,
+          4,
+          6
+        ],
+        "empty": true,
+        "seconds": 0.009065866470336914,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y15",
+          "y25",
+          "y35",
+          "y17",
+          "y27",
+          "y37"
+        ]
+      },
+      {
+        "pivot": [
+          3,
+          4,
+          7
+        ],
+        "empty": true,
+        "seconds": 0.008866071701049805,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36"
+        ]
+      },
+      {
+        "pivot": [
+          3,
+          5,
+          6
+        ],
+        "empty": true,
+        "seconds": 0.00868988037109375,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y14",
+          "y24",
+          "y34",
+          "y17",
+          "y27",
+          "y37"
+        ]
+      },
+      {
+        "pivot": [
+          3,
+          5,
+          7
+        ],
+        "empty": true,
+        "seconds": 0.008975982666015625,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y14",
+          "y24",
+          "y34",
+          "y16",
+          "y26",
+          "y36"
+        ]
+      },
+      {
+        "pivot": [
+          3,
+          6,
+          7
+        ],
+        "empty": true,
+        "seconds": 0.008505105972290039,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35"
+        ]
+      },
+      {
+        "pivot": [
+          4,
+          5,
+          6
+        ],
+        "empty": true,
+        "seconds": 0.008736133575439453,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y17",
+          "y27",
+          "y37"
+        ]
+      },
+      {
+        "pivot": [
+          4,
+          5,
+          7
+        ],
+        "empty": true,
+        "seconds": 0.009228944778442383,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y16",
+          "y26",
+          "y36"
+        ]
+      },
+      {
+        "pivot": [
+          4,
+          6,
+          7
+        ],
+        "empty": true,
+        "seconds": 0.008727073669433594,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y15",
+          "y25",
+          "y35"
+        ]
+      },
+      {
+        "pivot": [
+          5,
+          6,
+          7
+        ],
+        "empty": true,
+        "seconds": 0.008751869201660156,
+        "ambient_dimension": 12,
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34"
+        ]
+      }
+    ]
+  },
+  "23094_ones_heuristic": {
+    "case": 23094,
+    "model": {
+      "parallel_class": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "rank_two_flat": [
+        [
+          1,
+          2,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "central_class": [
+        2
+      ],
+      "original_to_computed_label": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "kernel": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "external_matrix": "first seven rows I_7; row eight is minus kernel[0:7]/kernel[7]",
+    "base_field": "QQ",
+    "sage_version": "10.9",
+    "source_nonbases": [
+      [
+        1,
+        2,
+        7
+      ],
+      [
+        1,
+        2,
+        8
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        1,
+        7,
+        8
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        2,
+        5,
+        6
+      ],
+      [
+        2,
+        7,
+        8
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        3,
+        4,
+        7
+      ],
+      [
+        3,
+        4,
+        8
+      ],
+      [
+        3,
+        5,
+        6
+      ],
+      [
+        3,
+        7,
+        8
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        7,
+        8
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        5,
+        6,
+        8
+      ],
+      [
+        5,
+        7,
+        8
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "incidence_monomial_order": "lex, u1,u2,u3 before all target variables",
+    "groebner_algorithm": "singular:slimgb",
+    "image_monomial_order": "degrevlex",
+    "resolution_algorithm": "heuristic",
+    "singular_resolution_command": "minres(res(std(module),0))",
+    "complete_standard_chart_cover": true,
+    "chart": [
+      {
+        "pivot": [
+          1,
+          2,
+          3
+        ],
+        "variables": [
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.15802454203367233,
+        "generators": [
+          "y14*y25 + y14*y36 - y14 - y24*y15 + y34*y15*y36 - y34*y15 - y34*y35*y16 - y15*y36 + y15 + y35*y16",
+          "y14*y35 - y14*y36 - y34*y15*y36 + y34*y35*y16 + y15*y36 - y35*y16",
+          "y14*y26 + y14*y36 - y14 - y24*y16 - y34*y16 + y16",
+          "y14*y27 - y24*y17",
+          "y24*y15*y27 - y24*y25*y17 - y24*y36*y17 + y24*y17 + y34*y15*y27 - y34*y25*y36*y17 + y34*y35*y26*y17 - y15*y27 + y25*y36*y17 - y35*y26*y17",
+          "y24*y35 - y24*y36 - y34*y25*y36 + y34*y35*y26 + y25*y36 - y35*y26",
+          "y24*y16*y27 - y24*y26*y17 - y24*y36*y17 + y24*y17 + y34*y16*y27 - y16*y27",
+          "y15*y26 + y15*y36 - y15 - y25*y16 - y35*y16 + y16",
+          "y15*y36*y27 - y25*y36*y17 - y35*y16*y27 + y35*y26*y17",
+          "y25*y16*y36*y27 - y25*y26*y36*y17 - y25*y36^2*y17 + y25*y36*y17 - y35*y16*y26*y27 + y35*y16*y27 + y35*y26^2*y17 + y35*y26*y36*y17 - y35*y26*y17 - y16*y36*y27",
+          "y37"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          8,
+          19,
+          21,
+          12,
+          3
+        ],
+        "resolution_seconds": 0.013151999795809388,
+        "seconds": 0.2926560831256211
+      },
+      {
+        "pivot": [
+          1,
+          2,
+          4
+        ],
+        "variables": [
+          "y13",
+          "y23",
+          "y33",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.004846999887377024,
+        "generators": [
+          "y13*y25 + y13*y36 - y13 - y23*y15 + y33*y15*y36 - y33*y15 - y33*y35*y16 - y15*y36 + y15 + y35*y16",
+          "y13*y35 - y13*y36 - y33*y15*y36 + y33*y35*y16 + y15*y36 - y35*y16",
+          "y13*y26 + y13*y36 - y13 - y23*y16 - y33*y16 + y16",
+          "y13*y27 - y23*y17",
+          "y23*y15*y27 - y23*y25*y17 - y23*y36*y17 + y23*y17 + y33*y15*y27 - y33*y25*y36*y17 + y33*y35*y26*y17 - y15*y27 + y25*y36*y17 - y35*y26*y17",
+          "y23*y35 - y23*y36 - y33*y25*y36 + y33*y35*y26 + y25*y36 - y35*y26",
+          "y23*y16*y27 - y23*y26*y17 - y23*y36*y17 + y23*y17 + y33*y16*y27 - y16*y27",
+          "y15*y26 + y15*y36 - y15 - y25*y16 - y35*y16 + y16",
+          "y15*y36*y27 - y25*y36*y17 - y35*y16*y27 + y35*y26*y17",
+          "y25*y16*y36*y27 - y25*y26*y36*y17 - y25*y36^2*y17 + y25*y36*y17 - y35*y16*y26*y27 + y35*y16*y27 + y35*y26^2*y17 + y35*y26*y36*y17 - y35*y26*y17 - y16*y36*y27",
+          "y37"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          8,
+          19,
+          21,
+          12,
+          3
+        ],
+        "resolution_seconds": 0.011011875001713634,
+        "seconds": 0.023350917035713792
+      },
+      {
+        "pivot": [
+          1,
+          2,
+          5
+        ],
+        "variables": [
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.004736584145575762,
+        "generators": [
+          "y13*y24 + y13*y34 - y13 - y23*y14 - y33*y14 + y14",
+          "y13*y34*y36 - y13*y34 - y33*y14*y36 + y33*y14 - y33*y16 + y34*y16",
+          "y13*y34*y27 - y23*y34*y17 - y33*y14*y27 + y33*y24*y17",
+          "y13*y26 + y13*y36 - y13 - y23*y16 - y33*y16 + y16",
+          "y23*y14*y34*y27 - y23*y24*y34*y17 - y23*y34^2*y17 + y23*y34*y17 - y33*y14*y24*y27 + y33*y14*y27 + y33*y24^2*y17 + y33*y24*y34*y17 - y33*y24*y17 - y14*y34*y27",
+          "y23*y34*y36 - y23*y34 - y33*y24*y36 + y33*y24 - y33*y26 + y34*y26",
+          "y14*y26 + y14*y36 - y14 - y24*y16 - y34*y16 + y16",
+          "y16*y27 - y26*y17",
+          "y37"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          8,
+          19,
+          21,
+          12,
+          3
+        ],
+        "resolution_seconds": 0.01144083309918642,
+        "seconds": 0.02324654092080891
+      },
+      {
+        "pivot": [
+          1,
+          2,
+          6
+        ],
+        "variables": [
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.004949041875079274,
+        "generators": [
+          "y13*y24 + y13*y34 - y13 - y23*y14 - y33*y14 + y14",
+          "y13*y34*y35 - y13*y34 - y33*y14*y35 + y33*y14 - y33*y15 + y34*y15",
+          "y13*y34*y27 - y23*y34*y17 - y33*y14*y27 + y33*y24*y17",
+          "y13*y25 + y13*y35 - y13 - y23*y15 - y33*y15 + y15",
+          "y23*y14*y34*y27 - y23*y24*y34*y17 - y23*y34^2*y17 + y23*y34*y17 - y33*y14*y24*y27 + y33*y14*y27 + y33*y24^2*y17 + y33*y24*y34*y17 - y33*y24*y17 - y14*y34*y27",
+          "y23*y34*y35 - y23*y34 - y33*y24*y35 + y33*y24 - y33*y25 + y34*y25",
+          "y14*y25 + y14*y35 - y14 - y24*y15 - y34*y15 + y15",
+          "y15*y27 - y25*y17",
+          "y37"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          8,
+          19,
+          21,
+          12,
+          3
+        ],
+        "resolution_seconds": 0.010818917071446776,
+        "seconds": 0.023031125077977777
+      },
+      {
+        "pivot": [
+          1,
+          2,
+          7
+        ],
+        "variables": [
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.002819292014464736,
+        "generators": [
+          "1"
+        ],
+        "empty": true,
+        "seconds": 0.007348667131736875
+      },
+      {
+        "pivot": [
+          1,
+          3,
+          4
+        ],
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.0042290829587727785,
+        "generators": [
+          "y12*y25 + y12*y35 - y12 - y22*y15 - y32*y15 + y15",
+          "y12*y26 + y12*y36 - y12 - y22*y16 - y32*y16 + y16",
+          "y22*y15*y36 - y22*y35*y16 + y32*y15*y36 - y32*y15 - y32*y35*y16 + y32*y16",
+          "y22*y25*y36 - y22*y35*y26 + y22*y35 - y22*y36 + y32*y25*y36 - y32*y25 - y32*y35*y26 + y32*y26",
+          "y22*y37 - y32*y27",
+          "y15*y26 + y15*y36 - y15 - y25*y16 - y35*y16 + y16",
+          "y15*y36*y27 + y15*y36*y37 - y15*y37 - y35*y16*y27 - y35*y16*y37 + y16*y37",
+          "y25*y36*y27 + y25*y36*y37 - y25*y37 - y35*y26*y27 - y35*y26*y37 + y35*y27 + y26*y37 - y36*y27",
+          "y17"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          8,
+          20,
+          22,
+          11,
+          2
+        ],
+        "resolution_seconds": 0.010141875129193068,
+        "seconds": 0.021508082980290055
+      },
+      {
+        "pivot": [
+          1,
+          3,
+          5
+        ],
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y14",
+          "y24",
+          "y34",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.005812290823087096,
+        "generators": [
+          "y12*y24 + y12*y34 - y12 - y22*y14 - y32*y14 + y14",
+          "y12*y26 + y12*y36 - y12 - y22*y16 - y32*y16 + y16",
+          "y22*y34*y16 + y32*y14*y36 - y32*y14 - y32*y24*y16 - y32*y34*y16 + y32*y16",
+          "y22*y34*y26 + y22*y34*y36 - y22*y34 - y32*y24*y26 - y32*y34*y26 + y32*y26",
+          "y22*y34*y17 - y32*y14*y27",
+          "y22*y37 - y32*y27",
+          "y14*y26 + y14*y36 - y14 - y24*y16 - y34*y16 + y16",
+          "y14*y37 - y34*y17",
+          "y24*y16*y37 + y34*y16*y37 - y34*y26*y17 - y34*y36*y17 + y34*y17 - y16*y37",
+          "y24*y26*y37 - y34*y26*y27 + y34*y26*y37 - y34*y36*y27 + y34*y27 - y26*y37",
+          "y16*y27 - y26*y17"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          9,
+          26,
+          29,
+          15,
+          4
+        ],
+        "resolution_seconds": 0.030011208960786462,
+        "seconds": 0.04283612500876188
+      },
+      {
+        "pivot": [
+          1,
+          3,
+          6
+        ],
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.006450125016272068,
+        "generators": [
+          "y12*y24 + y12*y34 - y12 - y22*y14 - y32*y14 + y14",
+          "y12*y25 + y12*y35 - y12 - y22*y15 - y32*y15 + y15",
+          "y22*y34*y15 + y32*y14*y35 - y32*y14 - y32*y24*y15 - y32*y34*y15 + y32*y15",
+          "y22*y34*y25 + y22*y34*y35 - y22*y34 - y32*y24*y25 - y32*y34*y25 + y32*y25",
+          "y22*y34*y17 - y32*y14*y27",
+          "y22*y37 - y32*y27",
+          "y14*y25 + y14*y35 - y14 - y24*y15 - y34*y15 + y15",
+          "y14*y37 - y34*y17",
+          "y24*y15*y37 + y34*y15*y37 - y34*y25*y17 - y34*y35*y17 + y34*y17 - y15*y37",
+          "y24*y25*y37 - y34*y25*y27 + y34*y25*y37 - y34*y35*y27 + y34*y27 - y25*y37",
+          "y15*y27 - y25*y17"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          9,
+          26,
+          29,
+          15,
+          4
+        ],
+        "resolution_seconds": 0.02959979185834527,
+        "seconds": 0.04340608394704759
+      },
+      {
+        "pivot": [
+          1,
+          3,
+          7
+        ],
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.004455750109627843,
+        "generators": [
+          "y12*y24*y35 - y12*y34*y25 + y12*y34 - y12*y35 - y32*y24*y15 + y32*y15 - y34*y15",
+          "y12*y24*y36 - y12*y34*y26 + y12*y34 - y12*y36 - y32*y24*y16 + y32*y16 - y34*y16",
+          "y12*y25*y36 - y12*y35*y26 + y12*y35 - y12*y36 - y32*y15 + y32*y16 + y15*y36 - y35*y16",
+          "y22",
+          "y14",
+          "y24*y15*y36 - y24*y35*y16 + y34*y15 - y34*y16 - y15*y36 + y35*y16",
+          "y24*y25*y36 - y24*y35*y26 + y34*y25 - y34*y26 - y25*y36 + y35*y26",
+          "y15*y26 - y25*y16"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          7,
+          17,
+          19,
+          10,
+          2
+        ],
+        "resolution_seconds": 0.009971374878659844,
+        "seconds": 0.02148350002244115
+      },
+      {
+        "pivot": [
+          1,
+          4,
+          5
+        ],
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.006135999923571944,
+        "generators": [
+          "y12*y23 + y12*y33 - y12 - y22*y13 - y32*y13 + y13",
+          "y12*y26 + y12*y36 - y12 - y22*y16 - y32*y16 + y16",
+          "y22*y33*y16 + y32*y13*y36 - y32*y13 - y32*y23*y16 - y32*y33*y16 + y32*y16",
+          "y22*y33*y26 + y22*y33*y36 - y22*y33 - y32*y23*y26 - y32*y33*y26 + y32*y26",
+          "y22*y33*y17 - y32*y13*y27",
+          "y22*y37 - y32*y27",
+          "y13*y26 + y13*y36 - y13 - y23*y16 - y33*y16 + y16",
+          "y13*y37 - y33*y17",
+          "y23*y16*y37 + y33*y16*y37 - y33*y26*y17 - y33*y36*y17 + y33*y17 - y16*y37",
+          "y23*y26*y37 - y33*y26*y27 + y33*y26*y37 - y33*y36*y27 + y33*y27 - y26*y37",
+          "y16*y27 - y26*y17"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          9,
+          26,
+          29,
+          15,
+          4
+        ],
+        "resolution_seconds": 0.02916325000114739,
+        "seconds": 0.04228575015440583
+      },
+      {
+        "pivot": [
+          1,
+          4,
+          6
+        ],
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y15",
+          "y25",
+          "y35",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.005916832946240902,
+        "generators": [
+          "y12*y23 + y12*y33 - y12 - y22*y13 - y32*y13 + y13",
+          "y12*y25 + y12*y35 - y12 - y22*y15 - y32*y15 + y15",
+          "y22*y33*y15 + y32*y13*y35 - y32*y13 - y32*y23*y15 - y32*y33*y15 + y32*y15",
+          "y22*y33*y25 + y22*y33*y35 - y22*y33 - y32*y23*y25 - y32*y33*y25 + y32*y25",
+          "y22*y33*y17 - y32*y13*y27",
+          "y22*y37 - y32*y27",
+          "y13*y25 + y13*y35 - y13 - y23*y15 - y33*y15 + y15",
+          "y13*y37 - y33*y17",
+          "y23*y15*y37 + y33*y15*y37 - y33*y25*y17 - y33*y35*y17 + y33*y17 - y15*y37",
+          "y23*y25*y37 - y33*y25*y27 + y33*y25*y37 - y33*y35*y27 + y33*y27 - y25*y37",
+          "y15*y27 - y25*y17"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          9,
+          26,
+          29,
+          15,
+          4
+        ],
+        "resolution_seconds": 0.029212041990831494,
+        "seconds": 0.04223741707392037
+      },
+      {
+        "pivot": [
+          1,
+          4,
+          7
+        ],
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.004075750010088086,
+        "generators": [
+          "y12*y23*y35 - y12*y33*y25 + y12*y33 - y12*y35 - y32*y23*y15 + y32*y15 - y33*y15",
+          "y12*y23*y36 - y12*y33*y26 + y12*y33 - y12*y36 - y32*y23*y16 + y32*y16 - y33*y16",
+          "y12*y25*y36 - y12*y35*y26 + y12*y35 - y12*y36 - y32*y15 + y32*y16 + y15*y36 - y35*y16",
+          "y22",
+          "y13",
+          "y23*y15*y36 - y23*y35*y16 + y33*y15 - y33*y16 - y15*y36 + y35*y16",
+          "y23*y25*y36 - y23*y35*y26 + y33*y25 - y33*y26 - y25*y36 + y35*y26",
+          "y15*y26 - y25*y16"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          7,
+          17,
+          19,
+          10,
+          2
+        ],
+        "resolution_seconds": 0.009876750176772475,
+        "seconds": 0.020897375186905265
+      },
+      {
+        "pivot": [
+          1,
+          5,
+          6
+        ],
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.004355625016614795,
+        "generators": [
+          "y12*y23 + y12*y33 - y12 - y22*y13 - y32*y13 + y13",
+          "y12*y24 + y12*y34 - y12 - y22*y14 - y32*y14 + y14",
+          "y22*y13*y34 - y22*y33*y14 + y32*y13*y34 - y32*y13 - y32*y33*y14 + y32*y14",
+          "y22*y23*y34 - y22*y33*y24 + y22*y33 - y22*y34 + y32*y23*y34 - y32*y23 - y32*y33*y24 + y32*y24",
+          "y22*y37 - y32*y27",
+          "y13*y24 + y13*y34 - y13 - y23*y14 - y33*y14 + y14",
+          "y13*y34*y27 + y13*y34*y37 - y13*y37 - y33*y14*y27 - y33*y14*y37 + y14*y37",
+          "y23*y34*y27 + y23*y34*y37 - y23*y37 - y33*y24*y27 - y33*y24*y37 + y33*y27 + y24*y37 - y34*y27",
+          "y17"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          8,
+          20,
+          22,
+          11,
+          2
+        ],
+        "resolution_seconds": 0.009868334047496319,
+        "seconds": 0.021395625080913305
+      },
+      {
+        "pivot": [
+          1,
+          5,
+          7
+        ],
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y16",
+          "y26",
+          "y36"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.0041899168863892555,
+        "generators": [
+          "y12*y23*y34 - y12*y33*y24 + y12*y33 - y12*y34 - y32*y13 + y32*y14 + y13*y34 - y33*y14",
+          "y12*y23*y36 - y12*y33*y26 + y12*y33 - y12*y36 + y32*y13*y26 - y32*y13 + y13*y36",
+          "y12*y24*y36 - y12*y34*y26 + y12*y34 - y12*y36 + y32*y14*y26 - y32*y14 + y14*y36",
+          "y22",
+          "y13*y24 - y23*y14",
+          "y13*y34*y26 - y13*y34 + y13*y36 - y33*y14*y26 + y33*y14 - y14*y36",
+          "y23*y34*y26 - y23*y34 + y23*y36 - y33*y24*y26 + y33*y24 - y24*y36",
+          "y16"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          7,
+          17,
+          19,
+          10,
+          2
+        ],
+        "resolution_seconds": 0.009670957922935486,
+        "seconds": 0.020704541821032763
+      },
+      {
+        "pivot": [
+          1,
+          6,
+          7
+        ],
+        "variables": [
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.00411612493917346,
+        "generators": [
+          "y12*y23*y34 - y12*y33*y24 + y12*y33 - y12*y34 - y32*y13 + y32*y14 + y13*y34 - y33*y14",
+          "y12*y23*y35 - y12*y33*y25 + y12*y33 - y12*y35 + y32*y13*y25 - y32*y13 + y13*y35",
+          "y12*y24*y35 - y12*y34*y25 + y12*y34 - y12*y35 + y32*y14*y25 - y32*y14 + y14*y35",
+          "y22",
+          "y13*y24 - y23*y14",
+          "y13*y34*y25 - y13*y34 + y13*y35 - y33*y14*y25 + y33*y14 - y14*y35",
+          "y23*y34*y25 - y23*y34 + y23*y35 - y33*y24*y25 + y33*y24 - y24*y35",
+          "y15"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          7,
+          17,
+          19,
+          10,
+          2
+        ],
+        "resolution_seconds": 0.009258958976715803,
+        "seconds": 0.020267500076442957
+      },
+      {
+        "pivot": [
+          2,
+          3,
+          4
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.0035849169362336397,
+        "generators": [
+          "y21*y25*y36 - y21*y35*y26 + y21*y35 - y21*y36 + y31*y25*y36 - y31*y25 - y31*y35*y26 + y31*y26",
+          "y21*y37 - y31*y27",
+          "y15 + y25 + y35 - 1",
+          "y25*y36*y27 + y25*y36*y37 - y25*y37 - y35*y26*y27 - y35*y26*y37 + y35*y27 + y26*y37 - y36*y27",
+          "y16 + y26 + y36 - 1",
+          "y17"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "resolution_seconds": 0.008704125182703137,
+        "seconds": 0.019149834057316184
+      },
+      {
+        "pivot": [
+          2,
+          3,
+          5
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y14",
+          "y24",
+          "y34",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.00422037485986948,
+        "generators": [
+          "y21*y34*y26 + y21*y34*y36 - y21*y34 - y31*y24*y26 - y31*y34*y26 + y31*y26",
+          "y21*y34*y17 + y31*y24*y27 + y31*y34*y27 - y31*y27",
+          "y21*y37 - y31*y27",
+          "y14 + y24 + y34 - 1",
+          "y24*y37 + y34*y17 + y34*y37 - y37",
+          "y16 + y26 + y36 - 1",
+          "y26*y17 + y26*y27 + y36*y27 - y27"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          15,
+          19,
+          12,
+          3
+        ],
+        "resolution_seconds": 0.009064167039468884,
+        "seconds": 0.020059874979779124
+      },
+      {
+        "pivot": [
+          2,
+          3,
+          6
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.004367874935269356,
+        "generators": [
+          "y21*y34*y25 + y21*y34*y35 - y21*y34 - y31*y24*y25 - y31*y34*y25 + y31*y25",
+          "y21*y34*y17 + y31*y24*y27 + y31*y34*y27 - y31*y27",
+          "y21*y37 - y31*y27",
+          "y14 + y24 + y34 - 1",
+          "y24*y37 + y34*y17 + y34*y37 - y37",
+          "y15 + y25 + y35 - 1",
+          "y25*y17 + y25*y27 + y35*y27 - y27"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          15,
+          19,
+          12,
+          3
+        ],
+        "resolution_seconds": 0.00908554089255631,
+        "seconds": 0.02045345795340836
+      },
+      {
+        "pivot": [
+          2,
+          3,
+          7
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.003909084014594555,
+        "generators": [
+          "y21",
+          "y14",
+          "y24*y35 - y34*y15 - y34*y25 + y34 - y35",
+          "y24*y36 - y34*y16 - y34*y26 + y34 - y36",
+          "y15*y26 - y25*y16",
+          "y15*y36 + y25*y36 - y35*y16 - y35*y26 + y35 - y36",
+          "y25*y16*y36 + y25*y26*y36 - y35*y16*y26 - y35*y26^2 + y35*y26 - y26*y36"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "resolution_seconds": 0.008880750043317676,
+        "seconds": 0.019539125030860305
+      },
+      {
+        "pivot": [
+          2,
+          4,
+          5
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y13",
+          "y23",
+          "y33",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.004362958017736673,
+        "generators": [
+          "y21*y33*y26 + y21*y33*y36 - y21*y33 - y31*y23*y26 - y31*y33*y26 + y31*y26",
+          "y21*y33*y17 + y31*y23*y27 + y31*y33*y27 - y31*y27",
+          "y21*y37 - y31*y27",
+          "y13 + y23 + y33 - 1",
+          "y23*y37 + y33*y17 + y33*y37 - y37",
+          "y16 + y26 + y36 - 1",
+          "y26*y17 + y26*y27 + y36*y27 - y27"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          15,
+          19,
+          12,
+          3
+        ],
+        "resolution_seconds": 0.00907666701823473,
+        "seconds": 0.02037970907986164
+      },
+      {
+        "pivot": [
+          2,
+          4,
+          6
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y13",
+          "y23",
+          "y33",
+          "y15",
+          "y25",
+          "y35",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.004082083003595471,
+        "generators": [
+          "y21*y33*y25 + y21*y33*y35 - y21*y33 - y31*y23*y25 - y31*y33*y25 + y31*y25",
+          "y21*y33*y17 + y31*y23*y27 + y31*y33*y27 - y31*y27",
+          "y21*y37 - y31*y27",
+          "y13 + y23 + y33 - 1",
+          "y23*y37 + y33*y17 + y33*y37 - y37",
+          "y15 + y25 + y35 - 1",
+          "y25*y17 + y25*y27 + y35*y27 - y27"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          15,
+          19,
+          12,
+          3
+        ],
+        "resolution_seconds": 0.0091711669228971,
+        "seconds": 0.0201257502194494
+      },
+      {
+        "pivot": [
+          2,
+          4,
+          7
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y13",
+          "y23",
+          "y33",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.003783999942243099,
+        "generators": [
+          "y21",
+          "y13",
+          "y23*y35 - y33*y15 - y33*y25 + y33 - y35",
+          "y23*y36 - y33*y16 - y33*y26 + y33 - y36",
+          "y15*y26 - y25*y16",
+          "y15*y36 + y25*y36 - y35*y16 - y35*y26 + y35 - y36",
+          "y25*y16*y36 + y25*y26*y36 - y35*y16*y26 - y35*y26^2 + y35*y26 - y26*y36"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "resolution_seconds": 0.008560999995097518,
+        "seconds": 0.019084583036601543
+      },
+      {
+        "pivot": [
+          2,
+          5,
+          6
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.003803292056545615,
+        "generators": [
+          "y21*y23*y34 - y21*y33*y24 + y21*y33 - y21*y34 + y31*y23*y34 - y31*y23 - y31*y33*y24 + y31*y24",
+          "y21*y37 - y31*y27",
+          "y13 + y23 + y33 - 1",
+          "y23*y34*y27 + y23*y34*y37 - y23*y37 - y33*y24*y27 - y33*y24*y37 + y33*y27 + y24*y37 - y34*y27",
+          "y14 + y24 + y34 - 1",
+          "y17"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "resolution_seconds": 0.008636833867058158,
+        "seconds": 0.019362000050023198
+      },
+      {
+        "pivot": [
+          2,
+          5,
+          7
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y16",
+          "y26",
+          "y36"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.0037868330255150795,
+        "generators": [
+          "y21",
+          "y13*y24 - y23*y14",
+          "y13*y34 + y23*y34 - y33*y14 - y33*y24 + y33 - y34",
+          "y13*y36 + y23*y36 - y33*y26 + y33 - y36",
+          "y23*y14*y34 + y23*y24*y34 - y33*y14*y24 - y33*y24^2 + y33*y24 - y24*y34",
+          "y23*y34*y26 - y23*y34 + y23*y36 - y33*y24*y26 + y33*y24 - y24*y36",
+          "y14*y36 + y24*y36 - y34*y26 + y34 - y36",
+          "y16"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "resolution_seconds": 0.00871366704814136,
+        "seconds": 0.019360083853825927
+      },
+      {
+        "pivot": [
+          2,
+          6,
+          7
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.003962082788348198,
+        "generators": [
+          "y21",
+          "y13*y24 - y23*y14",
+          "y13*y34 + y23*y34 - y33*y14 - y33*y24 + y33 - y34",
+          "y13*y35 + y23*y35 - y33*y25 + y33 - y35",
+          "y23*y14*y34 + y23*y24*y34 - y33*y14*y24 - y33*y24^2 + y33*y24 - y24*y34",
+          "y23*y34*y25 - y23*y34 + y23*y35 - y33*y24*y25 + y33*y24 - y24*y35",
+          "y14*y35 + y24*y35 - y34*y25 + y34 - y35",
+          "y15"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "resolution_seconds": 0.008566416101530194,
+        "seconds": 0.019331166986376047
+      },
+      {
+        "pivot": [
+          3,
+          4,
+          5
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y16",
+          "y26",
+          "y36",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.0034617080818861723,
+        "generators": [
+          "y11*y32*y26 + y21*y32*y26 + y21*y32*y36 - y21*y32 - y31*y22*y36 + y31*y22 + y31*y32*y26 - y31*y26",
+          "y11*y32*y27 - y21*y32*y17 + y31*y22*y17 + y31*y22*y27 + y31*y32*y27 - y31*y27",
+          "y12 + y22 + y32 - 1",
+          "y16 + y26 + y36 - 1",
+          "y26*y17 + y26*y27 + y36*y27 - y27",
+          "y37"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "resolution_seconds": 0.008926082868129015,
+        "seconds": 0.019025916000828147
+      },
+      {
+        "pivot": [
+          3,
+          4,
+          6
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y15",
+          "y25",
+          "y35",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.0035727089270949364,
+        "generators": [
+          "y11*y32*y25 + y21*y32*y25 + y21*y32*y35 - y21*y32 - y31*y22*y35 + y31*y22 + y31*y32*y25 - y31*y25",
+          "y11*y32*y27 - y21*y32*y17 + y31*y22*y17 + y31*y22*y27 + y31*y32*y27 - y31*y27",
+          "y12 + y22 + y32 - 1",
+          "y15 + y25 + y35 - 1",
+          "y25*y17 + y25*y27 + y35*y27 - y27",
+          "y37"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "resolution_seconds": 0.008687458001077175,
+        "seconds": 0.019045791821554303
+      },
+      {
+        "pivot": [
+          3,
+          4,
+          7
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y15",
+          "y25",
+          "y35",
+          "y16",
+          "y26",
+          "y36"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.002602917142212391,
+        "generators": [
+          "1"
+        ],
+        "empty": true,
+        "seconds": 0.007102082949131727
+      },
+      {
+        "pivot": [
+          3,
+          5,
+          6
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y14",
+          "y24",
+          "y34",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.0037064170464873314,
+        "generators": [
+          "y11*y22*y34 - y11*y32*y24 + y21*y22*y34 + y21*y32*y34 - y21*y34 - y31*y22*y24 - y31*y32*y24 + y31*y24",
+          "y11*y22*y37 - y11*y32*y27 + y21*y22*y37 + y21*y32*y37 - y21*y37 - y31*y22*y27 - y31*y32*y27 + y31*y27",
+          "y12 + y22 + y32 - 1",
+          "y14 + y24 + y34 - 1",
+          "y24*y37 - y34*y27",
+          "y17"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "resolution_seconds": 0.009059791918843985,
+        "seconds": 0.019655500072985888
+      },
+      {
+        "pivot": [
+          3,
+          5,
+          7
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y14",
+          "y24",
+          "y34",
+          "y16",
+          "y26",
+          "y36"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.003405374940484762,
+        "generators": [
+          "y11*y22 - y21*y12",
+          "y12*y34 + y22*y34 - y32*y14 + y32 - y34",
+          "y12*y36 + y22*y36 - y32*y26 + y32 - y36",
+          "y14*y36 - y34*y26 + y34 - y36",
+          "y24",
+          "y16"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "resolution_seconds": 0.008664457825943828,
+        "seconds": 0.01872045802883804
+      },
+      {
+        "pivot": [
+          3,
+          6,
+          7
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y14",
+          "y24",
+          "y34",
+          "y15",
+          "y25",
+          "y35"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.003596249967813492,
+        "generators": [
+          "y11*y22 - y21*y12",
+          "y12*y34 + y22*y34 - y32*y14 + y32 - y34",
+          "y12*y35 + y22*y35 - y32*y25 + y32 - y35",
+          "y14*y35 - y34*y25 + y34 - y35",
+          "y24",
+          "y15"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "resolution_seconds": 0.00846825004555285,
+        "seconds": 0.01882412494160235
+      },
+      {
+        "pivot": [
+          4,
+          5,
+          6
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y17",
+          "y27",
+          "y37"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.0037003341130912304,
+        "generators": [
+          "y11*y22*y33 - y11*y32*y23 + y21*y22*y33 + y21*y32*y33 - y21*y33 - y31*y22*y23 - y31*y32*y23 + y31*y23",
+          "y11*y22*y37 - y11*y32*y27 + y21*y22*y37 + y21*y32*y37 - y21*y37 - y31*y22*y27 - y31*y32*y27 + y31*y27",
+          "y12 + y22 + y32 - 1",
+          "y13 + y23 + y33 - 1",
+          "y23*y37 - y33*y27",
+          "y17"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "resolution_seconds": 0.00903283292427659,
+        "seconds": 0.019467083038762212
+      },
+      {
+        "pivot": [
+          4,
+          5,
+          7
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y16",
+          "y26",
+          "y36"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.0034948340617120266,
+        "generators": [
+          "y11*y22 - y21*y12",
+          "y12*y33 + y22*y33 - y32*y13 + y32 - y33",
+          "y12*y36 + y22*y36 - y32*y26 + y32 - y36",
+          "y13*y36 - y33*y26 + y33 - y36",
+          "y23",
+          "y16"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "resolution_seconds": 0.008430416928604245,
+        "seconds": 0.01872033393010497
+      },
+      {
+        "pivot": [
+          4,
+          6,
+          7
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y15",
+          "y25",
+          "y35"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.003808709094300866,
+        "generators": [
+          "y11*y22 - y21*y12",
+          "y12*y33 + y22*y33 - y32*y13 + y32 - y33",
+          "y12*y35 + y22*y35 - y32*y25 + y32 - y35",
+          "y13*y35 - y33*y25 + y33 - y35",
+          "y23",
+          "y15"
+        ],
+        "empty": false,
+        "dimension": 7,
+        "codimension": 5,
+        "resolution_length": 5,
+        "resolution_ranks": [
+          1,
+          6,
+          14,
+          16,
+          9,
+          2
+        ],
+        "resolution_seconds": 0.00861608306877315,
+        "seconds": 0.019184333039447665
+      },
+      {
+        "pivot": [
+          5,
+          6,
+          7
+        ],
+        "variables": [
+          "y11",
+          "y21",
+          "y31",
+          "y12",
+          "y22",
+          "y32",
+          "y13",
+          "y23",
+          "y33",
+          "y14",
+          "y24",
+          "y34"
+        ],
+        "ambient_dimension": 12,
+        "elimination_seconds": 0.0028258750680834055,
+        "generators": [
+          "1"
+        ],
+        "empty": true,
+        "seconds": 0.00730483396910131
+      }
+    ],
+    "nonempty_chart_count": 32,
+    "empty_chart_count": 3,
+    "executed_command": "uv run /usr/local/bin/sage -python work/rank-three-two-line-cm.py --case 23094 --kernel ones"
+  }
+}

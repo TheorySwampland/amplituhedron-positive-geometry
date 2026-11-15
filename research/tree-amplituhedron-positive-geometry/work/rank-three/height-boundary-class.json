@@ -1,0 +1,2794 @@
+{
+  "marked_core": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "D=678"
+  ],
+  "root_core_basis_mask": [
+    1047543,
+    1047039
+  ],
+  "input_scope": "31 connected normality targets frozen from the initial H1 descendant catalog",
+  "method": "Lam affine Stanley function with v(i)=f(i)-3; exact Schur truncation by one height-three column",
+  "normalization_reference": "corank-one-class.md and corank-one-class.py",
+  "target_count": 31,
+  "multiplicity_free_count": 24,
+  "multiplicity_free_core_basis_mask": [
+    227839,
+    522367,
+    523255,
+    850415,
+    850919,
+    971263,
+    971767,
+    1014259,
+    1040894,
+    1041334,
+    1046711,
+    1047020,
+    1047520,
+    64487,
+    227455,
+    227827,
+    446591,
+    517046,
+    522295,
+    522348,
+    938483,
+    967606,
+    1013939,
+    1014240
+  ],
+  "record": [
+    {
+      "core_basis_mask": 227839,
+      "source_basis_mask_hex": "0xf03fc07fff",
+      "affine_permutation": [
+        5,
+        4,
+        9,
+        10,
+        6,
+        7,
+        8,
+        11
+      ],
+      "normalized_affine_window": [
+        2,
+        1,
+        6,
+        7,
+        3,
+        4,
+        5,
+        8
+      ],
+      "affine_length": 7,
+      "source_dimension": 8,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 522367,
+      "source_basis_mask_hex": "0x7f1ffc007ff",
+      "affine_permutation": [
+        5,
+        4,
+        10,
+        6,
+        9,
+        7,
+        8,
+        11
+      ],
+      "normalized_affine_window": [
+        2,
+        1,
+        7,
+        3,
+        6,
+        4,
+        5,
+        8
+      ],
+      "affine_length": 7,
+      "source_dimension": 8,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 523255,
+      "source_basis_mask_hex": "0x7f1ffc3ffc7",
+      "affine_permutation": [
+        5,
+        4,
+        9,
+        6,
+        11,
+        7,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        2,
+        1,
+        6,
+        3,
+        8,
+        4,
+        5,
+        7
+      ],
+      "affine_length": 7,
+      "source_dimension": 8,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 850415,
+      "source_basis_mask_hex": "0x1c701ffc07fbf",
+      "affine_permutation": [
+        5,
+        6,
+        4,
+        10,
+        9,
+        7,
+        8,
+        11
+      ],
+      "normalized_affine_window": [
+        2,
+        3,
+        1,
+        7,
+        6,
+        4,
+        5,
+        8
+      ],
+      "affine_length": 7,
+      "source_dimension": 8,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 850919,
+      "source_basis_mask_hex": "0x1c701ffc3ff87",
+      "affine_permutation": [
+        5,
+        6,
+        4,
+        9,
+        11,
+        7,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        2,
+        3,
+        1,
+        6,
+        8,
+        4,
+        5,
+        7
+      ],
+      "affine_length": 7,
+      "source_dimension": 8,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 971263,
+      "source_basis_mask_hex": "0x1c7e1fb807fff",
+      "affine_permutation": [
+        6,
+        4,
+        5,
+        10,
+        9,
+        7,
+        8,
+        11
+      ],
+      "normalized_affine_window": [
+        3,
+        1,
+        2,
+        7,
+        6,
+        4,
+        5,
+        8
+      ],
+      "affine_length": 7,
+      "source_dimension": 8,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 971767,
+      "source_basis_mask_hex": "0x1c7e1fb83ffc7",
+      "affine_permutation": [
+        6,
+        4,
+        5,
+        9,
+        11,
+        7,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        3,
+        1,
+        2,
+        6,
+        8,
+        4,
+        5,
+        7
+      ],
+      "affine_length": 7,
+      "source_dimension": 8,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 1014259,
+      "source_basis_mask_hex": "0x1c7f03fc07fc3",
+      "affine_permutation": [
+        5,
+        4,
+        6,
+        11,
+        9,
+        7,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        2,
+        1,
+        3,
+        8,
+        6,
+        4,
+        5,
+        7
+      ],
+      "affine_length": 7,
+      "source_dimension": 8,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 1040894,
+      "source_basis_mask_hex": "0x1c7f1fc007ffe",
+      "affine_permutation": [
+        5,
+        3,
+        6,
+        10,
+        9,
+        7,
+        8,
+        12
+      ],
+      "normalized_affine_window": [
+        2,
+        0,
+        3,
+        7,
+        6,
+        4,
+        5,
+        9
+      ],
+      "affine_length": 7,
+      "source_dimension": 8,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 1041334,
+      "source_basis_mask_hex": "0x1c7f1fc03f8c6",
+      "affine_permutation": [
+        5,
+        3,
+        6,
+        9,
+        12,
+        7,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        2,
+        0,
+        3,
+        6,
+        9,
+        4,
+        5,
+        7
+      ],
+      "affine_length": 7,
+      "source_dimension": 8,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 1046711,
+      "source_basis_mask_hex": "0x1c7f1ffc008c7",
+      "affine_permutation": [
+        5,
+        4,
+        6,
+        10,
+        11,
+        7,
+        8,
+        9
+      ],
+      "normalized_affine_window": [
+        2,
+        1,
+        3,
+        7,
+        8,
+        4,
+        5,
+        6
+      ],
+      "affine_length": 7,
+      "source_dimension": 8,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 1047020,
+      "source_basis_mask_hex": "0x1c7f1ffc07fbc",
+      "affine_permutation": [
+        3,
+        4,
+        6,
+        10,
+        9,
+        7,
+        8,
+        13
+      ],
+      "normalized_affine_window": [
+        0,
+        1,
+        3,
+        7,
+        6,
+        4,
+        5,
+        10
+      ],
+      "affine_length": 7,
+      "source_dimension": 8,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 1047520,
+      "source_basis_mask_hex": "0x1c7f1ffc3ff80",
+      "affine_permutation": [
+        2,
+        4,
+        6,
+        9,
+        11,
+        7,
+        8,
+        13
+      ],
+      "normalized_affine_window": [
+        -1,
+        1,
+        3,
+        6,
+        8,
+        4,
+        5,
+        10
+      ],
+      "affine_length": 7,
+      "source_dimension": 8,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 64487,
+      "source_basis_mask_hex": "0x1ffc3ff87",
+      "affine_permutation": [
+        5,
+        9,
+        4,
+        6,
+        11,
+        7,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        2,
+        6,
+        1,
+        3,
+        8,
+        4,
+        5,
+        7
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 227455,
+      "source_basis_mask_hex": "0xf03fc007ff",
+      "affine_permutation": [
+        5,
+        4,
+        10,
+        9,
+        6,
+        7,
+        8,
+        11
+      ],
+      "normalized_affine_window": [
+        2,
+        1,
+        7,
+        6,
+        3,
+        4,
+        5,
+        8
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 227827,
+      "source_basis_mask_hex": "0xf03fc07fc3",
+      "affine_permutation": [
+        5,
+        4,
+        9,
+        11,
+        6,
+        7,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        2,
+        1,
+        6,
+        8,
+        3,
+        4,
+        5,
+        7
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 446591,
+      "source_basis_mask_hex": "0x7e1fb8007ff",
+      "affine_permutation": [
+        6,
+        4,
+        10,
+        5,
+        9,
+        7,
+        8,
+        11
+      ],
+      "normalized_affine_window": [
+        3,
+        1,
+        7,
+        2,
+        6,
+        4,
+        5,
+        8
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 447351,
+      "source_basis_mask_hex": "0x7e1fb83f7c7",
+      "affine_permutation": [
+        6,
+        4,
+        9,
+        5,
+        11,
+        7,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        3,
+        1,
+        6,
+        2,
+        8,
+        4,
+        5,
+        7
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "core_basis_mask": 517046,
+      "source_basis_mask_hex": "0x7f1fc03f8c6",
+      "affine_permutation": [
+        5,
+        3,
+        9,
+        6,
+        12,
+        7,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        2,
+        0,
+        6,
+        3,
+        9,
+        4,
+        5,
+        7
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 522295,
+      "source_basis_mask_hex": "0x7f1ffc000c7",
+      "affine_permutation": [
+        5,
+        4,
+        10,
+        6,
+        11,
+        7,
+        8,
+        9
+      ],
+      "normalized_affine_window": [
+        2,
+        1,
+        7,
+        3,
+        8,
+        4,
+        5,
+        6
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 522348,
+      "source_basis_mask_hex": "0x7f1ffc007bc",
+      "affine_permutation": [
+        3,
+        4,
+        10,
+        6,
+        9,
+        7,
+        8,
+        13
+      ],
+      "normalized_affine_window": [
+        0,
+        1,
+        7,
+        3,
+        6,
+        4,
+        5,
+        10
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            6,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 523232,
+      "source_basis_mask_hex": "0x7f1ffc3ff80",
+      "affine_permutation": [
+        2,
+        4,
+        9,
+        6,
+        11,
+        7,
+        8,
+        13
+      ],
+      "normalized_affine_window": [
+        -1,
+        1,
+        6,
+        3,
+        8,
+        4,
+        5,
+        10
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "core_basis_mask": 840175,
+      "source_basis_mask_hex": "0x1c701fb807fbf",
+      "affine_permutation": [
+        6,
+        5,
+        4,
+        10,
+        9,
+        7,
+        8,
+        11
+      ],
+      "normalized_affine_window": [
+        3,
+        2,
+        1,
+        7,
+        6,
+        4,
+        5,
+        8
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "core_basis_mask": 840679,
+      "source_basis_mask_hex": "0x1c701fb83ff87",
+      "affine_permutation": [
+        6,
+        5,
+        4,
+        9,
+        11,
+        7,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        3,
+        2,
+        1,
+        6,
+        8,
+        4,
+        5,
+        7
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "core_basis_mask": 850412,
+      "source_basis_mask_hex": "0x1c701ffc07fbc",
+      "affine_permutation": [
+        3,
+        6,
+        4,
+        10,
+        9,
+        7,
+        8,
+        13
+      ],
+      "normalized_affine_window": [
+        0,
+        3,
+        1,
+        7,
+        6,
+        4,
+        5,
+        10
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "core_basis_mask": 938483,
+      "source_basis_mask_hex": "0x1c7e03b807fc3",
+      "affine_permutation": [
+        6,
+        4,
+        5,
+        11,
+        9,
+        7,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        3,
+        1,
+        2,
+        8,
+        6,
+        4,
+        5,
+        7
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            6,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 967166,
+      "source_basis_mask_hex": "0x1c7e1f8007ffe",
+      "affine_permutation": [
+        6,
+        3,
+        5,
+        10,
+        9,
+        7,
+        8,
+        12
+      ],
+      "normalized_affine_window": [
+        3,
+        0,
+        2,
+        7,
+        6,
+        4,
+        5,
+        9
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "core_basis_mask": 967606,
+      "source_basis_mask_hex": "0x1c7e1f803f8c6",
+      "affine_permutation": [
+        6,
+        3,
+        5,
+        9,
+        12,
+        7,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        3,
+        0,
+        2,
+        6,
+        9,
+        4,
+        5,
+        7
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 1013939,
+      "source_basis_mask_hex": "0x1c7f03fc008c3",
+      "affine_permutation": [
+        5,
+        4,
+        6,
+        11,
+        10,
+        7,
+        8,
+        9
+      ],
+      "normalized_affine_window": [
+        2,
+        1,
+        3,
+        8,
+        7,
+        4,
+        5,
+        6
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 1014240,
+      "source_basis_mask_hex": "0x1c7f03fc07f80",
+      "affine_permutation": [
+        2,
+        4,
+        6,
+        11,
+        9,
+        7,
+        8,
+        13
+      ],
+      "normalized_affine_window": [
+        -1,
+        1,
+        3,
+        8,
+        6,
+        4,
+        5,
+        10
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "core_basis_mask": 1040876,
+      "source_basis_mask_hex": "0x1c7f1fc007fbc",
+      "affine_permutation": [
+        4,
+        3,
+        6,
+        10,
+        9,
+        7,
+        8,
+        13
+      ],
+      "normalized_affine_window": [
+        1,
+        0,
+        3,
+        7,
+        6,
+        4,
+        5,
+        10
+      ],
+      "affine_length": 8,
+      "source_dimension": 7,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": false
+    }
+  ]
+}

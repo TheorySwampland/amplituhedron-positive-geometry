@@ -2,6 +2,8 @@
 
 Status: substantive partial result, 2026-11-15; independent review pending. This note does **not** prove the rank-three interval pair is a positive geometry. It gives its full first-boundary reduction, controls the vertical poles of a rational candidate, and isolates finite auxiliary closed-region problems. The first unresolved nontrivial parameter pair is \((k,n)=(3,8)\).
 
+Subsequent update: the U family is completed by [the closure catalog](rank-three-closure-catalog.md), and H₁ by [the height-family gluing theorem](fiber-one-gluing.md). The remaining height obligations in this reduction are H₂, H₃, H₄ and their mixed endpoint-block descendants for shorter intervals. The full consecutive-facet and interval theorems are still not claimed.
+
 ## Region and closed source
 
 Let \(Z\in\mathbb R^{8\times7}\) have positive ordered seven-minors. For a cyclic interval I of size \(q\leq4\), set
@@ -147,8 +149,8 @@ Put \(Q=(R_2,R_3,R_4,Z_5,Z_6,Z_7,Z_8)\) for q=4. The following table identifies 
 
 | Lower support | Parent boundary variety or source condition | Closed-region status |
 | --- | --- | --- |
-| 1234 | \(\dim(Y\cap L_{12345})\geq2\) | Five-label rank-two-incidence family H₁ |
-| 1237 | \(\dim(Y\cap L_{81234})\geq2\) | Cyclic H₁ |
+| 1234 | \(\dim(Y\cap L_{12345})\geq2\) | H₁, now proved in [the height-boundary theorem](rank-three-height-boundary.md) |
+| 1237 | \(\dim(Y\cap L_{81234})\geq2\) | Cyclic H₁, now proved |
 | 2345 | \(D_{1234}\cap D_{3456}\) | Endpoint-pair family H₂ |
 | 1267 | \(D_{1234}\cap D_{1278}\) | Cyclic H₂ |
 | 3456 | \(D_{1234}\cap D_{4567}\) | Endpoint-triple family H₃ |
@@ -197,7 +199,7 @@ namely \(a+2\) generators. Together with the \(4-a\) exterior coefficients there
 
 The base itself is a known positive geometry. For \(M\leq7\), the external map on its support is injective, so it is an isomorphic positroid image. For \(M=8\), it is the product image of positive lines on two four-label blocks in \(\operatorname{Gr}(2,7)\). The two four-spans meet in one line; the positive product has a regular recovered-line inverse. Every coordinate facet deletes a row and is an isomorphic product geometry. The product pole-center argument has no shared coordinate vertex and gives its full positive geometry, exactly as in the earlier two-block construction with ambient dimension adjusted to seven.
 
-What is not yet proved is the **total** H positive geometry through all base degenerations and polytope-fiber boundaries. The dense height cone does not identify those closed recursive pairs by itself.
+The **total** H₁ positive geometry is now proved through all base degenerations and polytope-fiber boundaries in [rank-three-height-boundary.md](rank-three-height-boundary.md). H₂, H₃, and H₄ remain unresolved here. Their dense height cones do not identify their closed recursive pairs by themselves.
 
 For shorter q, the nonwrapping endpoint-block cases have endpoint lengths
 
@@ -221,7 +223,7 @@ This is a correction to the finite auxiliary classification, not a counterexampl
 
 The source closure, vertical first boundaries, and vertical divisorial pole control for (4) are settled. For q=4 four horizontal pairs are also fully known loop images. To turn the reduction into a rank-three consecutive-facet theorem, the remaining work is:
 
-1. Prove full closed positive geometry for the H families, including their base degenerations and all boundaries of the six-ray height fibers. For the q-induction include the wrapping base class above; (6) alone is not a closed list.
+1. Extend the now proved H₁ closed positive geometry to H₂, H₃, and H₄, including their base degenerations and all boundaries of the six-ray height fibers. For the q-induction include wrapping base classes; (6) alone is not a closed list. The five-label wrapping class above is now covered by the completed H₁ recursion.
 2. Prove it for the separated-tail U families: for q=4 these are the three parallel-pair source regions displayed in the table. For smaller q there are q−1 analogous tail-loop cases. They are exactly the shared horizontal regions encountered in the balanced rank-three facet construction; using that facet's positivity to prove U would be circular unless its own proof supplies an independent closure argument.
 3. Identify each resulting canonical form with the rational residue of (4), with the parent-induced orientation. Equality on a dense chart then extends to the whole boundary variety, but the prior positive-geometry theorem must concern the entire closed pair.
 

@@ -1,0 +1,2383 @@
+{
+  "method": "Lam affine Stanley function with v(i)=f(i)-3; Schur truncation by one height-three column",
+  "software": "SageMath affine_permutation.stanley_symmetric_function and exact rational Schur basis conversion",
+  "normalization_control": {
+    "decreasing_word_2_1": "s_(2)",
+    "lam_example_4_5_degree": 2,
+    "balanced_facet_class": "s_(1)",
+    "u_face_18401_class": "s_(2)+s_(1,1)"
+  },
+  "target_orbit_count": 21,
+  "target_cell_count": 76,
+  "multiplicity_free_orbit_count": 8,
+  "multiplicity_free_cell_count": 32,
+  "record": [
+    {
+      "id": 10806,
+      "source_dimension": 7,
+      "orbit_size": 2,
+      "model": "connected_5_direction_line_pattern_3-3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 522348,
+      "affine_permutation": [
+        3,
+        5,
+        4,
+        10,
+        7,
+        9,
+        8,
+        14
+      ],
+      "normalized_affine_window": [
+        0,
+        2,
+        1,
+        7,
+        4,
+        6,
+        5,
+        11
+      ],
+      "affine_length": 8,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            6,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            6,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            5,
+            1,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "id": 11373,
+      "source_dimension": 7,
+      "orbit_size": 4,
+      "model": "connected_5_direction_line_pattern_3-3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 228478,
+      "affine_permutation": [
+        3,
+        6,
+        4,
+        10,
+        9,
+        7,
+        8,
+        13
+      ],
+      "normalized_affine_window": [
+        0,
+        3,
+        1,
+        7,
+        6,
+        4,
+        5,
+        10
+      ],
+      "affine_length": 8,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "id": 12515,
+      "source_dimension": 7,
+      "orbit_size": 4,
+      "model": "connected_5_direction_line_pattern_3-3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 32254,
+      "affine_permutation": [
+        3,
+        9,
+        4,
+        6,
+        10,
+        7,
+        8,
+        13
+      ],
+      "normalized_affine_window": [
+        0,
+        6,
+        1,
+        3,
+        7,
+        4,
+        5,
+        10
+      ],
+      "affine_length": 8,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "id": 19065,
+      "source_dimension": 7,
+      "orbit_size": 4,
+      "model": "connected_5_direction_line_pattern_3-3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 32243,
+      "affine_permutation": [
+        5,
+        9,
+        4,
+        6,
+        11,
+        7,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        2,
+        6,
+        1,
+        3,
+        8,
+        4,
+        5,
+        7
+      ],
+      "affine_length": 8,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "id": 19073,
+      "source_dimension": 7,
+      "orbit_size": 4,
+      "model": "connected_5_direction_line_pattern_3-3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 57207,
+      "affine_permutation": [
+        5,
+        9,
+        4,
+        7,
+        6,
+        11,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        2,
+        6,
+        1,
+        4,
+        3,
+        8,
+        5,
+        7
+      ],
+      "affine_length": 8,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            5,
+            1,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "id": 21012,
+      "source_dimension": 7,
+      "orbit_size": 4,
+      "model": "connected_5_direction_line_pattern_3-3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 227827,
+      "affine_permutation": [
+        6,
+        5,
+        4,
+        9,
+        11,
+        7,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        3,
+        2,
+        1,
+        6,
+        8,
+        4,
+        5,
+        7
+      ],
+      "affine_length": 8,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "id": 21026,
+      "source_dimension": 7,
+      "orbit_size": 4,
+      "model": "connected_5_direction_line_pattern_3-3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 227455,
+      "affine_permutation": [
+        6,
+        5,
+        4,
+        10,
+        9,
+        7,
+        8,
+        11
+      ],
+      "normalized_affine_window": [
+        3,
+        2,
+        1,
+        7,
+        6,
+        4,
+        5,
+        8
+      ],
+      "affine_length": 8,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "id": 23094,
+      "source_dimension": 7,
+      "orbit_size": 4,
+      "model": "connected_5_direction_line_pattern_3-3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 447351,
+      "affine_permutation": [
+        7,
+        5,
+        4,
+        9,
+        6,
+        11,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        4,
+        2,
+        1,
+        6,
+        3,
+        8,
+        5,
+        7
+      ],
+      "affine_length": 8,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            5,
+            1,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 3
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            3,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 3
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": 2
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "id": 23104,
+      "source_dimension": 7,
+      "orbit_size": 2,
+      "model": "connected_5_direction_line_pattern_3-3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 446591,
+      "affine_permutation": [
+        7,
+        5,
+        4,
+        10,
+        6,
+        9,
+        8,
+        11
+      ],
+      "normalized_affine_window": [
+        4,
+        2,
+        1,
+        7,
+        3,
+        6,
+        5,
+        8
+      ],
+      "affine_length": 8,
+      "image_dimension": 7,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            5,
+            1,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "id": 10780,
+      "source_dimension": 8,
+      "orbit_size": 4,
+      "model": "connected_6_direction_line_pattern_3-4",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 523244,
+      "affine_permutation": [
+        3,
+        5,
+        4,
+        9,
+        7,
+        10,
+        8,
+        14
+      ],
+      "normalized_affine_window": [
+        0,
+        2,
+        1,
+        6,
+        4,
+        7,
+        5,
+        11
+      ],
+      "affine_length": 7,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            1,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "id": 11349,
+      "source_dimension": 8,
+      "orbit_size": 4,
+      "model": "connected_5_direction_line_pattern_3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 228862,
+      "affine_permutation": [
+        3,
+        6,
+        4,
+        9,
+        10,
+        7,
+        8,
+        13
+      ],
+      "normalized_affine_window": [
+        0,
+        3,
+        1,
+        6,
+        7,
+        4,
+        5,
+        10
+      ],
+      "affine_length": 7,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "id": 18413,
+      "source_dimension": 8,
+      "orbit_size": 4,
+      "model": "connected_5_direction_line_pattern_3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 228851,
+      "affine_permutation": [
+        5,
+        6,
+        4,
+        9,
+        11,
+        7,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        2,
+        3,
+        1,
+        6,
+        8,
+        4,
+        5,
+        7
+      ],
+      "affine_length": 7,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "id": 18427,
+      "source_dimension": 8,
+      "orbit_size": 4,
+      "model": "connected_5_direction_line_pattern_3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 228479,
+      "affine_permutation": [
+        5,
+        6,
+        4,
+        10,
+        9,
+        7,
+        8,
+        11
+      ],
+      "normalized_affine_window": [
+        2,
+        3,
+        1,
+        7,
+        6,
+        4,
+        5,
+        8
+      ],
+      "affine_length": 7,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "id": 18683,
+      "source_dimension": 8,
+      "orbit_size": 4,
+      "model": "connected_5_direction_line_pattern_3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 450423,
+      "affine_permutation": [
+        5,
+        7,
+        4,
+        9,
+        6,
+        11,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        2,
+        4,
+        1,
+        6,
+        3,
+        8,
+        5,
+        7
+      ],
+      "affine_length": 7,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            1,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": 2
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "id": 19055,
+      "source_dimension": 8,
+      "orbit_size": 4,
+      "model": "connected_6_direction_line_pattern_3-4",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 65527,
+      "affine_permutation": [
+        5,
+        9,
+        4,
+        6,
+        7,
+        11,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        2,
+        6,
+        1,
+        3,
+        4,
+        8,
+        5,
+        7
+      ],
+      "affine_length": 7,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "id": 19061,
+      "source_dimension": 8,
+      "orbit_size": 4,
+      "model": "connected_5_direction_line_pattern_3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 32255,
+      "affine_permutation": [
+        5,
+        9,
+        4,
+        6,
+        10,
+        7,
+        8,
+        11
+      ],
+      "normalized_affine_window": [
+        2,
+        6,
+        1,
+        3,
+        7,
+        4,
+        5,
+        8
+      ],
+      "affine_length": 7,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "id": 19071,
+      "source_dimension": 8,
+      "orbit_size": 2,
+      "model": "connected_5_direction_line_pattern_3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 57215,
+      "affine_permutation": [
+        5,
+        9,
+        4,
+        7,
+        6,
+        10,
+        8,
+        11
+      ],
+      "normalized_affine_window": [
+        2,
+        6,
+        1,
+        4,
+        3,
+        7,
+        5,
+        8
+      ],
+      "affine_length": 7,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            1,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 2
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "id": 21002,
+      "source_dimension": 8,
+      "orbit_size": 2,
+      "model": "connected_6_direction_line_pattern_3-3-3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 523255,
+      "affine_permutation": [
+        6,
+        5,
+        4,
+        9,
+        7,
+        11,
+        8,
+        10
+      ],
+      "normalized_affine_window": [
+        3,
+        2,
+        1,
+        6,
+        4,
+        8,
+        5,
+        7
+      ],
+      "affine_length": 7,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 3
+        },
+        {
+          "partition": [
+            4,
+            1,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            3,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 3
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": 2
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "id": 21008,
+      "source_dimension": 8,
+      "orbit_size": 4,
+      "model": "connected_5_direction_line_pattern_3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 227839,
+      "affine_permutation": [
+        6,
+        5,
+        4,
+        9,
+        10,
+        7,
+        8,
+        11
+      ],
+      "normalized_affine_window": [
+        3,
+        2,
+        1,
+        6,
+        7,
+        4,
+        5,
+        8
+      ],
+      "affine_length": 7,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": true
+    },
+    {
+      "id": 21018,
+      "source_dimension": 8,
+      "orbit_size": 4,
+      "model": "connected_6_direction_line_pattern_3-4",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 522367,
+      "affine_permutation": [
+        6,
+        5,
+        4,
+        10,
+        7,
+        9,
+        8,
+        11
+      ],
+      "normalized_affine_window": [
+        3,
+        2,
+        1,
+        7,
+        4,
+        6,
+        5,
+        8
+      ],
+      "affine_length": 7,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            5,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            5,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            1,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": false
+    },
+    {
+      "id": 23092,
+      "source_dimension": 8,
+      "orbit_size": 4,
+      "model": "connected_5_direction_line_pattern_3",
+      "line_factor_size": null,
+      "rank_two_class_size": null,
+      "core_basis_mask": 447359,
+      "affine_permutation": [
+        7,
+        5,
+        4,
+        9,
+        6,
+        10,
+        8,
+        11
+      ],
+      "normalized_affine_window": [
+        4,
+        2,
+        1,
+        6,
+        3,
+        7,
+        5,
+        8
+      ],
+      "affine_length": 7,
+      "image_dimension": 8,
+      "projection_degree": 1,
+      "full_schur_expansion": [
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            4,
+            1,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            3,
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "image_class": [
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "partition": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "multiplicity_free": false
+    }
+  ]
+}

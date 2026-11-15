@@ -4,6 +4,8 @@ Status: complete derivation of the disjoint \(5|3\) theorem below, 2026-11-15; i
 
 The subsequent [uniform disjoint-product theorem](disjoint-product-theorem.md) extends this result to all cyclic splits \(p|(8-p)\) with \(3\leq p\leq6\), including every rank-two positroid base face. The present note retains the five-label local calculation used in that extension.
 
+The shared-endpoint gap recorded below has now been resolved separately by [shared-endpoint-product.md](shared-endpoint-product.md). Its proof uses the actual birational source closure and all required descendant images; it is not inferred from the disjoint theorem alone.
+
 ## Statement
 
 Let \(Z\in\mathbb R^{8\times7}\) have positive ordered seven-minors, and put

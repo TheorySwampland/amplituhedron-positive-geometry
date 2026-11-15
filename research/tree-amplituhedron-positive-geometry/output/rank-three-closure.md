@@ -2,6 +2,8 @@
 
 The full $(k,n)=(3,8)$ amplituhedron statement remains unresolved. This batch gives a general frontier theorem for its birational positroid images and reduces their recursive positive geometry to normality of a finite family of complex images. It also proves new closed boundary geometries and corrects a missing cyclic case in the height-family induction. **All new deductions await independent review.** The rank-two theorem is unchanged.
 
+The subsequent [corank-one checkpoint](corank-one-reduction.md) completes all 21 normality targets listed below, proves the balanced facet and H₁, and extends fiber rigidity and the normality reduction to every corank-one rank. The present note retains the preceding checkpoint and its intermediate counts.
+
 ## Corank one algebraic theorem
 
 For any positroid variety $\Pi\subset\operatorname{Gr}(k,n)$ and any kernel line $K$ with all coordinates nonzero, let $W$ be its image closure in $\operatorname{Gr}(k,n-1)$. The [completed-graph argument](../work/corank-one-normality-route.md) proves:

@@ -6,6 +6,8 @@ The complex varieties of all these first boundaries are normal and have rational
 
 Status: constructive geometry and dense height-cone derivation, 2026-11-15; independent review pending. The full higher-rank proposition is not asserted here.
 
+Subsequent update: [rank-three-balanced-theorem.md](rank-three-balanced-theorem.md) now completes the balanced facet and all its U boundary recursion; [fiber-one-gluing.md](fiber-one-gluing.md) proves the five-label H₁ family. The remaining endpoint-block height families are still open. This note retains the incidence construction used by those later proofs.
+
 ## Small incidence resolution
 
 Let \(E=\mathbb C^7\), \(L\subset E\) have dimension four, and

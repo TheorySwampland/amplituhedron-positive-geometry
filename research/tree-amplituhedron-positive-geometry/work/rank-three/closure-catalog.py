@@ -25,6 +25,13 @@ SYMMETRY = [tuple(range(6)), tuple((i + 3) % 6 for i in range(6)),
             tuple((4 - i) % 6 for i in range(6))]
 INTERVALS = [(start, size, sum(1 << ((start + d) % 8) for d in range(size)))
              for start in range(8) for size in range(1, 8)]
+ORIGINAL_TARGET_PROOF = {
+    **{i: "rank-three-six-direction.md" for i in (10780,19055,21018,21002)},
+    **{i: "rank-three-eight-image.md" for i in (11349,18413,18427,18683,19061,21008)},
+    **{i: "five-direction-model.md" for i in (19071,23092)},
+    **{i: "rank-three-two-line.md" for i in (10806,11373,12515,19065,21012,21026,23104)},
+    **{i: "rank-three-two-line-cm.md" for i in (19073,23094)},
+}
 
 
 def transform(mask, perm):
@@ -253,6 +260,14 @@ def normality_reason(record):
             return "fixed-coloop quotient onto the smooth Grassmannian"
     if record["source_dimension"]==9:
         return "nine-dimensional complete-intersection/linkage or positroid theorem"
+    if record["id"] in (10780,19055,21018,21002):
+        return "six-direction incidence/Cartier-section Cohen-Macaulay theorem"
+    if record["id"] in (11349,18413,18427,18683,19061,19071,21008,23092):
+        return "five-direction eight-dimensional positroid/linkage/flag-collapse theorem"
+    if record["id"] in (10806,11373,12515,19065,21012,21026,23104):
+        return "weighted two-line configuration normality theorem"
+    if record["id"] in (19073,23094):
+        return "complete 35-chart exact Cohen-Macaulay certificate and R1 theorem"
     return None
 
 
@@ -351,6 +366,17 @@ def main():
         "proved_positive_geometry_cell_count":sum(r["orbit_size"]for r in orbit_record if r["positive_geometry_proved"]),
         "remaining_normality_orbit_count":sum(not r["normality_known"]for r in orbit_record),
         "remaining_normality_cell_count":sum(r["orbit_size"]for r in orbit_record if not r["normality_known"]),
+        "original_normality_target":[
+            {"id":r["id"],"source_dimension":r["source_dimension"],"orbit_size":r["orbit_size"],
+             "model":r["model"],"line_factor_size":r.get("line_factor_size"),
+             "rank_two_class_size":r.get("rank_two_class_size"),
+             "core_basis_mask":r["core_basis_mask"],
+             "normality_reason":r["normality_reason"],
+             "normality_reference":ORIGINAL_TARGET_PROOF[r["id"]],
+             "normality_known":r["normality_known"],
+             "positive_geometry_proved":r["positive_geometry_proved"]}
+            for r in sorted(orbit_record,key=lambda x:(x["source_dimension"],x["id"]))
+            if r["id"] in ORIGINAL_TARGET_PROOF],
         "remaining_normality_target":[
             {"id":r["id"],"source_dimension":r["source_dimension"],"orbit_size":r["orbit_size"],
              "model":r["model"],"line_factor_size":r.get("line_factor_size"),

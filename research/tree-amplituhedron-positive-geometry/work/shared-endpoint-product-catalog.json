@@ -1,0 +1,7915 @@
+{
+  "root_core_basis_mask_hex": "0xffbec",
+  "source_parallel_block": [
+    6,
+    7,
+    8
+  ],
+  "source_rank_two_block": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "loop_free_source_descendant_count": 87,
+  "reachable_birational_count": 77,
+  "reachable_dimension_count": {
+    "5": 21,
+    "6": 30,
+    "7": 19,
+    "8": 6,
+    "9": 1
+  },
+  "normality_model_count": {
+    "Cartier cut of a normal flag Schubert variety": 5,
+    "disjoint-product theorem p=3,4,5,6": 26,
+    "fixed-coloop rank-two hypersurface, R1 plus Cartier CM": 3,
+    "fixed-coloop rank-two three-class Dynkin normality theorem": 11,
+    "normal nine-dimensional Richardson ambient": 1,
+    "shared-triple Cartier cut of a normal flag Schubert variety": 3,
+    "three-block inner-Segre projection theorem": 21,
+    "two-pair Cartier cut of an auxiliary positroid variety": 4,
+    "uniform-four-direction quiver normality theorem": 3
+  },
+  "all_reachable_image_normality_proved": true,
+  "record": [
+    {
+      "core_basis_mask": 1047532,
+      "core_basis_mask_hex": "0xffbec",
+      "source_basis_mask_hex": "0x1c7f1ffc3ffbc",
+      "source_dimension": 9,
+      "fiber_dimension": 0,
+      "image_dimension": 9,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "model": "connected_6_direction_line_pattern_4",
+      "component_rank": [
+        3
+      ],
+      "projective_direction_count": 6,
+      "line_size_pattern": [
+        4
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "normal nine-dimensional Richardson ambient",
+      "noncollapsed_child": [
+        "0x7fbec",
+        "0xcfbec",
+        "0xed348",
+        "0xfe3ec",
+        "0xff9ec",
+        "0xffbe0"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0xdaaa4"
+      ]
+    },
+    {
+      "core_basis_mask": 523244,
+      "core_basis_mask_hex": "0x7fbec",
+      "source_basis_mask_hex": "0x7f1ffc3ffbc",
+      "source_dimension": 8,
+      "fiber_dimension": 0,
+      "image_dimension": 8,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "connected_6_direction_line_pattern_3-4",
+      "component_rank": [
+        3
+      ],
+      "projective_direction_count": 6,
+      "line_size_pattern": [
+        3,
+        4
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "Cartier cut of a normal flag Schubert variety",
+      "noncollapsed_child": [
+        "0xfbec",
+        "0x379ec",
+        "0x6d348",
+        "0x7e3ec",
+        "0x7f86c",
+        "0x7fbe0"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0x5aaa4"
+      ]
+    },
+    {
+      "core_basis_mask": 850924,
+      "core_basis_mask_hex": "0xcfbec",
+      "source_basis_mask_hex": "0x1c701ffc3ffbc",
+      "source_dimension": 8,
+      "fiber_dimension": 0,
+      "image_dimension": 8,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "connected_5_direction_line_pattern_3",
+      "component_rank": [
+        3
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "Cartier cut of a normal flag Schubert variety",
+      "noncollapsed_child": [
+        "0xfbec",
+        "0xc83ec",
+        "0xcaaa4",
+        "0xcd348",
+        "0xcf9ec",
+        "0xcfbe0"
+      ],
+      "contracted_nonloop_source_facet": [],
+      "balanced_U_complex_isomorphism": [
+        {
+          "id": 21008,
+          "permutation_source_to_U": [
+            2,
+            5,
+            3,
+            4,
+            1,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": 11349,
+          "permutation_source_to_U": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "core_basis_mask": 971592,
+      "core_basis_mask_hex": "0xed348",
+      "source_basis_mask_hex": "0x1c7e1fb83f738",
+      "source_dimension": 8,
+      "fiber_dimension": 0,
+      "image_dimension": 8,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "model": "line_times_rank_two_5_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 6,
+      "line_size_pattern": [
+        5
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x6d348",
+        "0xcd348",
+        "0xec348",
+        "0xed148",
+        "0xed340"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 1041388,
+      "core_basis_mask_hex": "0xfe3ec",
+      "source_basis_mask_hex": "0x1c7f1fc03ffbc",
+      "source_dimension": 8,
+      "fiber_dimension": 0,
+      "image_dimension": 8,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "model": "connected_5_direction_line_pattern_3",
+      "component_rank": [
+        3
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "Cartier cut of a normal flag Schubert variety",
+      "noncollapsed_child": [
+        "0x7e3ec",
+        "0xc83ec",
+        "0xda2a4",
+        "0xec348",
+        "0xfe1ec",
+        "0xfe380"
+      ],
+      "contracted_nonloop_source_facet": [],
+      "balanced_U_complex_isomorphism": [
+        {
+          "id": 21008,
+          "permutation_source_to_U": [
+            2,
+            3,
+            4,
+            5,
+            1,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": 11349,
+          "permutation_source_to_U": [
+            1,
+            3,
+            4,
+            2,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "core_basis_mask": 1047020,
+      "core_basis_mask_hex": "0xff9ec",
+      "source_basis_mask_hex": "0x1c7f1ffc07fbc",
+      "source_dimension": 8,
+      "fiber_dimension": 0,
+      "image_dimension": 8,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "model": "connected_6_direction_line_pattern_3-4",
+      "component_rank": [
+        3
+      ],
+      "projective_direction_count": 6,
+      "line_size_pattern": [
+        3,
+        4
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "Cartier cut of a normal flag Schubert variety",
+      "noncollapsed_child": [
+        "0x379ec",
+        "0x7f86c",
+        "0xcf9ec",
+        "0xed148",
+        "0xf79e0",
+        "0xfe1ec"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0xda8a4"
+      ]
+    },
+    {
+      "core_basis_mask": 1047520,
+      "core_basis_mask_hex": "0xffbe0",
+      "source_basis_mask_hex": "0x1c7f1ffc3ff80",
+      "source_dimension": 8,
+      "fiber_dimension": 0,
+      "image_dimension": 8,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "model": "connected_5_direction_line_pattern_3",
+      "component_rank": [
+        3
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "Cartier cut of a normal flag Schubert variety",
+      "noncollapsed_child": [
+        "0x7fbe0",
+        "0xcfbe0",
+        "0xdaaa0",
+        "0xed340",
+        "0xf79e0",
+        "0xfe380"
+      ],
+      "contracted_nonloop_source_facet": [],
+      "balanced_U_complex_isomorphism": [
+        {
+          "id": 21008,
+          "permutation_source_to_U": [
+            3,
+            4,
+            2,
+            5,
+            1,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": 11349,
+          "permutation_source_to_U": [
+            3,
+            4,
+            1,
+            2,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "core_basis_mask": 64492,
+      "core_basis_mask_hex": "0xfbec",
+      "source_basis_mask_hex": "0x1ffc3ffbc",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "connected_5_direction_line_pattern_3-3",
+      "component_rank": [
+        3
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        3,
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "shared-triple Cartier cut of a normal flag Schubert variety",
+      "noncollapsed_child": [
+        "0x3ec",
+        "0x79ec",
+        "0xd348",
+        "0xf80c",
+        "0xfbe0"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0xaaa4"
+      ],
+      "normality_model_reference": "0xf79e0",
+      "permutation_to_normality_model": [
+        3,
+        4,
+        1,
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "balanced_U_complex_isomorphism": [
+        {
+          "id": 12515,
+          "permutation_source_to_U": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "core_basis_mask": 227820,
+      "core_basis_mask_hex": "0x379ec",
+      "source_basis_mask_hex": "0xf03fc07fbc",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_4_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        4
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "line_factor_size": 4,
+      "rank_two_class_size": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x79ec",
+        "0x361ec",
+        "0x3786c",
+        "0x379e0"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 447304,
+      "core_basis_mask_hex": "0x6d348",
+      "source_basis_mask_hex": "0x7e1fb83f738",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_4_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        4
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0xd348",
+        "0x6c348",
+        "0x6d048",
+        "0x6d340"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 517100,
+      "core_basis_mask_hex": "0x7e3ec",
+      "source_basis_mask_hex": "0x7f1fc03ffbc",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "connected_5_direction_line_pattern_3-3",
+      "component_rank": [
+        3
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        3,
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "two-pair Cartier cut of an auxiliary positroid variety",
+      "noncollapsed_child": [
+        "0x3ec",
+        "0x361ec",
+        "0x5a2a4",
+        "0x6c348",
+        "0x7e06c",
+        "0x7e380"
+      ],
+      "contracted_nonloop_source_facet": [],
+      "normality_model_reference": "0x7fbe0",
+      "permutation_to_normality_model": [
+        3,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "balanced_U_complex_isomorphism": [
+        {
+          "id": 21026,
+          "permutation_source_to_U": [
+            2,
+            3,
+            4,
+            5,
+            1,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": 21012,
+          "permutation_source_to_U": [
+            5,
+            3,
+            4,
+            2,
+            1,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": 11373,
+          "permutation_source_to_U": [
+            2,
+            3,
+            4,
+            1,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "core_basis_mask": 522348,
+      "core_basis_mask_hex": "0x7f86c",
+      "source_basis_mask_hex": "0x7f1ffc007bc",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "connected_5_direction_line_pattern_3-3",
+      "component_rank": [
+        3
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        3,
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "shared-triple Cartier cut of a normal flag Schubert variety",
+      "noncollapsed_child": [
+        "0xf80c",
+        "0x3786c",
+        "0x6d048",
+        "0x71860",
+        "0x7e06c"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0x5a824"
+      ],
+      "normality_model_reference": "0xf79e0",
+      "permutation_to_normality_model": [
+        1,
+        3,
+        4,
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "balanced_U_complex_isomorphism": [
+        {
+          "id": 12515,
+          "permutation_source_to_U": [
+            3,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "core_basis_mask": 523232,
+      "core_basis_mask_hex": "0x7fbe0",
+      "source_basis_mask_hex": "0x7f1ffc3ff80",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "connected_5_direction_line_pattern_3-3",
+      "component_rank": [
+        3
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        3,
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "two-pair Cartier cut of an auxiliary positroid variety",
+      "noncollapsed_child": [
+        "0xfbe0",
+        "0x379e0",
+        "0x5aaa0",
+        "0x6d340",
+        "0x71860",
+        "0x7e380"
+      ],
+      "contracted_nonloop_source_facet": [],
+      "normality_model_reference": "0x7fbe0",
+      "permutation_to_normality_model": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "balanced_U_complex_isomorphism": [
+        {
+          "id": 21026,
+          "permutation_source_to_U": [
+            3,
+            4,
+            2,
+            5,
+            1,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": 21012,
+          "permutation_source_to_U": [
+            3,
+            4,
+            5,
+            2,
+            1,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": 11373,
+          "permutation_source_to_U": [
+            3,
+            4,
+            2,
+            1,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "core_basis_mask": 820204,
+      "core_basis_mask_hex": "0xc83ec",
+      "source_basis_mask_hex": "0x1c701c003ffbc",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "connected_4_direction_line_pattern_",
+      "component_rank": [
+        3
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "uniform-four-direction quiver normality theorem",
+      "noncollapsed_child": [
+        "0x3ec",
+        "0xc81ec",
+        "0xc82a4",
+        "0xc8348"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 830116,
+      "core_basis_mask_hex": "0xcaaa4",
+      "source_basis_mask_hex": "0x1c701c4438884",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_4_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        4
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "line_factor_size": 1,
+      "rank_two_class_size": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "normality_reason": "fixed-coloop rank-two hypersurface, R1 plus Cartier CM",
+      "noncollapsed_child": [
+        "0xc82a4",
+        "0xca8a4",
+        "0xcaaa0"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0xaaa4"
+      ]
+    },
+    {
+      "core_basis_mask": 840520,
+      "core_basis_mask_hex": "0xcd348",
+      "source_basis_mask_hex": "0x1c701fb83f738",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_4_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        4
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0xd348",
+        "0xc8348",
+        "0xcd148",
+        "0xcd340"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 850412,
+      "core_basis_mask_hex": "0xcf9ec",
+      "source_basis_mask_hex": "0x1c701ffc07fbc",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "connected_5_direction_line_pattern_3-3",
+      "component_rank": [
+        3
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        3,
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "two-pair Cartier cut of an auxiliary positroid variety",
+      "noncollapsed_child": [
+        "0x79ec",
+        "0xf80c",
+        "0xc79e0",
+        "0xc81ec",
+        "0xca8a4",
+        "0xcd148"
+      ],
+      "contracted_nonloop_source_facet": [],
+      "normality_model_reference": "0x7fbe0",
+      "permutation_to_normality_model": [
+        4,
+        3,
+        1,
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "balanced_U_complex_isomorphism": [
+        {
+          "id": 21026,
+          "permutation_source_to_U": [
+            5,
+            2,
+            3,
+            4,
+            1,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": 21012,
+          "permutation_source_to_U": [
+            2,
+            5,
+            3,
+            4,
+            1,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": 11373,
+          "permutation_source_to_U": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "core_basis_mask": 850912,
+      "core_basis_mask_hex": "0xcfbe0",
+      "source_basis_mask_hex": "0x1c701ffc3ff80",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "connected_4_direction_line_pattern_",
+      "component_rank": [
+        3
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "uniform-four-direction quiver normality theorem",
+      "noncollapsed_child": [
+        "0xfbe0",
+        "0xc79e0",
+        "0xcaaa0",
+        "0xcd340"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 893604,
+      "core_basis_mask_hex": "0xda2a4",
+      "source_basis_mask_hex": "0x1c711c4038884",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_4_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        4
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "line_factor_size": 1,
+      "rank_two_class_size": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "normality_reason": "fixed-coloop rank-two hypersurface, R1 plus Cartier CM",
+      "noncollapsed_child": [
+        "0x5a2a4",
+        "0xc82a4",
+        "0xda0a4",
+        "0xda280"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 895648,
+      "core_basis_mask_hex": "0xdaaa0",
+      "source_basis_mask_hex": "0x1c711c4438880",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_4_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        4
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "line_factor_size": 1,
+      "rank_two_class_size": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "normality_reason": "fixed-coloop rank-two hypersurface, R1 plus Cartier CM",
+      "noncollapsed_child": [
+        "0x5aaa0",
+        "0xcaaa0",
+        "0xda280"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0xd28a0"
+      ]
+    },
+    {
+      "core_basis_mask": 967496,
+      "core_basis_mask_hex": "0xec348",
+      "source_basis_mask_hex": "0x1c7e1f803f738",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "model": "line_times_rank_two_4_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        4
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x6c348",
+        "0xc8348",
+        "0xec148",
+        "0xec300"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 971080,
+      "core_basis_mask_hex": "0xed148",
+      "source_basis_mask_hex": "0x1c7e1fb807738",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "model": "line_times_rank_two_4_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        4
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x6d048",
+        "0xcd148",
+        "0xe5140",
+        "0xec148"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 971584,
+      "core_basis_mask_hex": "0xed340",
+      "source_basis_mask_hex": "0x1c7e1fb83f700",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "model": "line_times_rank_two_4_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        4
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x6d340",
+        "0xcd340",
+        "0xe5140",
+        "0xec300"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 1014240,
+      "core_basis_mask_hex": "0xf79e0",
+      "source_basis_mask_hex": "0x1c7f03fc07f80",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          6
+        ]
+      ],
+      "model": "connected_5_direction_line_pattern_3-3",
+      "component_rank": [
+        3
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        3,
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "shared-triple Cartier cut of a normal flag Schubert variety",
+      "noncollapsed_child": [
+        "0x379e0",
+        "0x71860",
+        "0xb6180",
+        "0xc79e0",
+        "0xe5140"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0xd28a0"
+      ],
+      "normality_model_reference": "0xf79e0",
+      "permutation_to_normality_model": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "balanced_U_complex_isomorphism": [
+        {
+          "id": 12515,
+          "permutation_source_to_U": [
+            3,
+            4,
+            1,
+            2,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "core_basis_mask": 1040876,
+      "core_basis_mask_hex": "0xfe1ec",
+      "source_basis_mask_hex": "0x1c7f1fc007fbc",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "model": "connected_5_direction_line_pattern_3-3",
+      "component_rank": [
+        3
+      ],
+      "projective_direction_count": 5,
+      "line_size_pattern": [
+        3,
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "two-pair Cartier cut of an auxiliary positroid variety",
+      "noncollapsed_child": [
+        "0x361ec",
+        "0x7e06c",
+        "0xb6180",
+        "0xc81ec",
+        "0xda0a4",
+        "0xec148"
+      ],
+      "contracted_nonloop_source_facet": [],
+      "normality_model_reference": "0x7fbe0",
+      "permutation_to_normality_model": [
+        4,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "balanced_U_complex_isomorphism": [
+        {
+          "id": 21026,
+          "permutation_source_to_U": [
+            5,
+            3,
+            4,
+            2,
+            1,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": 21012,
+          "permutation_source_to_U": [
+            2,
+            3,
+            4,
+            5,
+            1,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": 11373,
+          "permutation_source_to_U": [
+            1,
+            3,
+            4,
+            2,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "core_basis_mask": 1041280,
+      "core_basis_mask_hex": "0xfe380",
+      "source_basis_mask_hex": "0x1c7f1fc03f800",
+      "source_dimension": 7,
+      "fiber_dimension": 0,
+      "image_dimension": 7,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "model": "connected_4_direction_line_pattern_",
+      "component_rank": [
+        3
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "uniform-four-direction quiver normality theorem",
+      "noncollapsed_child": [
+        "0x7e380",
+        "0xb6180",
+        "0xda280",
+        "0xec300"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 1004,
+      "core_basis_mask_hex": "0x3ec",
+      "source_basis_mask_hex": "0x3ffbc",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "line_factor_size": 1,
+      "rank_two_class_size": [
+        1,
+        3,
+        3
+      ],
+      "normality_reason": "fixed-coloop rank-two three-class Dynkin normality theorem",
+      "noncollapsed_child": [
+        "0x1ec",
+        "0x348"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0x2a4"
+      ]
+    },
+    {
+      "core_basis_mask": 31212,
+      "core_basis_mask_hex": "0x79ec",
+      "source_basis_mask_hex": "0x3fc07fbc",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "line_factor_size": 4,
+      "rank_two_class_size": [
+        1,
+        1,
+        2
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x1ec",
+        "0x780c",
+        "0x79e0"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 54088,
+      "core_basis_mask_hex": "0xd348",
+      "source_basis_mask_hex": "0x1fb83f738",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        1,
+        3
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x348",
+        "0xd008",
+        "0xd340"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 63500,
+      "core_basis_mask_hex": "0xf80c",
+      "source_basis_mask_hex": "0x1ffc0003c",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ]
+      ],
+      "line_factor_size": 1,
+      "rank_two_class_size": [
+        1,
+        3,
+        3
+      ],
+      "normality_reason": "fixed-coloop rank-two three-class Dynkin normality theorem",
+      "noncollapsed_child": [
+        "0x780c",
+        "0xd008"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0xa804"
+      ]
+    },
+    {
+      "core_basis_mask": 64480,
+      "core_basis_mask_hex": "0xfbe0",
+      "source_basis_mask_hex": "0x1ffc3ff80",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "line_factor_size": 2,
+      "rank_two_class_size": [
+        1,
+        2,
+        3
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x79e0",
+        "0xaaa0",
+        "0xd340"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 221676,
+      "core_basis_mask_hex": "0x361ec",
+      "source_basis_mask_hex": "0xf03c007fbc",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "line_factor_size": 4,
+      "rank_two_class_size": [
+        1,
+        1,
+        2
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x1ec",
+        "0x3606c",
+        "0x36180"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 227436,
+      "core_basis_mask_hex": "0x3786c",
+      "source_basis_mask_hex": "0xf03fc007bc",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "line_factor_size": 4,
+      "rank_two_class_size": [
+        1,
+        1,
+        2
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x780c",
+        "0x31860",
+        "0x3606c"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 227808,
+      "core_basis_mask_hex": "0x379e0",
+      "source_basis_mask_hex": "0xf03fc07f80",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "line_factor_size": 4,
+      "rank_two_class_size": [
+        1,
+        1,
+        2
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x79e0",
+        "0x31860",
+        "0x36180"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 369316,
+      "core_basis_mask_hex": "0x5a2a4",
+      "source_basis_mask_hex": "0x711c4038884",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "line_factor_size": 1,
+      "rank_two_class_size": [
+        1,
+        2,
+        4
+      ],
+      "normality_reason": "fixed-coloop rank-two three-class Dynkin normality theorem",
+      "noncollapsed_child": [
+        "0x5a024",
+        "0x5a280"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0x2a4"
+      ]
+    },
+    {
+      "core_basis_mask": 371360,
+      "core_basis_mask_hex": "0x5aaa0",
+      "source_basis_mask_hex": "0x711c4438880",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "line_factor_size": 1,
+      "rank_two_class_size": [
+        1,
+        2,
+        4
+      ],
+      "normality_reason": "fixed-coloop rank-two three-class Dynkin normality theorem",
+      "noncollapsed_child": [
+        "0xaaa0",
+        "0x5a280"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0x50820"
+      ]
+    },
+    {
+      "core_basis_mask": 443208,
+      "core_basis_mask_hex": "0x6c348",
+      "source_basis_mask_hex": "0x7e1f803f738",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        2,
+        2
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x348",
+        "0x6c048",
+        "0x6c300"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 446536,
+      "core_basis_mask_hex": "0x6d048",
+      "source_basis_mask_hex": "0x7e1fb800738",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        1,
+        3
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0xd008",
+        "0x61040",
+        "0x6c048"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 447296,
+      "core_basis_mask_hex": "0x6d340",
+      "source_basis_mask_hex": "0x7e1fb83f700",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        2,
+        2
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0xd340",
+        "0x61040",
+        "0x6c300"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 464992,
+      "core_basis_mask_hex": "0x71860",
+      "source_basis_mask_hex": "0x7f003c00780",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          3
+        ]
+      ],
+      "line_factor_size": 1,
+      "rank_two_class_size": [
+        1,
+        3,
+        3
+      ],
+      "normality_reason": "fixed-coloop rank-two three-class Dynkin normality theorem",
+      "noncollapsed_child": [
+        "0x31860",
+        "0x61040"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0x50820"
+      ]
+    },
+    {
+      "core_basis_mask": 516204,
+      "core_basis_mask_hex": "0x7e06c",
+      "source_basis_mask_hex": "0x7f1fc0007bc",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "line_factor_size": 2,
+      "rank_two_class_size": [
+        1,
+        2,
+        3
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x3606c",
+        "0x5a024",
+        "0x6c048"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 516992,
+      "core_basis_mask_hex": "0x7e380",
+      "source_basis_mask_hex": "0x7f1fc03f800",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        1,
+        3
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x36180",
+        "0x5a280",
+        "0x6c300"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 745856,
+      "core_basis_mask_hex": "0xb6180",
+      "source_basis_mask_hex": "0x1c0f03c007800",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          4
+        ]
+      ],
+      "line_factor_size": 1,
+      "rank_two_class_size": [
+        1,
+        3,
+        3
+      ],
+      "normality_reason": "fixed-coloop rank-two three-class Dynkin normality theorem",
+      "noncollapsed_child": [
+        "0x36180",
+        "0xa4100"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0x92080"
+      ]
+    },
+    {
+      "core_basis_mask": 817632,
+      "core_basis_mask_hex": "0xc79e0",
+      "source_basis_mask_hex": "0x1c7003fc07f80",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "line_factor_size": 2,
+      "rank_two_class_size": [
+        1,
+        2,
+        3
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x79e0",
+        "0xc28a0",
+        "0xc5140"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 819692,
+      "core_basis_mask_hex": "0xc81ec",
+      "source_basis_mask_hex": "0x1c701c0007fbc",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        1,
+        3
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x1ec",
+        "0xc80a4",
+        "0xc8148"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 819876,
+      "core_basis_mask_hex": "0xc82a4",
+      "source_basis_mask_hex": "0x1c701c0038884",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "line_factor_size": 1,
+      "rank_two_class_size": [
+        1,
+        3,
+        3
+      ],
+      "normality_reason": "fixed-coloop rank-two three-class Dynkin normality theorem",
+      "noncollapsed_child": [
+        "0xc80a4",
+        "0xc8200"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0x2a4"
+      ]
+    },
+    {
+      "core_basis_mask": 820040,
+      "core_basis_mask_hex": "0xc8348",
+      "source_basis_mask_hex": "0x1c701c003f738",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        1,
+        3
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x348",
+        "0xc8148",
+        "0xc8200"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 829604,
+      "core_basis_mask_hex": "0xca8a4",
+      "source_basis_mask_hex": "0x1c701c4400884",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "line_factor_size": 1,
+      "rank_two_class_size": [
+        1,
+        2,
+        4
+      ],
+      "normality_reason": "fixed-coloop rank-two three-class Dynkin normality theorem",
+      "noncollapsed_child": [
+        "0xc28a0",
+        "0xc80a4"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0xa804"
+      ]
+    },
+    {
+      "core_basis_mask": 830112,
+      "core_basis_mask_hex": "0xcaaa0",
+      "source_basis_mask_hex": "0x1c701c4438880",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "line_factor_size": 1,
+      "rank_two_class_size": [
+        2,
+        2,
+        3
+      ],
+      "normality_reason": "fixed-coloop rank-two three-class Dynkin normality theorem",
+      "noncollapsed_child": [
+        "0xaaa0",
+        "0xc28a0",
+        "0xc8200"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 840008,
+      "core_basis_mask_hex": "0xcd148",
+      "source_basis_mask_hex": "0x1c701fb807738",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        2,
+        2
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0xd008",
+        "0xc5140",
+        "0xc8148"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 840512,
+      "core_basis_mask_hex": "0xcd340",
+      "source_basis_mask_hex": "0x1c701fb83f700",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        2,
+        2
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0xd340",
+        "0xc5140",
+        "0xc8200"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 893092,
+      "core_basis_mask_hex": "0xda0a4",
+      "source_basis_mask_hex": "0x1c711c4000884",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "line_factor_size": 1,
+      "rank_two_class_size": [
+        1,
+        2,
+        4
+      ],
+      "normality_reason": "fixed-coloop rank-two three-class Dynkin normality theorem",
+      "noncollapsed_child": [
+        "0x5a024",
+        "0xc80a4"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0x92080"
+      ]
+    },
+    {
+      "core_basis_mask": 893568,
+      "core_basis_mask_hex": "0xda280",
+      "source_basis_mask_hex": "0x1c711c4038800",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "line_factor_size": 1,
+      "rank_two_class_size": [
+        1,
+        3,
+        3
+      ],
+      "normality_reason": "fixed-coloop rank-two three-class Dynkin normality theorem",
+      "noncollapsed_child": [
+        "0x5a280",
+        "0xc8200"
+      ],
+      "contracted_nonloop_source_facet": [
+        "0x92080"
+      ]
+    },
+    {
+      "core_basis_mask": 938304,
+      "core_basis_mask_hex": "0xe5140",
+      "source_basis_mask_hex": "0x1c7e03b807700",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        1,
+        3
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x61040",
+        "0xa4100",
+        "0xc5140"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 966984,
+      "core_basis_mask_hex": "0xec148",
+      "source_basis_mask_hex": "0x1c7e1f8007738",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        2,
+        2
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x6c048",
+        "0xa4100",
+        "0xc8148"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 967424,
+      "core_basis_mask_hex": "0xec300",
+      "source_basis_mask_hex": "0x1c7e1f803f000",
+      "source_dimension": 6,
+      "fiber_dimension": 0,
+      "image_dimension": 6,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "model": "line_times_rank_two_3_direction",
+      "component_rank": [
+        1,
+        2
+      ],
+      "projective_direction_count": 4,
+      "line_size_pattern": [
+        3
+      ],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "line_factor_size": 3,
+      "rank_two_class_size": [
+        1,
+        1,
+        3
+      ],
+      "normality_reason": "disjoint-product theorem p=3,4,5,6",
+      "noncollapsed_child": [
+        "0x6c300",
+        "0xa4100",
+        "0xc8200"
+      ],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 492,
+      "core_basis_mask_hex": "0x1ec",
+      "source_basis_mask_hex": "0x7fbc",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 840,
+      "core_basis_mask_hex": "0x348",
+      "source_basis_mask_hex": "0x3f738",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 30732,
+      "core_basis_mask_hex": "0x780c",
+      "source_basis_mask_hex": "0x3fc0003c",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 31200,
+      "core_basis_mask_hex": "0x79e0",
+      "source_basis_mask_hex": "0x3fc07f80",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 43680,
+      "core_basis_mask_hex": "0xaaa0",
+      "source_basis_mask_hex": "0x1c4438880",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 53256,
+      "core_basis_mask_hex": "0xd008",
+      "source_basis_mask_hex": "0x1fb800038",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          2
+        ],
+        [
+          6
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 54080,
+      "core_basis_mask_hex": "0xd340",
+      "source_basis_mask_hex": "0x1fb83f700",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 202848,
+      "core_basis_mask_hex": "0x31860",
+      "source_basis_mask_hex": "0xf003c00780",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 221292,
+      "core_basis_mask_hex": "0x3606c",
+      "source_basis_mask_hex": "0xf03c0007bc",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 221568,
+      "core_basis_mask_hex": "0x36180",
+      "source_basis_mask_hex": "0xf03c007800",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 368676,
+      "core_basis_mask_hex": "0x5a024",
+      "source_basis_mask_hex": "0x711c4000084",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          5
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 369280,
+      "core_basis_mask_hex": "0x5a280",
+      "source_basis_mask_hex": "0x711c4038800",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 397376,
+      "core_basis_mask_hex": "0x61040",
+      "source_basis_mask_hex": "0x7e003800700",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          3
+        ],
+        [
+          6
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 442440,
+      "core_basis_mask_hex": "0x6c048",
+      "source_basis_mask_hex": "0x7e1f8000738",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          6
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 443136,
+      "core_basis_mask_hex": "0x6c300",
+      "source_basis_mask_hex": "0x7e1f803f000",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 672000,
+      "core_basis_mask_hex": "0xa4100",
+      "source_basis_mask_hex": "0x1c0e038007000",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 796832,
+      "core_basis_mask_hex": "0xc28a0",
+      "source_basis_mask_hex": "0x1c70004400880",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 807232,
+      "core_basis_mask_hex": "0xc5140",
+      "source_basis_mask_hex": "0x1c7003b807700",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          6
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 819364,
+      "core_basis_mask_hex": "0xc80a4",
+      "source_basis_mask_hex": "0x1c701c0000884",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 819528,
+      "core_basis_mask_hex": "0xc8148",
+      "source_basis_mask_hex": "0x1c701c0007738",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          6
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    },
+    {
+      "core_basis_mask": 819712,
+      "core_basis_mask_hex": "0xc8200",
+      "source_basis_mask_hex": "0x1c701c0038000",
+      "source_dimension": 5,
+      "fiber_dimension": 0,
+      "image_dimension": 5,
+      "core_nonbasis": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "model": "three_rank_one_block_product_proved",
+      "component_rank": [
+        1,
+        1,
+        1
+      ],
+      "projective_direction_count": 3,
+      "line_size_pattern": [],
+      "core_component": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "normality_reason": "three-block inner-Segre projection theorem",
+      "noncollapsed_child": [],
+      "contracted_nonloop_source_facet": []
+    }
+  ]
+}

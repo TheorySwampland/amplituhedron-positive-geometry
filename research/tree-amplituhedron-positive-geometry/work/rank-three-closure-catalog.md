@@ -1,6 +1,6 @@
 # Rank-three U closure catalog
 
-Date: 2026-11-15. Scope: the complete loop-free source recursion of the six balanced core-minor boundary regions U in \((3,8,4)\). Status: exact finite closure classification, relative-fiber theorem, and explicit normal image models below; independent review pending. Normality of every remaining image is not asserted.
+Date: 2026-11-15. Scope: the complete loop-free source recursion of the six balanced core-minor boundary regions U in \((3,8,4)\). Status: all 87 image orbits, representing 290 source cells, have normal ambient closures and complete positive-geometry recursion for every positive external matrix; independent review pending.
 
 ## Result
 
@@ -8,11 +8,11 @@ Starting with the six ten-dimensional U source cells, follow only source positro
 
 The [birational frontier theorem](rank-three-u-closure.md) identifies these arrows with actual regularized boundary recursion. A child with a source loop is an established positive geometry under an invertible seven-row map and needs no further image-normality argument. A contracted source facet contributes no codimension-one image boundary.
 
-Consequently the full U problem is reduced to normality of the image closures represented by this finite list. Every such image already satisfies \(R_1\), so the remaining normality requirement is \(S_2\). Pole support, residue matching, uniqueness for a normal image, and the actual positive boundary regions are supplied by the established source-to-image theorem.
+The full U problem reduces to normality of the image closures represented by this finite list. Every such image satisfies \(R_1\); the image models and final exact chart certificates below now supply \(S_2\) in every case. Pole support, residue matching, uniqueness for a normal image, and the actual positive boundary regions are supplied by the established source-to-image theorem.
 
-The final theorem mapping proves normality for 66 orbits representing 214 source cells, and full positive geometry for 56 orbits representing 187 cells. Exactly 21 normality orbits, representing 76 cells, remain. They belong to four connected-core models in dimensions seven and eight, listed at the end of this note.
+The completed theorem mapping proves normality and full positive geometry for all 87 orbits representing 290 source cells. The final two seven-dimensional cases, IDs 19073 and 23094, are normal by exact Cohen–Macaulay certificates on all 35 standard target charts. This closes both marked-symmetry U root orbits, and hence all six U regions.
 
-Normality and full-positive-geometry status are recorded separately in [the machine-readable catalog](rank-three/closure-catalog.json). The eight nine-dimensional orbits and two ten-dimensional U orbits have normal ambient images but still require the remaining child images; they are not marked as completed positive geometries.
+Normality and full-positive-geometry status remain separate fields in [the machine-readable catalog](rank-three/closure-catalog.json); both are now true for every orbit. The original 21 normality targets and their theorem references are retained in “original_normality_target”, while “remaining_normality_target” is empty. The “orbit” field retains all basis masks, source conditions, physical zeros, child relations, and relative-fiber data.
 
 ## Artifact
 
@@ -239,9 +239,9 @@ In each case the two outer four-planes \(A,C\) intersect in a line \(K\), while 
 
 Then \(A,B,C\) are the cyclic four-intervals \(7123\), \(2345\), and \(4567\). The intersection of their divisor equations has positroid irreducible components. The outer two-divisor intersection is irreducible of dimension ten; the third equation is nonzero there, as witnessed by the plane \(\operatorname{span}(K,e_A,e_C)\), which avoids \(B\). Thus every component has dimension nine. The catalog image has dimension nine and is one such component, proving normality.
 
-Normality of these nine-dimensional ambients does not by itself complete their positive-geometry induction: their eight-dimensional children remain on the target list.
+Normality of these nine-dimensional ambients does not by itself complete their positive-geometry induction; recursive completion requires normality of every lower image encountered.
 
-The remaining three nine-dimensional orbits 18681, 18403, and 21000 are now normal by the [nine-dimensional theorem in the U closure note](rank-three-u-closure.md#nine-dimensional-normality-theorem): the first two use linkage in reduced triple complete intersections to a Cohen–Macaulay Schubert or Grassmannian residual component; the third is an irreducible reduced complete intersection. Together with the models above, this settles normality of all eight nine-dimensional orbits. Their full positive geometries still depend on lower image normality.
+The other three nine-dimensional orbits 18681, 18403, and 21000 are normal by the [nine-dimensional theorem in the U closure note](rank-three-u-closure.md#nine-dimensional-normality-theorem): the first two use linkage in reduced triple complete intersections to a Cohen–Macaulay Schubert or Grassmannian residual component; the third is an irreducible reduced complete intersection. Together with the models above, this settles normality of all eight nine-dimensional orbits. Completion of the lower image models now proves their full positive geometries as well.
 
 ## Relative complex fiber at a boundary cell
 
@@ -293,24 +293,35 @@ The two nonloop six-dimensional covers in the first row belong to orbit 12534, n
 
 The loop covers alone do not suffice in the first row. For the antiparallel matrix in the separated-facet note, the feasible fiber is \(q\in[-1/2,1/2]\). At its two endpoints the new equalities are parallelism of columns \(12\) and \(56\), respectively; none of the eight columns is zero. These targets lie in the two nonloop covers and in none of the four loop-descendant covers of that parent.
 
-## Persistent next target
+## Six-direction eight-dimensional model
 
-The remaining normality list is:
+All four six-direction eight-dimensional image orbits are now normal and Cohen–Macaulay by the [six-direction theorem](rank-three-six-direction.md): 19055 is a two-subspace incidence positroid, 10780 and 21018 are irreducible reduced Cartier sections of nine-dimensional incidence positroids, and 21002 is an irreducible reduced Cartier section of the known Cohen–Macaulay ninefold 18403. The proof includes dimension bounds for every exceptional incidence fiber and excludes a potential component inside the six-row Grassmannian.
+
+These four normal image models represent fourteen source cells. Their lower image models are now normal as well, so all four have complete positive-geometry recursion.
+
+## Completed normality target
+
+The eight five-direction eight-dimensional image orbits are also now normal: the [eight-dimensional model theorem](rank-three-eight-image.md) supplies five adapted-basis positroid models and one residual complete-intersection linkage model; its [companion proof](five-direction-model.md) handles 19071 by geometric linkage and 23092 by a flag collapse. These eight orbits represent thirty source cells. Thus every image ambient of dimension at least eight in the U recursion is now normal.
+
+The [weighted two-line theorem](rank-three-two-line.md) proves normality with rational singularities for seven of the nine seven-dimensional targets: 10806, 11373, 12515, 19065, 21012, 21026, and 23104. Their lower boundary models were already proved, so they are now full positive geometries. The theorem includes the corresponding weighted-matroid models independently of the marked cyclic representative.
+
+The original 21 targets are retained here with their completed proof families:
 
 | Dimension | Connected simple-core configuration | Orbits | Cells | Representative IDs |
 | ---: | --- | ---: | ---: | --- |
-| 7 | Five directions, two three-point lines | 9 | 32 | 10806, 11373, 12515, 19065, 19073, 21012, 21026, 23094, 23104 |
+| 7 | Five directions, two three-point lines; interval-incidence proof | 7 | 24 | 10806, 11373, 12515, 19065, 21012, 21026, 23104 |
+| 7 | Five directions, two three-point lines; complete chart certificate | 2 | 8 | 19073, 23094 |
 | 8 | Five directions, one three-point line | 8 | 30 | 11349, 18413, 18427, 18683, 19061, 19071, 21008, 23092 |
 | 8 | Six directions, a three-point and a four-point line | 3 | 12 | 10780, 19055, 21018 |
 | 8 | Six directions, three three-point lines | 1 | 2 | 21002 |
 | Total | | 21 | 76 | |
 
-The first and third configurations have two projective lines sharing one direction. The last is the six-direction triangular configuration underlying the rank-three whirl. Marked parallel-class sizes and positions remain part of the individual orbit data; the simple-core description alone is not asserted to determine the projected variety.
+The final seven-dimensional cases have two projective lines sharing a central direction P. Write the weighted parallel classes as \(p;(a,b)\mid(c,d)\), with lines PAB and PCD. Their patterns are \(2;(1,1)\mid(2,2)\) for 19073 and \(1;(1,2)\mid(2,2)\) for 23094. Their universal four-plane images have an additional concurrence condition beyond the interval-rank conditions used for the other seven models.
 
-All lower children of the nine seven-dimensional targets are now proved positive geometries. Proving normality of those nine image models therefore finishes them immediately. The twelve eight-dimensional targets then require only their own normality, after which the already-normal nine-dimensional first faces and ten-dimensional U roots close by induction.
+The [complete chart proof](rank-three-two-line-cm.md), [reproduction script](rank-three-two-line-cm.py), and [combined certificate](rank-three-two-line-cm.json) settle both cases. Each image is covered by all 35 standard charts of \(\operatorname{Gr}(3,7)\). There are 25 nonempty charts for 19073 and 32 for 23094. In every nonempty chart, exact elimination gives the prime image ideal in a polynomial ring of dimension twelve, and an exact free resolution has length five for the seven-dimensional quotient. Thus every chart is Cohen–Macaulay. Together with the established global \(R_1\), this proves normality. Rational singularities are not inferred for these last two models.
 
-Only three of the remaining normality orbits have a contracting positroid source facet: 12515, 19065, and 19055. The other eighteen still require normality; absence of a contracted positive source facet is not used as a replacement for \(S_2\).
+Neither last model has a contracting positroid source facet. The chart certificates supply \(S_2\) directly; absence of a contracted positive facet is not used as a substitute.
 
-Every remaining representative's basis mask, explicit parallel and collinearity conditions, physical vanishing set, dimension-preserving child IDs, and relative complex-fiber strata are persisted in the JSON's “orbit” and “remaining_normality_target” fields.
+Induction on dimension now closes every catalog node. The starting lower models and all loop-source facets are established positive geometries. For each higher node, normality, the birational frontier theorem, unit residues on the dimension-preserving source facets, absence of additional poles, and uniqueness give its canonical form with precisely the required recursive boundary pairs. Consequently all six U regions and their actual image-boundary recursions are positive geometries.
 
-This is a finite algebraic normality list. Frontier, prescribed real regions, pole support, residue matching, and uniqueness once the image is normal are already covered by the source-to-image theorems. Proving \(S_2\) for these twenty-one image models is sufficient to finish all U pairs in the catalog; no claim here proves those remaining cases or the universal tree-amplituhedron proposition.
+This completes the finite U problem for every positive \(8\times7\) external matrix. The result is a completed local family in the broader tree-amplituhedron research problem, not a proof of the universal proposition. The entire new proof chain, including the exact computational certificates, remains subject to independent review.
