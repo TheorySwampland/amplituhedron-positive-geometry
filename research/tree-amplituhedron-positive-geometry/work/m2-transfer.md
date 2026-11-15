@@ -75,7 +75,7 @@ Indeed, V is then an irreducible component of \(\overline{S_{\mathcal H}}\). In 
 
 ### Limitation
 
-The lemma does **not** assert that every complex component of \(\bigcap D_I\) is unirational. A component whose positive locus is empty or lower-dimensional is not covered. It also does not yet cover every recursive face: taking intersections of previously separated irreducible components, or taking intrinsic boundaries on a singular face, can produce a variety that is not a maximal component of a direct intersection of original physical divisors. Selecting such a component can cut a positroid image in a proper subvariety. No argument above says that this cut is a union of whole source cells.
+The lemma does **not** assert that every complex component of \(\bigcap D_I\) is unirational. A component whose positive locus is empty or lower-dimensional is not covered. It also does not cover every recursive face: taking intersections of previously separated irreducible components, or taking intrinsic boundaries on a singular face, can produce a variety that is not a maximal component of a direct intersection of original physical divisors. The subsequent [rank-two experiment](rank-two-experiment.md) gives an explicit genuine boundary of this kind. Selecting a component can cut a positroid image in a proper subvariety. No argument above says that every such cut is a union of whole source cells.
 
 ## Conditional reduction
 
