@@ -1,0 +1,168 @@
+{
+  "status": "candidate determinant data; no canonical-form identification asserted",
+  "variables": [
+    "a1",
+    "a2",
+    "a3",
+    "a4",
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "c1",
+    "c2",
+    "c3",
+    "c4"
+  ],
+  "triples": [
+    [
+      6,
+      7,
+      8
+    ],
+    [
+      4,
+      7,
+      8
+    ],
+    [
+      4,
+      5,
+      8
+    ],
+    [
+      4,
+      5,
+      6
+    ],
+    [
+      2,
+      7,
+      8
+    ],
+    [
+      2,
+      5,
+      8
+    ],
+    [
+      2,
+      5,
+      6
+    ],
+    [
+      2,
+      3,
+      8
+    ],
+    [
+      2,
+      3,
+      6
+    ],
+    [
+      2,
+      3,
+      4
+    ]
+  ],
+  "coefficient_rows": [
+    [
+      "1",
+      "-1",
+      "1",
+      "-1"
+    ],
+    [
+      "a1",
+      "-b1 + c1 + 1",
+      "a1",
+      "-a1"
+    ],
+    [
+      "a1*b2 - a2*b1",
+      "-b1*c2 + b1 + b2*c1 + b2",
+      "a1*c2 - a1 - a2*c1 - a2",
+      "-a1*b2 + a2*b1"
+    ],
+    [
+      "a1*b2*c3 - a1*b3*c2 - a2*b1*c3 + a2*b3*c1 + a3*b1*c2 - a3*b2*c1",
+      "b1*c2 + b1*c3 - b2*c1 + b2*c3 - b3*c1 - b3*c2",
+      "-a1*c2 - a1*c3 + a2*c1 - a2*c3 + a3*c1 + a3*c2",
+      "a1*b2 + a1*b3 - a2*b1 + a2*b3 - a3*b1 - a3*b2"
+    ],
+    [
+      "a2*b3*c4 - a2*b4*c3 - a3*b2*c4 + a3*b4*c2 + a4*b2*c3 - a4*b3*c2",
+      "-b2*c3 - b2*c4 + b3*c2 - b3*c4 + b4*c2 + b4*c3",
+      "a2*c3 + a2*c4 - a3*c2 + a3*c4 - a4*c2 - a4*c3",
+      "-a2*b3 - a2*b4 + a3*b2 - a3*b4 + a4*b2 + a4*b3"
+    ],
+    [
+      "0",
+      "b3*c4 - b4*c3",
+      "-a3*c4 + a4*c3",
+      "a3*b4 - a4*b3"
+    ],
+    [
+      "0",
+      "0",
+      "-c4",
+      "b4"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "triple_determinant": {
+    "678": "-c4*(b3*c4 - b4*c3)",
+    "478": "-c4*(b1*c2 + b1*c3 - b2*c1 + b2*c3 - b3*c1 - b3*c2)",
+    "458": "-(c2 + c3)*(a1*b2*c3 + a1*b2*c4 - a1*b3*c2 + a1*b3*c4 - a1*b4*c2 - a1*b4*c3 - a2*b1*c3 - a2*b1*c4 + a2*b3*c1 + a2*b3*c4 + a2*b4*c1 - a2*b4*c3 + a3*b1*c2 - a3*b1*c4 - a3*b2*c1 - a3*b2*c4 + a3*b4*c1 + a3*b4*c2 + a4*b1*c2 + a4*b1*c3 - a4*b2*c1 + a4*b2*c3 - a4*b3*c1 - a4*b3*c2)",
+    "456": "-(a2*b3*c4 - a2*b4*c3 - a3*b2*c4 + a3*b4*c2 + a4*b2*c3 - a4*b3*c2)*(a1*b2*c3 + a1*b2*c4 - a1*b3*c2 + a1*b3*c4 - a1*b4*c2 - a1*b4*c3 - a2*b1*c3 - a2*b1*c4 + a2*b3*c1 + a2*b3*c4 + a2*b4*c1 - a2*b4*c3 + a3*b1*c2 - a3*b1*c4 - a3*b2*c1 - a3*b2*c4 + a3*b4*c1 + a3*b4*c2 + a4*b1*c2 + a4*b1*c3 - a4*b2*c1 + a4*b2*c3 - a4*b3*c1 - a4*b3*c2)",
+    "278": "c4*(b1 - c1 - 1)",
+    "258": "a1*b2*c3 + a1*b2*c4 - a1*b3*c2 + a1*b3*c4 - a1*b4*c2 - a1*b4*c3 - a2*b1*c3 - a2*b1*c4 + a2*c1*c3 + a2*c1*c4 + a2*c3 + a2*c4 + a3*b1*c2 - a3*b1*c4 - a3*c1*c2 + a3*c1*c4 - a3*c2 + a3*c4 + a4*b1*c2 + a4*b1*c3 - a4*c1*c2 - a4*c1*c3 - a4*c2 - a4*c3",
+    "256": "-(a2*b3*c4 - a2*b4*c3 - a3*b2*c4 + a3*b4*c2 + a4*b2*c3 - a4*b3*c2)*(a1*b3 + a1*b4 - a1*c3 - a1*c4 - a3*b1 + a3*c1 + a3 - a4*b1 + a4*c1 + a4)",
+    "238": "-(c1 + 1)*(a1*b2 - a1*c2 + a1 - a2*b1 + a2*c1 + a2)",
+    "236": "-(a1*b2 - a1*c2 + a1 - a2*b1 + a2*c1 + a2)*(a1*b3*c4 - a1*b4*c3 - a3*b1*c4 + a3*b4*c1 + a3*b4 + a4*b1*c3 - a4*b3*c1 - a4*b3)",
+    "234": "-(a1*b2 - a1*c2 + a1 - a2*b1 + a2*c1 + a2)*(a1*b2*c3 + a1*b2 - a1*b3*c2 + a1*b3 - a2*b1*c3 - a2*b1 + a2*b3*c1 + a2*b3 + a3*b1*c2 - a3*b1 - a3*b2*c1 - a3*b2)"
+  },
+  "quadruple_determinant": {
+    "1234": "-(a1 - b1 + c1 + 1)*(a1*b2 - a1*c2 + a1 - a2*b1 + a2*c1 + a2)*(a1*b2*c3 + a1*b2 - a1*b3*c2 + a1*b3 - a2*b1*c3 - a2*b1 + a2*b3*c1 + a2*b3 + a3*b1*c2 - a3*b1 - a3*b2*c1 - a3*b2)",
+    "1236": "-(a3*b4 - a4*b3)*(a1 - b1 + c1 + 1)*(a1*b2 - a1*c2 + a1 - a2*b1 + a2*c1 + a2)",
+    "1238": "-(a1 - b1 + c1 + 1)*(a1*b2 - a1*c2 + a1 - a2*b1 + a2*c1 + a2)",
+    "1256": "-(a1 - b1 + c1 + 1)*(a3*b4 - a3*c4 + a3 - a4*b3 + a4*c3 + a4)*(a2*b3*c4 - a2*b4*c3 - a3*b2*c4 + a3*b4*c2 + a4*b2*c3 - a4*b3*c2)",
+    "1258": "-(a1 - b1 + c1 + 1)*(a2*b3*c4 - a2*b4*c3 - a2*c3 - a2*c4 - a3*b2*c4 + a3*b4*c2 + a3*c2 - a3*c4 + a4*b2*c3 - a4*b3*c2 + a4*c2 + a4*c3)",
+    "1278": "-c4*(a1 - b1 + c1 + 1)",
+    "1456": "-(a3 - b3 + c3 + 1)*(a2*b3*c4 - a2*b4*c3 - a3*b2*c4 + a3*b4*c2 + a4*b2*c3 - a4*b3*c2)*(a1*b2*c3 + a1*b2*c4 - a1*b3*c2 + a1*b3*c4 - a1*b4*c2 - a1*b4*c3 - a2*b1*c3 - a2*b1*c4 + a2*b3*c1 + a2*b3*c4 + a2*b4*c1 - a2*b4*c3 + a3*b1*c2 - a3*b1*c4 - a3*b2*c1 - a3*b2*c4 + a3*b4*c1 + a3*b4*c2 + a4*b1*c2 + a4*b1*c3 - a4*b2*c1 + a4*b2*c3 - a4*b3*c1 - a4*b3*c2)",
+    "1458": "(a2*c3 - a3*c2 - b2*c3 + b3*c2 - c2 - c3)*(a1*b2*c3 + a1*b2*c4 - a1*b3*c2 + a1*b3*c4 - a1*b4*c2 - a1*b4*c3 - a2*b1*c3 - a2*b1*c4 + a2*b3*c1 + a2*b3*c4 + a2*b4*c1 - a2*b4*c3 + a3*b1*c2 - a3*b1*c4 - a3*b2*c1 - a3*b2*c4 + a3*b4*c1 + a3*b4*c2 + a4*b1*c2 + a4*b1*c3 - a4*b2*c1 + a4*b2*c3 - a4*b3*c1 - a4*b3*c2)",
+    "1478": "-c4*(a1*b2*c3 - a1*b3*c2 - a2*b1*c3 + a2*b3*c1 + a3*b1*c2 - a3*b2*c1 + b1*c2 + b1*c3 - b2*c1 + b2*c3 - b3*c1 - b3*c2)",
+    "1678": "-c4*(b3*c4 - b4*c3)",
+    "2345": "(a1*b2 - a1*c2 + a1 - a2*b1 + a2*c1 + a2)*(a1*b2*c3 + a1*b2 - a1*b3*c2 + a1*b3 - a2*b1*c3 - a2*b1 + a2*b3*c1 + a2*b3 + a3*b1*c2 - a3*b1 - a3*b2*c1 - a3*b2)*(a1*b2*c3 + a1*b2*c4 - a1*b3*c2 + a1*b3*c4 - a1*b4*c2 - a1*b4*c3 - a2*b1*c3 - a2*b1*c4 + a2*b3*c1 + a2*b3*c4 + a2*b4*c1 - a2*b4*c3 + a3*b1*c2 - a3*b1*c4 - a3*b2*c1 - a3*b2*c4 + a3*b4*c1 + a3*b4*c2 + a4*b1*c2 + a4*b1*c3 - a4*b2*c1 + a4*b2*c3 - a4*b3*c1 - a4*b3*c2)",
+    "2346": "-(a1*b2 - a1*c2 + a1 - a2*b1 + a2*c1 + a2)*(a1*b3*c4 - a1*b4*c3 - a3*b1*c4 + a3*b4*c1 + a4*b1*c3 - a4*b3*c1)*(a1*b2*c3 + a1*b2 - a1*b3*c2 + a1*b3 - a2*b1*c3 - a2*b1 + a2*b3*c1 + a2*b3 + a3*b1*c2 - a3*b1 - a3*b2*c1 - a3*b2)",
+    "2347": "(b1*c4 - b4*c1)*(a1*b2 - a1*c2 + a1 - a2*b1 + a2*c1 + a2)*(a1*b2*c3 + a1*b2 - a1*b3*c2 + a1*b3 - a2*b1*c3 - a2*b1 + a2*b3*c1 + a2*b3 + a3*b1*c2 - a3*b1 - a3*b2*c1 - a3*b2)",
+    "2348": "-c1*(a1*b2 - a1*c2 + a1 - a2*b1 + a2*c1 + a2)*(a1*b2*c3 + a1*b2 - a1*b3*c2 + a1*b3 - a2*b1*c3 - a2*b1 + a2*b3*c1 + a2*b3 + a3*b1*c2 - a3*b1 - a3*b2*c1 - a3*b2)",
+    "2356": "-(a1*b2 - a1*c2 + a1 - a2*b1 + a2*c1 + a2)*(a2*b3*c4 - a2*b4*c3 - a3*b2*c4 + a3*b4*c2 + a4*b2*c3 - a4*b3*c2)*(a1*b3*c4 - a1*b3 - a1*b4*c3 - a1*b4 - a3*b1*c4 + a3*b1 + a3*b4*c1 + a3*b4 + a4*b1*c3 + a4*b1 - a4*b3*c1 - a4*b3)",
+    "2358": "-(a1*b2 - a1*c2 + a1 - a2*b1 + a2*c1 + a2)*(a1*b2*c3 + a1*b2*c4 - a1*b3*c2 + a1*b3*c4 - a1*b4*c2 - a1*b4*c3 - a2*b1*c3 - a2*b1*c4 + a2*b3*c1*c4 + a2*b3*c4 - a2*b4*c1*c3 - a2*b4*c3 + a3*b1*c2 - a3*b1*c4 - a3*b2*c1*c4 - a3*b2*c4 + a3*b4*c1*c2 + a3*b4*c2 + a4*b1*c2 + a4*b1*c3 + a4*b2*c1*c3 + a4*b2*c3 - a4*b3*c1*c2 - a4*b3*c2)",
+    "2367": "(a1*b4 - a4*b1)*(b3*c4 - b4*c3)*(a1*b2 - a1*c2 + a1 - a2*b1 + a2*c1 + a2)",
+    "2368": "(a1*b3*c4 - a1*b4*c3 - a3*b1*c4 + a4*b1*c3)*(a1*b2 - a1*c2 + a1 - a2*b1 + a2*c1 + a2)",
+    "2378": "-b1*c4*(a1*b2 - a1*c2 + a1 - a2*b1 + a2*c1 + a2)",
+    "2456": "(a1*b3 - a1*c3 - a1 - a3*b1 + a3*c1 + a3)*(a2*b3*c4 - a2*b4*c3 - a3*b2*c4 + a3*b4*c2 + a4*b2*c3 - a4*b3*c2)*(a1*b2*c3 + a1*b2*c4 - a1*b3*c2 + a1*b3*c4 - a1*b4*c2 - a1*b4*c3 - a2*b1*c3 - a2*b1*c4 + a2*b3*c1 + a2*b3*c4 + a2*b4*c1 - a2*b4*c3 + a3*b1*c2 - a3*b1*c4 - a3*b2*c1 - a3*b2*c4 + a3*b4*c1 + a3*b4*c2 + a4*b1*c2 + a4*b1*c3 - a4*b2*c1 + a4*b2*c3 - a4*b3*c1 - a4*b3*c2)",
+    "2458": "-(a1*b2*c3 - a1*b3*c2 + a1*c2 + a1*c3 - a2*b1*c3 + a2*c1*c3 + a2*c3 + a3*b1*c2 - a3*c1*c2 - a3*c2)*(a1*b2*c3 + a1*b2*c4 - a1*b3*c2 + a1*b3*c4 - a1*b4*c2 - a1*b4*c3 - a2*b1*c3 - a2*b1*c4 + a2*b3*c1 + a2*b3*c4 + a2*b4*c1 - a2*b4*c3 + a3*b1*c2 - a3*b1*c4 - a3*b2*c1 - a3*b2*c4 + a3*b4*c1 + a3*b4*c2 + a4*b1*c2 + a4*b1*c3 - a4*b2*c1 + a4*b2*c3 - a4*b3*c1 - a4*b3*c2)",
+    "2478": "-c4*(a1*b1*b2*c3 - a1*b1*b3*c2 + a1*b1*c2 + a1*b1*c3 - a1*b2*c1*c3 - a1*b2*c1 + a1*b3*c1*c2 - a1*b3*c1 - a2*b1**2*c3 + a2*b1*b3*c1 + a2*b1*c1*c3 + a2*b1*c3 - a2*b3*c1**2 - a2*b3*c1 + a3*b1**2*c2 - a3*b1*b2*c1 - a3*b1*c1*c2 - a3*b1*c2 + a3*b2*c1**2 + a3*b2*c1)",
+    "2567": "(b3*c4 - b4*c3)*(a1*b4 - a1*c4 + a1 - a4*b1 + a4*c1 + a4)*(a2*b3*c4 - a2*b4*c3 - a3*b2*c4 + a3*b4*c2 + a4*b2*c3 - a4*b3*c2)",
+    "2568": "(a2*b3*c4 - a2*b4*c3 - a3*b2*c4 + a3*b4*c2 + a4*b2*c3 - a4*b3*c2)*(a1*b3*c4 - a1*b4*c3 - a1*c3 - a1*c4 - a3*b1*c4 + a3*c1*c4 + a3*c4 + a4*b1*c3 - a4*c1*c3 - a4*c3)",
+    "2578": "c4*(a1*b2*c3 + a1*b2*c4 - a1*b3*c2 + a1*b3*c4 - a1*b4*c2 - a1*b4*c3 - a2*b1*b3*c4 + a2*b1*b4*c3 + a2*b3*c1*c4 + a2*b3*c4 - a2*b4*c1*c3 - a2*b4*c3 + a3*b1*b2*c4 - a3*b1*b4*c2 - a3*b2*c1*c4 - a3*b2*c4 + a3*b4*c1*c2 + a3*b4*c2 - a4*b1*b2*c3 + a4*b1*b3*c2 + a4*b2*c1*c3 + a4*b2*c3 - a4*b3*c1*c2 - a4*b3*c2)",
+    "2678": "-a1*c4*(b3*c4 - b4*c3)",
+    "3456": "-(a2*b3*c4 - a2*b4*c3 - a3*b2*c4 + a3*b4*c2 + a4*b2*c3 - a4*b3*c2)*(a1*b2*c3 + a1*b2 - a1*b3*c2 + a1*b3 - a2*b1*c3 - a2*b1 + a2*b3*c1 + a2*b3 + a3*b1*c2 - a3*b1 - a3*b2*c1 - a3*b2)*(a1*b2*c3 + a1*b2*c4 - a1*b3*c2 + a1*b3*c4 - a1*b4*c2 - a1*b4*c3 - a2*b1*c3 - a2*b1*c4 + a2*b3*c1 + a2*b3*c4 + a2*b4*c1 - a2*b4*c3 + a3*b1*c2 - a3*b1*c4 - a3*b2*c1 - a3*b2*c4 + a3*b4*c1 + a3*b4*c2 + a4*b1*c2 + a4*b1*c3 - a4*b2*c1 + a4*b2*c3 - a4*b3*c1 - a4*b3*c2)",
+    "3458": "-c2*(a1*b2*c3 + a1*b2 - a1*b3*c2 + a1*b3 - a2*b1*c3 - a2*b1 + a2*b3*c1 + a2*b3 + a3*b1*c2 - a3*b1 - a3*b2*c1 - a3*b2)*(a1*b2*c3 + a1*b2*c4 - a1*b3*c2 + a1*b3*c4 - a1*b4*c2 - a1*b4*c3 - a2*b1*c3 - a2*b1*c4 + a2*b3*c1 + a2*b3*c4 + a2*b4*c1 - a2*b4*c3 + a3*b1*c2 - a3*b1*c4 - a3*b2*c1 - a3*b2*c4 + a3*b4*c1 + a3*b4*c2 + a4*b1*c2 + a4*b1*c3 - a4*b2*c1 + a4*b2*c3 - a4*b3*c1 - a4*b3*c2)",
+    "3478": "-c4*(b1*c2 - b2*c1)*(a1*b2*c3 + a1*b2 - a1*b3*c2 + a1*b3 - a2*b1*c3 - a2*b1 + a2*b3*c1 + a2*b3 + a3*b1*c2 - a3*b1 - a3*b2*c1 - a3*b2)",
+    "3678": "-c4*(a1*b2 - a2*b1)*(b3*c4 - b4*c3)",
+    "4567": "(b3*c4 - b4*c3)*(a2*b3*c4 - a2*b4*c3 - a3*b2*c4 + a3*b4*c2 + a4*b2*c3 - a4*b3*c2)*(a1*b2*c3 + a1*b2*c4 - a1*b3*c2 + a1*b3*c4 - a1*b4*c2 - a1*b4*c3 - a2*b1*c3 - a2*b1*c4 + a2*b3*c1 + a2*b3*c4 + a2*b4*c1 - a2*b4*c3 + a3*b1*c2 - a3*b1*c4 - a3*b2*c1 - a3*b2*c4 + a3*b4*c1 + a3*b4*c2 + a4*b1*c2 + a4*b1*c3 - a4*b2*c1 + a4*b2*c3 - a4*b3*c1 - a4*b3*c2)",
+    "4568": "-c3*(a2*b3*c4 - a2*b4*c3 - a3*b2*c4 + a3*b4*c2 + a4*b2*c3 - a4*b3*c2)*(a1*b2*c3 + a1*b2*c4 - a1*b3*c2 + a1*b3*c4 - a1*b4*c2 - a1*b4*c3 - a2*b1*c3 - a2*b1*c4 + a2*b3*c1 + a2*b3*c4 + a2*b4*c1 - a2*b4*c3 + a3*b1*c2 - a3*b1*c4 - a3*b2*c1 - a3*b2*c4 + a3*b4*c1 + a3*b4*c2 + a4*b1*c2 + a4*b1*c3 - a4*b2*c1 + a4*b2*c3 - a4*b3*c1 - a4*b3*c2)",
+    "4578": "c4*(b2*c3 - b3*c2)*(a1*b2*c3 + a1*b2*c4 - a1*b3*c2 + a1*b3*c4 - a1*b4*c2 - a1*b4*c3 - a2*b1*c3 - a2*b1*c4 + a2*b3*c1 + a2*b3*c4 + a2*b4*c1 - a2*b4*c3 + a3*b1*c2 - a3*b1*c4 - a3*b2*c1 - a3*b2*c4 + a3*b4*c1 + a3*b4*c2 + a4*b1*c2 + a4*b1*c3 - a4*b2*c1 + a4*b2*c3 - a4*b3*c1 - a4*b3*c2)",
+    "4678": "-c4*(b3*c4 - b4*c3)*(a1*b2*c3 - a1*b3*c2 - a2*b1*c3 + a2*b3*c1 + a3*b1*c2 - a3*b2*c1)",
+    "5678": "-c4*(b3*c4 - b4*c3)*(a2*b3*c4 - a2*b4*c3 - a3*b2*c4 + a3*b4*c2 + a4*b2*c3 - a4*b3*c2)"
+  }
+}

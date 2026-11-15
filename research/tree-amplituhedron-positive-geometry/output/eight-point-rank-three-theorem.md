@@ -28,6 +28,8 @@ The [endpoint inheritance theorem](../work/interval-endpoint-inheritance.md) ide
 
 Finally, [facet extension](../work/facet-extension.md) glues the twenty oriented canonical facet forms and lifts them uniquely to the ambient Grassmannian. Nonzero facet residues give nonvanishing of the ambient form, and every facet already has its complete recursion.
 
+The subsequent [explicit twelve-form theorem](../work/rank-three-form.md) identifies this form with the ten-term parity residue sum. Universal residue cancellation removes nonphysical poles; exact source-facet identifications give the normalized physical residues. Its [adjacent-row collision limit](../work/rank-three-collision-candidate.md) is the unit canonical form of the minimal positive Grassmannian. These supply concrete form inputs for the next-rank interval argument without changing the established parameter scope.
+
 ## Exact normality input
 
 The new image-normality proofs use adapted-basis positroid models, complete-intersection linkage, explicit flag collapses, the Lam–Brion multiplicity-free criterion, and exact affine-chart depth certificates. The [H catalog](../work/rank-three-h-catalog.md) preserves the source masks, theorem mappings, and required descendant scope. The computational certificates use exact rational elimination and actual free resolutions, with all standard charts covered directly or by explicitly verified coordinate symmetries. Full-support kernel conjugacy extends the complex normality statements to every positive external matrix.

@@ -1,0 +1,1241 @@
+{
+  "status": "exact physical denominator certificate with universal pair cancellation",
+  "internal_quadruple": [
+    {
+      "quadruple": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "terms": [
+        {
+          "triple": [
+            2,
+            3,
+            6
+          ],
+          "added": 4,
+          "insertion_sign": -1
+        },
+        {
+          "triple": [
+            2,
+            3,
+            4
+          ],
+          "added": 6,
+          "insertion_sign": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        2,
+        3,
+        4,
+        8
+      ],
+      "terms": [
+        {
+          "triple": [
+            2,
+            3,
+            8
+          ],
+          "added": 4,
+          "insertion_sign": -1
+        },
+        {
+          "triple": [
+            2,
+            3,
+            4
+          ],
+          "added": 8,
+          "insertion_sign": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "terms": [
+        {
+          "triple": [
+            2,
+            5,
+            6
+          ],
+          "added": 3,
+          "insertion_sign": 1
+        },
+        {
+          "triple": [
+            2,
+            3,
+            6
+          ],
+          "added": 5,
+          "insertion_sign": -1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        2,
+        3,
+        5,
+        8
+      ],
+      "terms": [
+        {
+          "triple": [
+            2,
+            5,
+            8
+          ],
+          "added": 3,
+          "insertion_sign": 1
+        },
+        {
+          "triple": [
+            2,
+            3,
+            8
+          ],
+          "added": 5,
+          "insertion_sign": -1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        2,
+        3,
+        6,
+        8
+      ],
+      "terms": [
+        {
+          "triple": [
+            2,
+            3,
+            8
+          ],
+          "added": 6,
+          "insertion_sign": -1
+        },
+        {
+          "triple": [
+            2,
+            3,
+            6
+          ],
+          "added": 8,
+          "insertion_sign": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        2,
+        3,
+        7,
+        8
+      ],
+      "terms": [
+        {
+          "triple": [
+            2,
+            7,
+            8
+          ],
+          "added": 3,
+          "insertion_sign": 1
+        },
+        {
+          "triple": [
+            2,
+            3,
+            8
+          ],
+          "added": 7,
+          "insertion_sign": -1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "terms": [
+        {
+          "triple": [
+            4,
+            5,
+            6
+          ],
+          "added": 2,
+          "insertion_sign": -1
+        },
+        {
+          "triple": [
+            2,
+            5,
+            6
+          ],
+          "added": 4,
+          "insertion_sign": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        2,
+        4,
+        5,
+        8
+      ],
+      "terms": [
+        {
+          "triple": [
+            4,
+            5,
+            8
+          ],
+          "added": 2,
+          "insertion_sign": -1
+        },
+        {
+          "triple": [
+            2,
+            5,
+            8
+          ],
+          "added": 4,
+          "insertion_sign": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        2,
+        4,
+        7,
+        8
+      ],
+      "terms": [
+        {
+          "triple": [
+            4,
+            7,
+            8
+          ],
+          "added": 2,
+          "insertion_sign": -1
+        },
+        {
+          "triple": [
+            2,
+            7,
+            8
+          ],
+          "added": 4,
+          "insertion_sign": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        2,
+        5,
+        6,
+        8
+      ],
+      "terms": [
+        {
+          "triple": [
+            2,
+            5,
+            8
+          ],
+          "added": 6,
+          "insertion_sign": -1
+        },
+        {
+          "triple": [
+            2,
+            5,
+            6
+          ],
+          "added": 8,
+          "insertion_sign": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        2,
+        5,
+        7,
+        8
+      ],
+      "terms": [
+        {
+          "triple": [
+            2,
+            7,
+            8
+          ],
+          "added": 5,
+          "insertion_sign": 1
+        },
+        {
+          "triple": [
+            2,
+            5,
+            8
+          ],
+          "added": 7,
+          "insertion_sign": -1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        2,
+        6,
+        7,
+        8
+      ],
+      "terms": [
+        {
+          "triple": [
+            6,
+            7,
+            8
+          ],
+          "added": 2,
+          "insertion_sign": -1
+        },
+        {
+          "triple": [
+            2,
+            7,
+            8
+          ],
+          "added": 6,
+          "insertion_sign": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "terms": [
+        {
+          "triple": [
+            4,
+            5,
+            8
+          ],
+          "added": 6,
+          "insertion_sign": -1
+        },
+        {
+          "triple": [
+            4,
+            5,
+            6
+          ],
+          "added": 8,
+          "insertion_sign": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        4,
+        5,
+        7,
+        8
+      ],
+      "terms": [
+        {
+          "triple": [
+            4,
+            7,
+            8
+          ],
+          "added": 5,
+          "insertion_sign": 1
+        },
+        {
+          "triple": [
+            4,
+            5,
+            8
+          ],
+          "added": 7,
+          "insertion_sign": -1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        4,
+        6,
+        7,
+        8
+      ],
+      "terms": [
+        {
+          "triple": [
+            6,
+            7,
+            8
+          ],
+          "added": 4,
+          "insertion_sign": -1
+        },
+        {
+          "triple": [
+            4,
+            7,
+            8
+          ],
+          "added": 6,
+          "insertion_sign": 1
+        }
+      ]
+    }
+  ],
+  "boundary_quadruple": [
+    {
+      "quadruple": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dual_physical_support": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            6,
+            7,
+            8
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            7,
+            8
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "dual_physical_support": [
+        4,
+        5,
+        7,
+        8
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            6,
+            7,
+            8
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        1,
+        2,
+        3,
+        8
+      ],
+      "dual_physical_support": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            6,
+            7,
+            8
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "dual_physical_support": [
+        3,
+        4,
+        7,
+        8
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            4,
+            5,
+            8
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        1,
+        2,
+        5,
+        8
+      ],
+      "dual_physical_support": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            3,
+            4,
+            8
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        1,
+        2,
+        7,
+        8
+      ],
+      "dual_physical_support": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "dual_physical_support": [
+        2,
+        3,
+        7,
+        8
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            4,
+            5,
+            7,
+            8
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            3,
+            8
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        1,
+        4,
+        5,
+        8
+      ],
+      "dual_physical_support": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            3,
+            4,
+            7,
+            8
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            3,
+            8
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        1,
+        4,
+        7,
+        8
+      ],
+      "dual_physical_support": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            2,
+            3,
+            7,
+            8
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "dual_physical_support": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "dual_physical_support": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            1,
+            6,
+            7,
+            8
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            7,
+            8
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            3,
+            8
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        2,
+        3,
+        4,
+        7
+      ],
+      "dual_physical_support": [
+        1,
+        5,
+        6,
+        8
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            2,
+            3,
+            5,
+            6
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            6,
+            7,
+            8
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            7,
+            8
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "dual_physical_support": [
+        1,
+        4,
+        5,
+        8
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            6,
+            7,
+            8
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        2,
+        5,
+        6,
+        7
+      ],
+      "dual_physical_support": [
+        1,
+        3,
+        4,
+        8
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            5,
+            6,
+            8
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "dual_physical_support": [
+        1,
+        2,
+        7,
+        8
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            7,
+            8
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            3,
+            8
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        3,
+        4,
+        5,
+        8
+      ],
+      "dual_physical_support": [
+        1,
+        2,
+        6,
+        7
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            3,
+            4,
+            6,
+            7
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            7,
+            8
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            3,
+            8
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        3,
+        4,
+        7,
+        8
+      ],
+      "dual_physical_support": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            2,
+            3,
+            6,
+            7
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            7,
+            8
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        3,
+        6,
+        7,
+        8
+      ],
+      "dual_physical_support": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            6,
+            7
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "dual_physical_support": [
+        1,
+        2,
+        3,
+        8
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            3,
+            8
+          ],
+          "power": 1
+        }
+      ]
+    },
+    {
+      "quadruple": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "dual_physical_support": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_factors": [
+        {
+          "physical_support": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "power": 1
+        },
+        {
+          "physical_support": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "power": 1
+        }
+      ]
+    }
+  ],
+  "constant_physical": [
+    [
+      4,
+      5,
+      6,
+      7
+    ]
+  ]
+}

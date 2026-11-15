@@ -60,15 +60,15 @@ The dense form candidate is
 \tag{4}
 \]
 
-It is rational: positive corank-one external matrices admit rational normalizations by row rescaling and target changes of basis. Endpoint limits in (4) are unit shorter-interval limits. The exact rank-three adjacent-row collision limit needed at an internal zero is a remaining form obligation; the geometric loop identification alone is not that limit theorem.
+It is rational: positive corank-one external matrices admit rational normalizations by row rescaling and target changes of basis. Endpoint limits in (4) are unit shorter-interval limits. The subsequent [rank-three canonical-form identification](rank-three-form.md) and [collision calculation](rank-three-collision-candidate.md) now prove the exact unit adjacent-row limit needed at an internal zero. This is a form theorem in addition to the geometric loop identification.
 
 ### A relative pole lemma
 
 Let \(P\) be projective with a rational top form \(\eta\) logarithmic on a smooth log resolution. Let a rational birational family over a smooth base \(B\) transport \(\beta\wedge\eta\) from \(B\times P\). If the base top form \(\beta\) is regular at a divisor \(D\subset B\), the transported form has no vertical divisorial pole over \(D\).
 
-Indeed, on the product log resolution every valuation over \(D\) has a center with a regular vanishing base parameter \(t\). All source pole divisors are horizontal normal-crossing divisors. In the local order calculation, logarithmic factors can supply at most one differential \(ds/s\), while the positive order of \(t\) supplies the compensating factor from \(dt\). The total order is nonnegative. Projectivity of \(P\) supplies a source center even if the special rational map is indeterminate.
+Indeed, on the product log resolution every valuation over \(D\) has a center with a regular vanishing base parameter \(t\). The horizontal source pole divisors together with \(t=0\) form a simple normal-crossing divisor. Hence \((\beta\wedge\eta)/t\) has order at least \(-1\) at every divisorial valuation, by log canonicity of this reduced normal-crossing pair. Multiplication by \(t\), whose valuation is at least one, gives order at least zero for \(\beta\wedge\eta\). Projectivity of \(P\) supplies a source center even if the special rational map is indeterminate.
 
-By [the positroid pole theorem](positroid-pole-center.md), this applies termwise to a fixed birational positroid sum. An identification of the known \((3,8)\) canonical form with a fixed BCFW sum would therefore exclude every noncoordinate vertical pole of (4), without expanding its twelve-form. That identification is not assumed here merely from the lower positive-geometry theorem.
+By [the positroid pole theorem](positroid-pole-center.md), this applies termwise to a fixed birational positroid sum. The subsequent [ten-term identification](rank-three-form.md) supplies exactly such an expression for the known \((3,8)\) canonical form, proved by its physical residues. Hence every noncoordinate vertical pole of (4) is excluded without expanding a common twelve-form numerator. The identification is not inferred merely from the lower positive-geometry theorem or a tiling statement.
 
 ## Horizontal closure
 
@@ -339,4 +339,4 @@ This batch establishes a usable next-rank reduction:
 * Its disjoint-four-plane height family has a full compact base, exact seven-ray rank-two quotient, and a proved \(8+14\) first-boundary classification. Four internal verticals and one horizontal are already complete minimal-row positroid pairs.
 * The three short-gap bridge-loop families have explicit birational source equations and normal pair-intersection targets. Their additional source-specific boundary is treated separately, rather than discarded as a base edge.
 
-What remains open is the recursive positive geometry of the new thirteen- and fourteen-dimensional nonloop image pairs, and the rank-three collision/form identification needed to complete the parent interval induction. No \((4,9)\) theorem is claimed, and no old H2–H4 catalog or optional normality model is required for the reductions recorded here.
+What remains open is the recursive positive geometry of the new thirteen- and fourteen-dimensional nonloop image pairs. The subsequent rank-three form and collision theorem has closed the separate form-identification and internal-limit obligations. No \((4,9)\) theorem is claimed, and no old H2–H4 catalog or optional normality model is required for the reductions recorded here.

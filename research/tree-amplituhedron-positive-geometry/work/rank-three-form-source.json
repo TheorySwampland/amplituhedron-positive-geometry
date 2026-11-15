@@ -1,0 +1,767 @@
+{
+  "status": "exact new source/Gale certificate; current derivation pending independent review",
+  "source": {
+    "678": {
+      "basis_mask": 5290243790322655,
+      "basis_count": 35,
+      "affine_permutation": [
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        8
+      ],
+      "source_dimension": 12,
+      "fiber_dimension": 0,
+      "fiber_kind": "loop",
+      "cyclic_zero": [
+        6,
+        7,
+        8
+      ],
+      "constraints": [
+        [
+          [
+            8
+          ],
+          0
+        ]
+      ]
+    },
+    "478": {
+      "basis_mask": 71987225292028895,
+      "basis_count": 49,
+      "affine_permutation": [
+        4,
+        5,
+        7,
+        6,
+        8,
+        10,
+        11,
+        9
+      ],
+      "source_dimension": 12,
+      "fiber_dimension": 0,
+      "fiber_kind": "line_outside_plane",
+      "cyclic_zero": [
+        4,
+        7,
+        8
+      ],
+      "constraints": [
+        [
+          [
+            8,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            4,
+            5,
+            6
+          ],
+          2
+        ]
+      ]
+    },
+    "458": {
+      "basis_mask": 58475325826236383,
+      "basis_count": 49,
+      "affine_permutation": [
+        4,
+        5,
+        7,
+        8,
+        6,
+        9,
+        11,
+        10
+      ],
+      "source_dimension": 12,
+      "fiber_dimension": 0,
+      "fiber_kind": "line_outside_plane",
+      "cyclic_zero": [
+        4,
+        5,
+        8
+      ],
+      "constraints": [
+        [
+          [
+            5,
+            6
+          ],
+          1
+        ],
+        [
+          [
+            8,
+            1,
+            2
+          ],
+          2
+        ]
+      ]
+    },
+    "456": {
+      "basis_mask": 20731127315787511,
+      "basis_count": 35,
+      "affine_permutation": [
+        4,
+        5,
+        7,
+        8,
+        9,
+        6,
+        10,
+        11
+      ],
+      "source_dimension": 12,
+      "fiber_dimension": 0,
+      "fiber_kind": "loop",
+      "cyclic_zero": [
+        4,
+        5,
+        6
+      ],
+      "constraints": [
+        [
+          [
+            6
+          ],
+          0
+        ]
+      ]
+    },
+    "278": {
+      "basis_mask": 72057594034109407,
+      "basis_count": 49,
+      "affine_permutation": [
+        5,
+        4,
+        6,
+        7,
+        8,
+        10,
+        11,
+        9
+      ],
+      "source_dimension": 12,
+      "fiber_dimension": 0,
+      "fiber_kind": "line_outside_plane",
+      "cyclic_zero": [
+        2,
+        7,
+        8
+      ],
+      "constraints": [
+        [
+          [
+            8,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            3,
+            4
+          ],
+          2
+        ]
+      ]
+    },
+    "258": {
+      "basis_mask": 67553994408460255,
+      "basis_count": 53,
+      "affine_permutation": [
+        5,
+        4,
+        6,
+        8,
+        7,
+        9,
+        11,
+        10
+      ],
+      "source_dimension": 12,
+      "fiber_dimension": 0,
+      "fiber_kind": "simple_3_plane",
+      "cyclic_zero": [
+        2,
+        5,
+        8
+      ],
+      "constraints": [
+        [
+          [
+            2,
+            3,
+            4
+          ],
+          2
+        ],
+        [
+          [
+            5,
+            6,
+            7
+          ],
+          2
+        ],
+        [
+          [
+            8,
+            1,
+            2
+          ],
+          2
+        ]
+      ]
+    },
+    "256": {
+      "basis_mask": 30953442752856063,
+      "basis_count": 49,
+      "affine_permutation": [
+        5,
+        4,
+        6,
+        8,
+        9,
+        7,
+        10,
+        11
+      ],
+      "source_dimension": 12,
+      "fiber_dimension": 0,
+      "fiber_kind": "line_outside_plane",
+      "cyclic_zero": [
+        2,
+        5,
+        6
+      ],
+      "constraints": [
+        [
+          [
+            6,
+            7
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            3,
+            4
+          ],
+          2
+        ]
+      ]
+    },
+    "238": {
+      "basis_mask": 72056563243679647,
+      "basis_count": 49,
+      "affine_permutation": [
+        5,
+        6,
+        4,
+        7,
+        8,
+        9,
+        11,
+        10
+      ],
+      "source_dimension": 12,
+      "fiber_dimension": 0,
+      "fiber_kind": "line_outside_plane",
+      "cyclic_zero": [
+        2,
+        3,
+        8
+      ],
+      "constraints": [
+        [
+          [
+            3,
+            4
+          ],
+          1
+        ],
+        [
+          [
+            8,
+            1,
+            2
+          ],
+          2
+        ]
+      ]
+    },
+    "236": {
+      "basis_mask": 36027766224715711,
+      "basis_count": 49,
+      "affine_permutation": [
+        5,
+        6,
+        4,
+        7,
+        9,
+        8,
+        10,
+        11
+      ],
+      "source_dimension": 12,
+      "fiber_dimension": 0,
+      "fiber_kind": "line_outside_plane",
+      "cyclic_zero": [
+        2,
+        3,
+        6
+      ],
+      "constraints": [
+        [
+          [
+            3,
+            4
+          ],
+          1
+        ],
+        [
+          [
+            6,
+            7,
+            8
+          ],
+          2
+        ]
+      ]
+    },
+    "234": {
+      "basis_mask": 67623331353823165,
+      "basis_count": 35,
+      "affine_permutation": [
+        5,
+        6,
+        7,
+        4,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source_dimension": 12,
+      "fiber_dimension": 0,
+      "fiber_kind": "loop",
+      "cyclic_zero": [
+        2,
+        3,
+        4
+      ],
+      "constraints": [
+        [
+          [
+            4
+          ],
+          0
+        ]
+      ]
+    }
+  },
+  "separated_physical": {
+    "1245": {
+      "basis_mask": 35958496929249342,
+      "basis_count": 34,
+      "affine_permutation": [
+        5,
+        6,
+        3,
+        7,
+        9,
+        8,
+        10,
+        12
+      ],
+      "source_dimension": 11,
+      "fiber_dimension": 0,
+      "fiber_kind": "loop",
+      "cyclic_zero": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "containing_source": [
+        "236"
+      ]
+    },
+    "1256": {
+      "basis_mask": 15726349168672703,
+      "basis_count": 44,
+      "affine_permutation": [
+        5,
+        6,
+        4,
+        7,
+        9,
+        10,
+        8,
+        11
+      ],
+      "source_dimension": 11,
+      "fiber_dimension": 0,
+      "fiber_kind": "line_outside_plane",
+      "cyclic_zero": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "containing_source": [
+        "236"
+      ]
+    }
+  },
+  "consecutive_physical": {
+    "678": {
+      "basis_mask": 786644162952159,
+      "basis_count": 34,
+      "affine_permutation": [
+        4,
+        5,
+        6,
+        9,
+        7,
+        10,
+        11,
+        8
+      ],
+      "source_dimension": 11,
+      "fiber_dimension": 0,
+      "fiber_kind": "loop",
+      "cyclic_zero": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "lower_residue": "67",
+      "source_matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          4,
+          5,
+          6,
+          0
+        ]
+      ]
+    },
+    "458": {
+      "basis_mask": 4432130297790431,
+      "basis_count": 47,
+      "affine_permutation": [
+        4,
+        5,
+        7,
+        9,
+        6,
+        8,
+        11,
+        10
+      ],
+      "source_dimension": 11,
+      "fiber_dimension": 0,
+      "fiber_kind": "line_outside_plane",
+      "cyclic_zero": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "lower_residue": "47",
+      "source_matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          0,
+          1,
+          3,
+          3,
+          3,
+          5,
+          0
+        ]
+      ]
+    },
+    "456": {
+      "basis_mask": 2716728806305527,
+      "basis_count": 34,
+      "affine_permutation": [
+        4,
+        5,
+        7,
+        9,
+        8,
+        6,
+        10,
+        11
+      ],
+      "source_dimension": 11,
+      "fiber_dimension": 0,
+      "fiber_kind": "loop",
+      "cyclic_zero": [
+        4,
+        5,
+        6
+      ],
+      "lower_residue": "45",
+      "source_matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          4,
+          0,
+          6,
+          7
+        ]
+      ]
+    },
+    "258": {
+      "basis_mask": 4503599625273311,
+      "basis_count": 50,
+      "affine_permutation": [
+        5,
+        4,
+        6,
+        9,
+        7,
+        8,
+        11,
+        10
+      ],
+      "source_dimension": 11,
+      "fiber_dimension": 0,
+      "fiber_kind": "simple_3_plane",
+      "cyclic_zero": [
+        2,
+        5,
+        6,
+        8
+      ],
+      "lower_residue": "27",
+      "source_matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          0
+        ]
+      ]
+    },
+    "256": {
+      "basis_mask": 3931844988633087,
+      "basis_count": 47,
+      "affine_permutation": [
+        5,
+        4,
+        6,
+        9,
+        8,
+        7,
+        10,
+        11
+      ],
+      "source_dimension": 11,
+      "fiber_dimension": 0,
+      "fiber_kind": "line_outside_plane",
+      "cyclic_zero": [
+        2,
+        5,
+        6
+      ],
+      "lower_residue": "25",
+      "source_matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4,
+          4,
+          6
+        ]
+      ]
+    },
+    "236": {
+      "basis_mask": 4502568833122239,
+      "basis_count": 46,
+      "affine_permutation": [
+        5,
+        6,
+        4,
+        9,
+        7,
+        8,
+        10,
+        11
+      ],
+      "source_dimension": 11,
+      "fiber_dimension": 0,
+      "fiber_kind": "line_outside_plane",
+      "cyclic_zero": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "lower_residue": "23",
+      "source_matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          3,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ]
+    }
+  }
+}
