@@ -240,7 +240,9 @@
             7
           ]
         }
-      ]
+      ],
+      "image_normality_proved": true,
+      "normality_reference": "rank-four-triple-image.md"
     },
     {
       "representative": {
@@ -507,7 +509,9 @@
             7
           ]
         }
-      ]
+      ],
+      "image_normality_proved": true,
+      "normality_reference": "rank-four-triple-image.md"
     },
     {
       "representative": {
@@ -743,7 +747,9 @@
             7
           ]
         }
-      ]
+      ],
+      "image_normality_proved": true,
+      "normality_reference": "rank-four-triple-image.md"
     },
     {
       "representative": {
@@ -974,7 +980,9 @@
             8
           ]
         }
-      ]
+      ],
+      "image_normality_proved": true,
+      "normality_reference": "rank-four-triple-image.md"
     },
     {
       "representative": {
@@ -1210,7 +1218,9 @@
             7
           ]
         }
-      ]
+      ],
+      "image_normality_proved": true,
+      "normality_reference": "rank-four-triple-image.md"
     },
     {
       "representative": {
@@ -1446,7 +1456,9 @@
             7
           ]
         }
-      ]
+      ],
+      "image_normality_proved": true,
+      "normality_reference": "rank-four-triple-image.md"
     },
     {
       "representative": {
@@ -1671,7 +1683,9 @@
             9
           ]
         }
-      ]
+      ],
+      "image_normality_proved": true,
+      "normality_reference": "rank-four-triple-image.md"
     },
     {
       "representative": {
@@ -1893,7 +1907,10 @@
             9
           ]
         }
-      ]
+      ],
+      "image_normality_proved": true,
+      "normality_reference": "rank-four-triple-image.md"
     }
-  ]
+  ],
+  "all_image_normality_proved": true
 }

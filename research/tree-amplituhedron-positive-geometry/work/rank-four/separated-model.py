@@ -27,7 +27,8 @@ def graph(rec):
 
 def main():
     data=json.loads((HERE/'separated-boundary.json').read_text());groups=[];graphs=[]
-    for r in data['unsupported']:
+    targets=data.get('initial_crossing_target',data['unsupported'])
+    for r in targets:
         g=graph(r);found=False
         for i,h in enumerate(graphs):
             m=nx.algorithms.isomorphism.GraphMatcher(g,h,node_match=lambda a,b:a['color']==b['color'])
@@ -41,7 +42,15 @@ def main():
         if not found:
             graphs.append(g);groups.append({'representative':r,'member':[{'key':r['key'],'permutation_to_representative':list(range(1,10))}]})
     result={'scope':'Complex full-support-kernel image equivalence only; positive pairs remain separate.',
-            'source_count':len(data['unsupported']),'model_count':len(groups),'model':groups}
+            'source_count':len(targets),'model_count':len(groups),'model':groups}
+    proof_path=HERE/'triple-image.json'
+    if proof_path.exists():
+        proof=json.loads(proof_path.read_text())
+        proved={r['source_key'] for r in proof['model'] if r['image_normality_proved']}
+        for g in groups:
+            g['image_normality_proved']=g['representative']['key'] in proved
+            if g['image_normality_proved']:g['normality_reference']='rank-four-triple-image.md'
+        result['all_image_normality_proved']=all(g['image_normality_proved'] for g in groups)
     (HERE/'separated-model.json').write_text(json.dumps(result,indent=2)+'\n')
     print('SOURCE',result['source_count'],'MODEL',len(groups))
     for g in groups:print(g['representative']['key'],len(g['member']),g['representative']['exact_rank_presentation'])

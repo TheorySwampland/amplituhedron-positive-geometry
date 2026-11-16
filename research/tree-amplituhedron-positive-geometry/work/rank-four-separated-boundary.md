@@ -1,6 +1,8 @@
 # Rank-four separated boundary
 
-Date: 2026-11-15. Status: exact local source-boundary classification through two noncollapsed steps, with matched normality theorems and a precise first unsupported crossing configuration; independent review pending. The calculation visits 75 sources and does not enumerate \(\operatorname{Gr}(4,9)\). Full positive geometry of the separated facet is not asserted here.
+Date: 2026-11-15. Status: exact local source-boundary classification and complete ambient normality through two noncollapsed steps; independent review pending. The depth-two calculation visits 75 sources and does not enumerate \(\operatorname{Gr}(4,9)\). Full positive geometry of the separated facet is not asserted here.
+
+The subsequent [third-boundary extension](rank-four-third-boundary.md) now retains 319 sources in total: the 75 below and 244 new dimension-twelve sources. The completed normality depth remains two; the new layer has 179 matched images and 65 unmatched sources in 19 pending complex models. The original 23-model target list is preserved.
 
 ## Result
 
@@ -15,11 +17,11 @@ For the balanced separated source
 
 there are exactly eleven source positroid facets. All have source and image dimension fourteen. Every one has a normal image by the invertible-loop, disjoint-block, two-chain, or two-physical-divisor theorem.
 
-At the next step, after closing and pruning the loop branches, there are 63 distinct source cells of dimension thirteen. Every encountered source facet still preserves dimension. Of these 63 images, 47 have a normality proof in the structural classes currently used here. Sixteen crossing sources remain outside those matches; they represent eight complex image models under arbitrary label permutation.
+At the next step, after closing and pruning the loop branches, there are 63 distinct source cells of dimension thirteen. Every encountered source facet still preserves dimension. Forty-seven images are covered by the initial structural classes. The other sixteen crossing sources represent eight complex models; their complete triple-intersection and residual-linkage proofs are now in [rank-four-triple-image.md](rank-four-triple-image.md). Thus all 63 second-level image ambients are normal.
 
-Each of the sixteen sources, and each of their dual matroids, fails laminarity intrinsically. Explicit intersecting circuits with incomparable closures certify this using the theorem of Fife–Oxley. Thus the class of laminar sources is not closed under the actual noncollapsed boundary recursion, even at the second step. The missing input is a crossing-image normality theorem, not another source-phase or boundary-regularization assertion.
+Each of those sixteen sources, and each of their dual matroids, fails laminarity intrinsically. Explicit intersecting circuits with incomparable closures certify this using the theorem of Fife–Oxley. Thus the class of laminar sources is not closed under the actual noncollapsed boundary recursion, even at the second step. The completed crossing-image argument supplies the extra normality mechanism needed at this level.
 
-A particularly small first unsupported source is
+A particularly small source outside both laminar classes is
 
 \[
 \boxed{
@@ -31,7 +33,7 @@ A particularly small first unsupported source is
 \tag{2}
 \]
 
-It is a birational thirteen-dimensional positroid image. This is a gap in applicability of the current normality theorems, not evidence of nonnormality.
+It is a birational thirteen-dimensional positroid image, now normal by [common-two-plane Schubert linkage](rank-four-crossing-linkage.md).
 
 ## Source and local cover algorithm
 
@@ -55,7 +57,7 @@ The [local script](rank-four/separated-boundary.py) obtains the Grassmann neckla
 
 It retains those for which \(f t_{ij}\) is bounded and its affine length is one greater. These are exactly the covers in affine Bruhat order, hence source positroid facets with dimension one smaller. A larger displacement cannot remain bounded: it would put the reflected value above its permitted window. Every accepted cover's basis mask is additionally checked to be a strict subset of the parent's mask. The order-to-source correspondence is the bounded-affine description of positroid closure order. [Knutson–Lam–Speyer, *Positroid Varieties: Juggling and Geometry*](https://arxiv.org/abs/1111.3660).
 
-Only the new local interval below (1) is explored. The output [separated-boundary.json](rank-four/separated-boundary.json) stores all 75 windows, masks, necklaces, exact rank presentations, physical vanishing sets, cover arrows, and fiber witnesses. Source loops close an already known invertible-image branch, so their descendants are not re-enumerated.
+Only the local interval below (1) is explored. The output [separated-boundary.json](rank-four/separated-boundary.json) retains these 75 windows, masks, necklaces, exact rank presentations, physical vanishing sets, cover arrows, and fiber witnesses, together with the later depth-three extension. Source loops close an already known invertible-image branch, so their descendants are not re-enumerated.
 
 ## Exact fiber dimension
 
@@ -114,7 +116,7 @@ The second-level distribution is:
 | Two chains | 18 |
 | Branched laminar family | 4 |
 | Fixed four-plane and three-plane incidence | 2 |
-| Unmatched crossing model | 16 |
+| Triple-intersection or Schubert-linkage model | 16 |
 | Total | 63 |
 
 These are source-cell counts; no claim that all complex ambients are distinct is made. All 63 are genuine noncollapsed source facets of at least one first-level source, so their normality is an actual recursive need rather than a list of arbitrary complex intersections.
@@ -155,7 +157,7 @@ To prove equality and normality, the fixed four-plane and three-plane in each ca
 
 For every source, the script constructs all circuits of size at most four and their closures. The rank bounds on these proper circuit closures give an exact presentation: every nonbasis four-set contains one such circuit and is excluded by its closure rank, while every source basis satisfies the bounds. Redundant constraints are removed only after checking equality of all 126 basis bits.
 
-A crossing presentation does not by itself prove that no other laminar presentation exists. The intrinsic certificate used here is [Fife–Oxley, *Laminar matroids*, Theorem 1.1](https://www.math.lsu.edu/~oxley/LaminarMatroids_revised.pdf): a matroid is laminar precisely when any two intersecting circuits have comparable closures. The script stores an explicit violating pair for each of the sixteen unmatched sources. This excludes every laminar coordinate-rank presentation, even after arbitrary relabeling.
+A crossing presentation does not by itself prove that no other laminar presentation exists. The intrinsic certificate used here is [Fife–Oxley, *Laminar matroids*, Theorem 1.1](https://www.math.lsu.edu/~oxley/LaminarMatroids_revised.pdf): a matroid is laminar precisely when any two intersecting circuits have comparable closures. The script stores an explicit violating pair for each of the sixteen initially unmatched sources. This excludes every laminar coordinate-rank presentation, even after arbitrary relabeling.
 
 The same test is applied to the dual matroid, using
 
@@ -167,7 +169,7 @@ All sixteen fail the dual test as well. Thus the dual-laminar extension does not
 
 For the concrete source (2), circuits \(567\) and \(789\) have rank-two closures \(567\) and \(789\). They intersect in 7 and neither closure contains the other. In its dual, circuits \(1234\) and \(1256\) have incomparable rank-three closures and intersect in \(12\). These are short, independently readable certificates of both failures.
 
-## A first unsupported configuration
+## The first crossing configuration
 
 Source (2) is reached in either order through the two known-normal first facets
 
@@ -193,13 +195,13 @@ D_{1256}\cap D_{1234}\cap D_{1289}.
 \tag{7}
 \]
 
-The two-plane blocks 567 and 789 overlap in their common coordinate 7 and span a block of rank at most three. The retained parallel block 34 is disjoint from that five-label block. This is a small crossing configuration with a shared singleton and a union-rank condition. Its normality is not a consequence of either the direct or dual laminar theorem, and a triple Cartier intersection's Cohen–Macaulayness alone does not prove Cohen–Macaulayness of an individual irreducible component.
+The two-plane blocks 567 and 789 overlap in their common coordinate 7 and span a block of rank at most three. The retained parallel block 34 is disjoint from that five-label block. This is a small crossing configuration with a shared singleton and a union-rank condition. Its normality is not a consequence of either the direct or dual laminar theorem. The new linkage proof identifies the other component of (7) as a Cohen–Macaulay Schubert variety, proves the triple scheme reduced, and applies residual linkage. This additional argument is essential: Cohen–Macaulayness of a triple Cartier intersection alone would not prove the same property for an individual component.
 
 A second useful representative retains (1) and adds \(r_{12345},r_{56789}\leq3\). It has window \([5,7,4,10,8,11,9,12,15]\), 94 bases, and source/image dimension thirteen. Its source obstruction is given by circuits \(1235\) and \(5678\), whose closures \(12345\) and \(56789\) meet in 5 and are incomparable. This gives the crossing of two nested gap extensions, rather than two rank-two planes inside one block.
 
 ## Eight complex target models
 
-The sixteen unmatched positive source cells reduce to eight complex matroid models under arbitrary \(S_9\). The [grouping script](rank-four/separated-model.py) uses exact circuit-incidence graph isomorphism and verifies the resulting permutation on every basis bit. The [model record](rank-four/separated-model.json) retains the permutations, full source windows, and both nonlaminar certificates. Full-support kernel transport transfers complex normality between these models; it does not identify their positive regions or orientations.
+The sixteen initially unmatched positive source cells reduce to eight complex matroid models under arbitrary \(S_9\). The [grouping script](rank-four/separated-model.py) uses exact circuit-incidence graph isomorphism and verifies the resulting permutation on every basis bit. The [model record](rank-four/separated-model.json) retains the permutations, full source windows, and both nonlaminar certificates. The completed [triple-image table](rank-four/triple-image.json) records normality for all eight. Full-support kernel transport transfers complex normality between these models; it does not identify their positive regions or orientations.
 
 All rows retain (1). These are the additional conditions for the eight representatives:
 
@@ -214,11 +216,11 @@ All rows retain (1). These are the additional conditions for the eight represent
 | \([6,7,4,10,8,12,9,11,14]\) | \(r_{12789},r_{56789}\leq3\) | 1 |
 | \([6,8,4,7,10,11,9,14,12]\) | \(r_{34567},r_{12349}\leq3\) | 1 |
 
-The eighth row is not being treated as covered merely because each added constraint was a known-normal first boundary. Normality is not automatically preserved by another crossing section.
+The eighth row is covered by the irreducible-triple criterion, not merely because each added constraint was a known-normal first boundary. Normality is not automatically preserved by another crossing section.
 
 ## Scope and reproduction
 
-The disjoint, two-chain, and laminar mechanisms cover a substantial part of the actual recursion, but are not a recursively closed source class for this facet. The first unmatched layer has dimension thirteen and is now explicit. A crossing-image theorem for the eight displayed models would close this layer, after which deeper noncollapsed source facets would need analysis. No nonnormal image or counterexample to positive geometry has been established.
+The disjoint, two-chain, and laminar mechanisms cover a substantial part of the actual recursion, but are not a recursively closed source class for this facet. The first crossing layer, of dimension thirteen, is now completely normal by the added triple-intersection and linkage mechanisms. Deeper noncollapsed source facets still need analysis. No nonnormal image or counterexample to positive geometry has been established.
 
 From the repository root:
 

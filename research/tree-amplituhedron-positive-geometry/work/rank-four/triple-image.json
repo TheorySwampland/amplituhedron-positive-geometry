@@ -1,0 +1,602 @@
+{
+  "scope": "All positive9x8 external matrices; entire compleximage closures; independentreview pending.",
+  "model_count": 8,
+  "source_count": 16,
+  "irreducible_triple_count": 6,
+  "two_component_triple_count": 2,
+  "all_image_normality_proved": true,
+  "model": [
+    {
+      "model": 1,
+      "source_key": "5-7-4-8-10-12-9-11-15",
+      "source_dimension": 13,
+      "image_dimension": 13,
+      "physical_support": [
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "pair_intersection_dimension": [
+        2,
+        1,
+        1
+      ],
+      "triple_intersection_dimension": 1,
+      "total_span_dimension": 8,
+      "complete_triple_component_count": 1,
+      "image_type": "irreducible triple complete intersection",
+      "other_component": null,
+      "image_normality_proved": true,
+      "image_cohen_macaulay_proved": true,
+      "complete_triple_reduced_complete_intersection": true,
+      "proof_reference": "three-divisor-irreducibility.md",
+      "source_member_count": 2,
+      "source_member": [
+        {
+          "key": "5-7-4-8-10-12-9-11-15",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "7-6-4-10-8-11-9-12-14",
+          "permutation_to_representative": [
+            6,
+            5,
+            4,
+            3,
+            1,
+            2,
+            8,
+            9,
+            7
+          ]
+        }
+      ],
+      "normality_input": "intrinsic three-divisor normality theorem"
+    },
+    {
+      "model": 2,
+      "source_key": "5-7-4-8-11-10-9-12-15",
+      "source_dimension": 13,
+      "image_dimension": 13,
+      "physical_support": [
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "pair_intersection_dimension": [
+        2,
+        1,
+        0
+      ],
+      "triple_intersection_dimension": 0,
+      "total_span_dimension": 8,
+      "complete_triple_component_count": 1,
+      "image_type": "irreducible triple complete intersection",
+      "other_component": null,
+      "image_normality_proved": true,
+      "image_cohen_macaulay_proved": true,
+      "complete_triple_reduced_complete_intersection": true,
+      "proof_reference": "three-divisor-irreducibility.md",
+      "source_member_count": 4,
+      "source_member": [
+        {
+          "key": "5-7-4-8-11-10-9-12-15",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "5-7-4-10-8-11-9-12-15",
+          "permutation_to_representative": [
+            5,
+            2,
+            4,
+            3,
+            1,
+            6,
+            8,
+            9,
+            7
+          ]
+        },
+        {
+          "key": "7-6-4-8-10-12-9-11-14",
+          "permutation_to_representative": [
+            6,
+            1,
+            4,
+            3,
+            5,
+            2,
+            9,
+            8,
+            7
+          ]
+        },
+        {
+          "key": "7-6-4-8-11-10-9-12-14",
+          "permutation_to_representative": [
+            6,
+            2,
+            4,
+            3,
+            5,
+            1,
+            8,
+            9,
+            7
+          ]
+        }
+      ],
+      "normality_input": "intrinsic three-divisor normality theorem"
+    },
+    {
+      "model": 3,
+      "source_key": "5-8-4-7-10-11-9-12-15",
+      "source_dimension": 13,
+      "image_dimension": 13,
+      "physical_support": [
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          8,
+          9
+        ],
+        [
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "pair_intersection_dimension": [
+        2,
+        1,
+        2
+      ],
+      "triple_intersection_dimension": 0,
+      "total_span_dimension": 7,
+      "complete_triple_component_count": 1,
+      "image_type": "irreducible triple complete intersection",
+      "other_component": null,
+      "image_normality_proved": true,
+      "image_cohen_macaulay_proved": true,
+      "complete_triple_reduced_complete_intersection": true,
+      "proof_reference": "three-divisor-irreducibility.md",
+      "source_member_count": 2,
+      "source_member": [
+        {
+          "key": "5-8-4-7-10-11-9-12-15",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "7-6-4-8-10-11-9-14-12",
+          "permutation_to_representative": [
+            6,
+            5,
+            3,
+            4,
+            1,
+            2,
+            9,
+            8,
+            7
+          ]
+        }
+      ],
+      "normality_input": "intrinsic three-divisor normality theorem"
+    },
+    {
+      "model": 4,
+      "source_key": "6-7-4-8-10-12-9-14-11",
+      "source_dimension": 13,
+      "image_dimension": 13,
+      "physical_support": [
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "pair_intersection_dimension": [
+        2,
+        2,
+        2
+      ],
+      "triple_intersection_dimension": 2,
+      "total_span_dimension": 8,
+      "complete_triple_component_count": 2,
+      "image_type": "residual to common-two-plane Schubert component",
+      "other_component": {
+        "condition": "Y meets fixed two-plane",
+        "support": [
+          5,
+          6
+        ]
+      },
+      "image_normality_proved": true,
+      "image_cohen_macaulay_proved": true,
+      "complete_triple_reduced_complete_intersection": true,
+      "proof_reference": "rank-four-crossing-linkage.md",
+      "source_member_count": 2,
+      "source_member": [
+        {
+          "key": "6-7-4-8-10-12-9-14-11",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "6-8-4-10-7-11-9-12-14",
+          "permutation_to_representative": [
+            5,
+            6,
+            3,
+            4,
+            1,
+            2,
+            9,
+            7,
+            8
+          ]
+        }
+      ],
+      "normality_input": "Schubert linkage and corank-one image R1"
+    },
+    {
+      "model": 5,
+      "source_key": "6-7-4-8-11-10-9-14-12",
+      "source_dimension": 13,
+      "image_dimension": 13,
+      "physical_support": [
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "pair_intersection_dimension": [
+        2,
+        2,
+        1
+      ],
+      "triple_intersection_dimension": 1,
+      "total_span_dimension": 8,
+      "complete_triple_component_count": 1,
+      "image_type": "irreducible triple complete intersection",
+      "other_component": null,
+      "image_normality_proved": true,
+      "image_cohen_macaulay_proved": true,
+      "complete_triple_reduced_complete_intersection": true,
+      "proof_reference": "three-divisor-irreducibility.md",
+      "source_member_count": 2,
+      "source_member": [
+        {
+          "key": "6-7-4-8-11-10-9-14-12",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "6-8-4-7-11-10-9-12-14",
+          "permutation_to_representative": [
+            6,
+            5,
+            3,
+            4,
+            2,
+            1,
+            9,
+            8,
+            7
+          ]
+        }
+      ],
+      "normality_input": "intrinsic three-divisor normality theorem"
+    },
+    {
+      "model": 6,
+      "source_key": "6-7-4-10-8-11-9-14-12",
+      "source_dimension": 13,
+      "image_dimension": 13,
+      "physical_support": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "pair_intersection_dimension": [
+        2,
+        0,
+        2
+      ],
+      "triple_intersection_dimension": 0,
+      "total_span_dimension": 8,
+      "complete_triple_component_count": 1,
+      "image_type": "irreducible triple complete intersection",
+      "other_component": null,
+      "image_normality_proved": true,
+      "image_cohen_macaulay_proved": true,
+      "complete_triple_reduced_complete_intersection": true,
+      "proof_reference": "three-divisor-irreducibility.md",
+      "source_member_count": 2,
+      "source_member": [
+        {
+          "key": "6-7-4-10-8-11-9-14-12",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "6-8-4-7-10-12-9-11-14",
+          "permutation_to_representative": [
+            6,
+            5,
+            3,
+            4,
+            1,
+            2,
+            9,
+            8,
+            7
+          ]
+        }
+      ],
+      "normality_input": "intrinsic three-divisor normality theorem"
+    },
+    {
+      "model": 7,
+      "source_key": "6-7-4-10-8-12-9-11-14",
+      "source_dimension": 13,
+      "image_dimension": 13,
+      "physical_support": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "pair_intersection_dimension": [
+        2,
+        2,
+        2
+      ],
+      "triple_intersection_dimension": 0,
+      "total_span_dimension": 6,
+      "complete_triple_component_count": 2,
+      "image_type": "residual to six-plane Schubert component",
+      "other_component": {
+        "condition": "dim(Y intersect fixed six-plane) >= 3",
+        "support": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "image_normality_proved": true,
+      "image_cohen_macaulay_proved": true,
+      "complete_triple_reduced_complete_intersection": true,
+      "proof_reference": "rank-four-triple-support.md",
+      "source_member_count": 1,
+      "source_member": [
+        {
+          "key": "6-7-4-10-8-12-9-11-14",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "normality_input": "Schubert linkage and corank-one image R1"
+    },
+    {
+      "model": 8,
+      "source_key": "6-8-4-7-10-11-9-14-12",
+      "source_dimension": 13,
+      "image_dimension": 13,
+      "physical_support": [
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          8,
+          9
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "pair_intersection_dimension": [
+        2,
+        2,
+        1
+      ],
+      "triple_intersection_dimension": 0,
+      "total_span_dimension": 7,
+      "complete_triple_component_count": 1,
+      "image_type": "irreducible triple complete intersection",
+      "other_component": null,
+      "image_normality_proved": true,
+      "image_cohen_macaulay_proved": true,
+      "complete_triple_reduced_complete_intersection": true,
+      "proof_reference": "three-divisor-irreducibility.md",
+      "source_member_count": 1,
+      "source_member": [
+        {
+          "key": "6-8-4-7-10-11-9-14-12",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "normality_input": "intrinsic three-divisor normality theorem"
+    }
+  ]
+}

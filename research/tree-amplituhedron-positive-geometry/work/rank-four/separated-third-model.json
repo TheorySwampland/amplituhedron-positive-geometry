@@ -1,0 +1,6172 @@
+{
+  "scope": "Third-level complex full-support-kernel models; positive sourcepairs remain distinct.",
+  "source_count": 76,
+  "model_count": 23,
+  "model": [
+    {
+      "representative": {
+        "key": "3-7-4-8-10-11-9-15-14",
+        "affine_permutation": [
+          3,
+          7,
+          4,
+          8,
+          10,
+          11,
+          9,
+          15,
+          14
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            1,
+            2,
+            6,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xeffbfe003fffbfee07fff7fdc1fb800",
+        "basis_count": 84,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            7,
+            8,
+            9
+          ],
+          "closure_left": [
+            7,
+            8,
+            9
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            1,
+            2,
+            5,
+            9
+          ],
+          "closure_right": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            9
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            6,
+            7,
+            8
+          ],
+          "closure_left": [
+            6,
+            7,
+            8
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            5,
+            6,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": "auxiliary flag-Schubert section normality",
+        "source_depth": 3,
+        "normality_reference": "rank-four-third-flag.md"
+      },
+      "member": [
+        {
+          "key": "3-7-4-8-10-11-9-15-14",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "7-5-4-8-10-11-9-15-12",
+          "permutation_to_representative": [
+            5,
+            1,
+            3,
+            4,
+            2,
+            6,
+            8,
+            7,
+            9
+          ]
+        },
+        {
+          "key": "8-5-4-7-10-11-9-12-15",
+          "permutation_to_representative": [
+            6,
+            1,
+            3,
+            4,
+            2,
+            5,
+            9,
+            8,
+            7
+          ]
+        },
+        {
+          "key": "8-7-4-6-10-11-9-12-14",
+          "permutation_to_representative": [
+            6,
+            5,
+            3,
+            4,
+            1,
+            2,
+            9,
+            8,
+            7
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": true,
+      "image_cohen_macaulay_proved": true,
+      "image_rational_singularities_proved": true,
+      "normality_reference": "rank-four-third-flag.md"
+    },
+    {
+      "representative": {
+        "key": "3-7-4-8-11-10-9-14-15",
+        "affine_permutation": [
+          3,
+          7,
+          4,
+          8,
+          11,
+          10,
+          9,
+          14,
+          15
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            2,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            1,
+            2,
+            5,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xeffbfe003ffffffe00ffffffc1ff800",
+        "basis_count": 86,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              6,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            3
+          ],
+          "closure_left": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            1,
+            6,
+            7,
+            8
+          ],
+          "closure_right": [
+            1,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_left": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "closure_right": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            5,
+            6,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "3-7-4-8-11-10-9-14-15",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "7-5-4-8-10-12-9-11-15",
+          "permutation_to_representative": [
+            6,
+            1,
+            3,
+            4,
+            2,
+            5,
+            8,
+            7,
+            9
+          ]
+        },
+        {
+          "key": "7-5-4-10-8-11-9-12-15",
+          "permutation_to_representative": [
+            5,
+            2,
+            3,
+            4,
+            1,
+            6,
+            8,
+            7,
+            9
+          ]
+        },
+        {
+          "key": "7-8-4-6-11-10-9-12-14",
+          "permutation_to_representative": [
+            6,
+            5,
+            3,
+            4,
+            2,
+            1,
+            8,
+            7,
+            9
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "3-8-4-7-10-11-9-14-15",
+        "affine_permutation": [
+          3,
+          8,
+          4,
+          7,
+          10,
+          11,
+          9,
+          14,
+          15
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            8
+          ],
+          [
+            4,
+            5,
+            6,
+            8
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            1,
+            2,
+            5,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xeff3fc003ffffffe07ffffffc1ff800",
+        "basis_count": 87,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            3
+          ],
+          "closure_left": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            3,
+            5,
+            6,
+            7
+          ],
+          "closure_right": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_left": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            1,
+            2,
+            8,
+            9
+          ],
+          "closure_right": [
+            1,
+            2,
+            8,
+            9
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            5,
+            6,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "3-8-4-7-10-11-9-14-15",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "7-8-4-6-10-11-9-14-12",
+          "permutation_to_representative": [
+            5,
+            6,
+            3,
+            4,
+            1,
+            2,
+            8,
+            9,
+            7
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "5-6-4-8-10-12-9-11-16",
+        "affine_permutation": [
+          5,
+          6,
+          4,
+          8,
+          10,
+          12,
+          9,
+          11,
+          16
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            7
+          ],
+          [
+            2,
+            3,
+            5,
+            7
+          ],
+          [
+            3,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            3,
+            7,
+            8
+          ],
+          [
+            1,
+            3,
+            8,
+            9
+          ],
+          [
+            1,
+            2,
+            3,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xeffbfe003ffff7fc07fffeff803f738",
+        "basis_count": 87,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              2,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "closure_left": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            1,
+            2,
+            7,
+            8
+          ],
+          "closure_right": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_left": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "closure_right": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            1,
+            7,
+            8,
+            9
+          ],
+          [
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "5-6-4-8-10-12-9-11-16",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "5-6-4-8-11-10-9-12-16",
+          "permutation_to_representative": [
+            1,
+            6,
+            3,
+            4,
+            5,
+            2,
+            8,
+            7,
+            9
+          ]
+        },
+        {
+          "key": "5-6-4-10-8-11-9-12-16",
+          "permutation_to_representative": [
+            5,
+            6,
+            3,
+            4,
+            1,
+            2,
+            8,
+            7,
+            9
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "5-7-4-8-10-12-9-15-11",
+        "affine_permutation": [
+          5,
+          7,
+          4,
+          8,
+          10,
+          12,
+          9,
+          15,
+          11
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            3,
+            7,
+            8
+          ],
+          [
+            1,
+            3,
+            8,
+            9
+          ],
+          [
+            1,
+            3,
+            6,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xeffbfe003fffbfee07fff7fdc01bb9c",
+        "basis_count": 86,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              1,
+              2,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              2,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            9
+          ],
+          "closure_left": [
+            1,
+            2,
+            9
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            7,
+            8,
+            9
+          ],
+          "closure_right": [
+            7,
+            8,
+            9
+          ],
+          "rank_right": 2
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            6,
+            7,
+            8
+          ],
+          "closure_left": [
+            6,
+            7,
+            8
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "5-7-4-8-10-12-9-15-11",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "8-6-4-10-7-11-9-12-14",
+          "permutation_to_representative": [
+            6,
+            5,
+            4,
+            3,
+            1,
+            2,
+            9,
+            8,
+            7
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "5-7-4-8-10-12-11-9-15",
+        "affine_permutation": [
+          5,
+          7,
+          4,
+          8,
+          10,
+          12,
+          11,
+          9,
+          15
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            3,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            3,
+            8
+          ],
+          [
+            1,
+            2,
+            3,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0x66f9be001beffbfe037dff7fc03ffbc",
+        "basis_count": 81,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              8,
+              9
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              1,
+              2,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "closure_left": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            1,
+            2,
+            7,
+            8
+          ],
+          "closure_right": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_left": [
+            1,
+            2,
+            5,
+            6,
+            7
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "closure_right": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            6,
+            7
+          ],
+          [
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "5-7-4-8-10-12-11-9-15",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "5-7-4-9-10-12-8-11-15",
+          "permutation_to_representative": [
+            1,
+            2,
+            9,
+            8,
+            7,
+            6,
+            4,
+            3,
+            5
+          ]
+        },
+        {
+          "key": "6-7-4-9-11-10-8-14-12",
+          "permutation_to_representative": [
+            1,
+            7,
+            8,
+            9,
+            6,
+            5,
+            3,
+            4,
+            2
+          ]
+        },
+        {
+          "key": "6-8-4-7-11-10-12-9-14",
+          "permutation_to_representative": [
+            5,
+            6,
+            8,
+            9,
+            7,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "key": "7-6-4-10-8-11-12-9-14",
+          "permutation_to_representative": [
+            6,
+            7,
+            9,
+            8,
+            1,
+            2,
+            5,
+            3,
+            4
+          ]
+        },
+        {
+          "key": "7-6-4-10-9-11-8-12-14",
+          "permutation_to_representative": [
+            6,
+            7,
+            9,
+            8,
+            1,
+            2,
+            4,
+            3,
+            5
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "5-7-4-8-11-10-9-15-12",
+        "affine_permutation": [
+          5,
+          7,
+          4,
+          8,
+          11,
+          10,
+          9,
+          15,
+          12
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            2,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            1,
+            2,
+            6,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xeffbfe003fffbfee00fff7fdc1fbb9c",
+        "basis_count": 87,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              6,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            7,
+            8,
+            9
+          ],
+          "closure_left": [
+            7,
+            8,
+            9
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            1,
+            2,
+            3,
+            9
+          ],
+          "closure_right": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            9
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            6,
+            7,
+            8
+          ],
+          "closure_left": [
+            6,
+            7,
+            8
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "5-7-4-8-11-10-9-15-12",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "5-7-4-10-8-11-9-15-12",
+          "permutation_to_representative": [
+            2,
+            5,
+            4,
+            3,
+            1,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "8-6-4-7-10-12-9-11-14",
+          "permutation_to_representative": [
+            6,
+            1,
+            4,
+            3,
+            5,
+            2,
+            9,
+            8,
+            7
+          ]
+        },
+        {
+          "key": "8-6-4-7-11-10-9-12-14",
+          "permutation_to_representative": [
+            6,
+            2,
+            4,
+            3,
+            5,
+            1,
+            9,
+            8,
+            7
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "5-7-4-8-11-10-12-9-15",
+        "affine_permutation": [
+          5,
+          7,
+          4,
+          8,
+          11,
+          10,
+          12,
+          9,
+          15
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            2,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            3,
+            8
+          ],
+          [
+            1,
+            2,
+            3,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0x66f9be001beffbfe007dff7fc0fffbc",
+        "basis_count": 81,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              8,
+              9
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              1,
+              6,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "closure_left": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            1,
+            6,
+            7,
+            8
+          ],
+          "closure_right": [
+            1,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_left": [
+            1,
+            2,
+            5,
+            6,
+            7
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "closure_right": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            6,
+            7
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "5-7-4-8-11-10-12-9-15",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "5-7-4-9-11-10-8-12-15",
+          "permutation_to_representative": [
+            1,
+            7,
+            9,
+            8,
+            6,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "5-7-4-10-8-11-12-9-15",
+          "permutation_to_representative": [
+            6,
+            7,
+            9,
+            8,
+            1,
+            2,
+            5,
+            3,
+            4
+          ]
+        },
+        {
+          "key": "5-7-4-10-9-11-8-12-15",
+          "permutation_to_representative": [
+            6,
+            7,
+            9,
+            8,
+            1,
+            2,
+            4,
+            3,
+            5
+          ]
+        },
+        {
+          "key": "6-7-4-10-9-11-8-14-12",
+          "permutation_to_representative": [
+            6,
+            7,
+            8,
+            9,
+            5,
+            2,
+            4,
+            3,
+            1
+          ]
+        },
+        {
+          "key": "6-8-4-7-10-12-11-9-14",
+          "permutation_to_representative": [
+            6,
+            7,
+            3,
+            4,
+            5,
+            2,
+            1,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "7-6-4-8-10-12-11-9-14",
+          "permutation_to_representative": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            2,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "7-6-4-8-11-10-12-9-14",
+          "permutation_to_representative": [
+            2,
+            6,
+            9,
+            8,
+            7,
+            1,
+            5,
+            3,
+            4
+          ]
+        },
+        {
+          "key": "7-6-4-9-10-12-8-11-14",
+          "permutation_to_representative": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            2,
+            9,
+            8,
+            7
+          ]
+        },
+        {
+          "key": "7-6-4-9-11-10-8-12-14",
+          "permutation_to_representative": [
+            6,
+            2,
+            3,
+            4,
+            5,
+            1,
+            8,
+            9,
+            7
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "5-7-4-8-11-12-9-10-15",
+        "affine_permutation": [
+          5,
+          7,
+          4,
+          8,
+          11,
+          12,
+          9,
+          10,
+          15
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            2,
+            6,
+            7,
+            8
+          ],
+          [
+            2,
+            3,
+            7,
+            8
+          ],
+          [
+            2,
+            3,
+            8,
+            9
+          ],
+          [
+            1,
+            2,
+            3,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xeffbfe003ffffffe001c7f1fc03ffbc",
+        "basis_count": 82,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              1,
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            7,
+            8
+          ],
+          "closure_left": [
+            1,
+            7,
+            8,
+            9
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "closure_right": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            2,
+            5,
+            6
+          ],
+          "closure_left": [
+            2,
+            5,
+            6
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "closure_right": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": "auxiliary flag-Schubert section normality",
+        "source_depth": 3,
+        "normality_reference": "rank-four-third-normality.md"
+      },
+      "member": [
+        {
+          "key": "5-7-4-8-11-12-9-10-15",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "6-7-4-10-11-8-9-14-12",
+          "permutation_to_representative": [
+            2,
+            5,
+            4,
+            3,
+            6,
+            9,
+            8,
+            7,
+            1
+          ]
+        },
+        {
+          "key": "6-8-4-7-11-12-9-10-14",
+          "permutation_to_representative": [
+            9,
+            6,
+            4,
+            3,
+            2,
+            5,
+            1,
+            8,
+            7
+          ]
+        },
+        {
+          "key": "7-6-4-10-11-8-9-12-14",
+          "permutation_to_representative": [
+            6,
+            2,
+            4,
+            3,
+            5,
+            1,
+            9,
+            8,
+            7
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": true,
+      "image_cohen_macaulay_proved": true,
+      "image_rational_singularities_proved": true,
+      "normality_reference": "rank-four-third-normality.md"
+    },
+    {
+      "representative": {
+        "key": "5-7-4-8-12-10-9-11-15",
+        "affine_permutation": [
+          5,
+          7,
+          4,
+          8,
+          12,
+          10,
+          9,
+          11,
+          15
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            3,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            3,
+            7,
+            8
+          ],
+          [
+            1,
+            3,
+            8,
+            9
+          ],
+          [
+            1,
+            2,
+            3,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xeffbfe0007fffffe00ffffffc007fbc",
+        "basis_count": 85,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              1,
+              2,
+              6,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "closure_left": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            1,
+            2,
+            6,
+            7
+          ],
+          "closure_right": [
+            1,
+            2,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            3,
+            4,
+            5
+          ],
+          "closure_left": [
+            3,
+            4,
+            5
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "5-7-4-8-12-10-9-11-15",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "5-7-4-11-8-10-9-12-15",
+          "permutation_to_representative": [
+            1,
+            5,
+            4,
+            3,
+            2,
+            6,
+            9,
+            7,
+            8
+          ]
+        },
+        {
+          "key": "7-6-4-8-12-10-9-11-14",
+          "permutation_to_representative": [
+            6,
+            1,
+            4,
+            3,
+            5,
+            2,
+            9,
+            8,
+            7
+          ]
+        },
+        {
+          "key": "7-6-4-11-8-10-9-12-14",
+          "permutation_to_representative": [
+            6,
+            5,
+            4,
+            3,
+            1,
+            2,
+            9,
+            7,
+            8
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "5-7-4-10-8-12-9-11-15",
+        "affine_permutation": [
+          5,
+          7,
+          4,
+          10,
+          8,
+          12,
+          9,
+          11,
+          15
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            1,
+            5,
+            6,
+            7
+          ],
+          [
+            1,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            3,
+            7,
+            8
+          ],
+          [
+            1,
+            3,
+            8,
+            9
+          ],
+          [
+            1,
+            2,
+            3,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xffbfe003ffffffe07ffffffc03ffbc",
+        "basis_count": 91,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              1,
+              2,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "closure_left": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            1,
+            2,
+            7,
+            8
+          ],
+          "closure_right": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "closure_left": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "5-7-4-10-8-12-9-11-15",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "7-6-4-10-8-12-9-11-14",
+          "permutation_to_representative": [
+            6,
+            5,
+            4,
+            3,
+            1,
+            2,
+            8,
+            7,
+            9
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "5-8-4-7-10-11-9-15-12",
+        "affine_permutation": [
+          5,
+          8,
+          4,
+          7,
+          10,
+          11,
+          9,
+          15,
+          12
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            8
+          ],
+          [
+            4,
+            5,
+            6,
+            8
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            1,
+            2,
+            6,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xeff3fc003fffbfee07fff7fdc1fbb9c",
+        "basis_count": 88,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            7,
+            8,
+            9
+          ],
+          "closure_left": [
+            7,
+            8,
+            9
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            1,
+            2,
+            3,
+            9
+          ],
+          "closure_right": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            9
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            6,
+            7,
+            8
+          ],
+          "closure_left": [
+            6,
+            7,
+            8
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "5-8-4-7-10-11-9-15-12",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "8-6-4-7-10-11-9-14-12",
+          "permutation_to_representative": [
+            6,
+            5,
+            4,
+            3,
+            1,
+            2,
+            9,
+            8,
+            7
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "5-8-4-7-10-11-12-9-15",
+        "affine_permutation": [
+          5,
+          8,
+          4,
+          7,
+          10,
+          11,
+          12,
+          9,
+          15
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            8
+          ],
+          [
+            4,
+            5,
+            6,
+            8
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            3,
+            8
+          ],
+          [
+            1,
+            2,
+            3,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0x66f1bc001beffbfe037dff7fc0fffbc",
+        "basis_count": 81,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              8,
+              9
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "closure_left": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            3,
+            5,
+            6,
+            7
+          ],
+          "closure_right": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_left": [
+            1,
+            2,
+            5,
+            6,
+            7
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            1,
+            2,
+            8,
+            9
+          ],
+          "closure_right": [
+            1,
+            2,
+            8,
+            9
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            6,
+            7
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "5-8-4-7-10-11-12-9-15",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "6-7-4-10-8-12-11-9-14",
+          "permutation_to_representative": [
+            1,
+            2,
+            8,
+            9,
+            6,
+            7,
+            5,
+            3,
+            4
+          ]
+        },
+        {
+          "key": "6-7-4-10-9-12-8-11-14",
+          "permutation_to_representative": [
+            1,
+            2,
+            8,
+            9,
+            6,
+            7,
+            4,
+            3,
+            5
+          ]
+        },
+        {
+          "key": "7-6-4-9-10-11-8-14-12",
+          "permutation_to_representative": [
+            1,
+            5,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            2
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "5-8-4-7-10-12-9-11-15",
+        "affine_permutation": [
+          5,
+          8,
+          4,
+          7,
+          10,
+          12,
+          9,
+          11,
+          15
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            8
+          ],
+          [
+            4,
+            5,
+            6,
+            8
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            3,
+            7,
+            8
+          ],
+          [
+            1,
+            3,
+            8,
+            9
+          ],
+          [
+            1,
+            2,
+            3,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xeff3fc003ffffffe07ffffffc03ffbc",
+        "basis_count": 92,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              1,
+              2,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            7,
+            8,
+            9
+          ],
+          "closure_left": [
+            7,
+            8,
+            9
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            3,
+            5,
+            6,
+            7
+          ],
+          "closure_right": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_left": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            1,
+            2,
+            8,
+            9
+          ],
+          "closure_right": [
+            1,
+            2,
+            8,
+            9
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "5-8-4-7-10-12-9-11-15",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "7-6-4-10-8-11-9-14-12",
+          "permutation_to_representative": [
+            6,
+            5,
+            4,
+            3,
+            1,
+            2,
+            9,
+            8,
+            7
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "5-8-4-7-11-10-9-12-15",
+        "affine_permutation": [
+          5,
+          8,
+          4,
+          7,
+          11,
+          10,
+          9,
+          12,
+          15
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            8
+          ],
+          [
+            4,
+            5,
+            6,
+            8
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            2,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            1,
+            2,
+            3,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xeff3fc003ffffffe00ffffffc1fffbc",
+        "basis_count": 92,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              1,
+              6,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            7,
+            8,
+            9
+          ],
+          "closure_left": [
+            7,
+            8,
+            9
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            3,
+            5,
+            6,
+            7
+          ],
+          "closure_right": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_left": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            1,
+            2,
+            8,
+            9
+          ],
+          "closure_right": [
+            1,
+            2,
+            8,
+            9
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "5-8-4-7-11-10-9-12-15",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "7-6-4-8-11-10-9-14-12",
+          "permutation_to_representative": [
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            8,
+            9,
+            7
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "5-8-4-10-7-11-9-12-15",
+        "affine_permutation": [
+          5,
+          8,
+          4,
+          10,
+          7,
+          11,
+          9,
+          12,
+          15
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            8
+          ],
+          [
+            4,
+            5,
+            6,
+            8
+          ],
+          [
+            1,
+            5,
+            6,
+            8
+          ],
+          [
+            1,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            1,
+            2,
+            3,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xff3fc003fdffffe07fbffffc1fffbc",
+        "basis_count": 90,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            5,
+            6,
+            7
+          ],
+          "rank": 2,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              5,
+              6,
+              7
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            5,
+            6,
+            7
+          ],
+          "closure_left": [
+            5,
+            6,
+            7
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            7,
+            8,
+            9
+          ],
+          "closure_right": [
+            7,
+            8,
+            9
+          ],
+          "rank_right": 2
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "closure_left": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "5-8-4-10-7-11-9-12-15",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "6-8-4-7-10-12-9-14-11",
+          "permutation_to_representative": [
+            9,
+            8,
+            3,
+            4,
+            1,
+            2,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "key": "6-8-4-10-7-11-9-14-12",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            8,
+            9,
+            7,
+            6,
+            5
+          ]
+        },
+        {
+          "key": "7-6-4-8-10-12-9-14-11",
+          "permutation_to_representative": [
+            6,
+            5,
+            4,
+            3,
+            1,
+            2,
+            8,
+            9,
+            7
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "5-9-4-7-10-11-8-12-15",
+        "affine_permutation": [
+          5,
+          9,
+          4,
+          7,
+          10,
+          11,
+          8,
+          12,
+          15
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            9
+          ],
+          [
+            4,
+            5,
+            6,
+            9
+          ],
+          [
+            5,
+            6,
+            7,
+            9
+          ],
+          [
+            1,
+            6,
+            7,
+            9
+          ],
+          [
+            1,
+            2,
+            7,
+            9
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            1,
+            2,
+            3,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xcda3680036fbfefe06df7fdfc1bffbc",
+        "basis_count": 79,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8
+          ],
+          "rank": 2,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              7,
+              8
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "closure_left": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            3,
+            5,
+            6,
+            7
+          ],
+          "closure_right": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            9
+          ],
+          "closure_left": [
+            1,
+            2,
+            9
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "closure_right": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            3,
+            9
+          ],
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            1,
+            5,
+            6,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "5-9-4-7-10-11-8-12-15",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "6-7-4-8-11-10-14-9-12",
+          "permutation_to_representative": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "key": "6-9-4-7-11-10-8-12-14",
+          "permutation_to_representative": [
+            1,
+            9,
+            8,
+            7,
+            6,
+            5,
+            3,
+            4,
+            2
+          ]
+        },
+        {
+          "key": "7-6-4-8-10-11-14-9-12",
+          "permutation_to_representative": [
+            6,
+            5,
+            4,
+            3,
+            1,
+            2,
+            9,
+            8,
+            7
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "6-7-4-8-10-14-9-12-11",
+        "affine_permutation": [
+          6,
+          7,
+          4,
+          8,
+          10,
+          14,
+          9,
+          12,
+          11
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            5,
+            7,
+            8
+          ],
+          [
+            1,
+            5,
+            8,
+            9
+          ],
+          [
+            1,
+            3,
+            5,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xeffbfe003fe3f8fe07fc7f1fc01b8c6",
+        "basis_count": 76,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              1,
+              2,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            9
+          ],
+          "closure_left": [
+            1,
+            2,
+            9
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            7,
+            8,
+            9
+          ],
+          "closure_right": [
+            7,
+            8,
+            9
+          ],
+          "rank_right": 2
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "closure_left": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "rank_left": 4,
+          "circuit_right": [
+            1,
+            2,
+            5,
+            7,
+            8
+          ],
+          "closure_right": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank_right": 4
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            1,
+            5,
+            6,
+            9
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            5,
+            6,
+            8,
+            9
+          ]
+        ],
+        "normality_reason": "common-core component-contact normality",
+        "source_depth": 3,
+        "normality_reference": "common-core-contact.md"
+      },
+      "member": [
+        {
+          "key": "6-7-4-8-10-14-9-12-11",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "6-10-4-8-7-11-9-12-14",
+          "permutation_to_representative": [
+            5,
+            6,
+            4,
+            3,
+            1,
+            2,
+            9,
+            8,
+            7
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": true,
+      "image_cohen_macaulay_proved": true,
+      "normality_reference": "common-core-contact.md"
+    },
+    {
+      "representative": {
+        "key": "6-7-4-8-12-10-9-14-11",
+        "affine_permutation": [
+          6,
+          7,
+          4,
+          8,
+          12,
+          10,
+          9,
+          14,
+          11
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            3,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            3,
+            7,
+            8
+          ],
+          [
+            1,
+            3,
+            8,
+            9
+          ],
+          [
+            1,
+            3,
+            5,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xeffbfe0007fffffe00ffffffc003bde",
+        "basis_count": 84,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              1,
+              2,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              2,
+              6,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            9
+          ],
+          "closure_left": [
+            1,
+            2,
+            9
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            7,
+            8,
+            9
+          ],
+          "closure_right": [
+            7,
+            8,
+            9
+          ],
+          "rank_right": 2
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            3,
+            4,
+            5
+          ],
+          "closure_left": [
+            3,
+            4,
+            5
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "6-7-4-8-12-10-9-14-11",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "6-8-4-11-7-10-9-12-14",
+          "permutation_to_representative": [
+            6,
+            5,
+            3,
+            4,
+            1,
+            2,
+            9,
+            8,
+            7
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "6-7-4-10-8-11-14-9-12",
+        "affine_permutation": [
+          6,
+          7,
+          4,
+          10,
+          8,
+          11,
+          14,
+          9,
+          12
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            1,
+            5,
+            6,
+            7
+          ],
+          [
+            1,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            5,
+            8
+          ],
+          [
+            1,
+            2,
+            5,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0x6f9be001beffbfe037dff7fc0ff9ce",
+        "basis_count": 79,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              8,
+              9
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              8,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            3,
+            8
+          ],
+          "closure_left": [
+            1,
+            2,
+            3,
+            4,
+            8,
+            9
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "closure_right": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "closure_left": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_right": [
+            1,
+            2,
+            5,
+            6,
+            7
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "6-7-4-10-8-11-14-9-12",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "6-8-4-7-10-11-14-9-12",
+          "permutation_to_representative": [
+            1,
+            2,
+            8,
+            9,
+            5,
+            6,
+            7,
+            4,
+            3
+          ]
+        },
+        {
+          "key": "6-9-4-7-10-11-8-14-12",
+          "permutation_to_representative": [
+            6,
+            7,
+            8,
+            9,
+            1,
+            2,
+            4,
+            3,
+            5
+          ]
+        },
+        {
+          "key": "6-9-4-7-10-12-8-11-14",
+          "permutation_to_representative": [
+            5,
+            6,
+            3,
+            4,
+            1,
+            2,
+            9,
+            8,
+            7
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "6-7-4-10-8-12-9-14-11",
+        "affine_permutation": [
+          6,
+          7,
+          4,
+          10,
+          8,
+          12,
+          9,
+          14,
+          11
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            1,
+            5,
+            6,
+            7
+          ],
+          [
+            1,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            3,
+            7,
+            8
+          ],
+          [
+            1,
+            3,
+            8,
+            9
+          ],
+          [
+            1,
+            3,
+            5,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xffbfe003ffffffe07ffffffc01bbde",
+        "basis_count": 89,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              1,
+              2,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              2,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            9
+          ],
+          "closure_left": [
+            1,
+            2,
+            9
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            7,
+            8,
+            9
+          ],
+          "closure_right": [
+            7,
+            8,
+            9
+          ],
+          "rank_right": 2
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "closure_left": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "6-7-4-10-8-12-9-14-11",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "6-8-4-10-7-12-9-11-14",
+          "permutation_to_representative": [
+            5,
+            6,
+            3,
+            4,
+            1,
+            2,
+            9,
+            8,
+            7
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "6-7-4-11-8-10-9-14-12",
+        "affine_permutation": [
+          6,
+          7,
+          4,
+          11,
+          8,
+          10,
+          9,
+          14,
+          12
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            2,
+            5,
+            6,
+            7
+          ],
+          [
+            2,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            1,
+            2,
+            5,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xffbfe003ffffffe0003ffffc1ffbde",
+        "basis_count": 85,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              9
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              1,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            7,
+            8,
+            9
+          ],
+          "closure_left": [
+            7,
+            8,
+            9
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            1,
+            2,
+            3,
+            9
+          ],
+          "closure_right": [
+            1,
+            2,
+            3,
+            4,
+            9
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            2,
+            3,
+            4
+          ],
+          "closure_left": [
+            2,
+            3,
+            4
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_right": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ]
+        ],
+        "normality_reason": null,
+        "source_depth": 3
+      },
+      "member": [
+        {
+          "key": "6-7-4-11-8-10-9-14-12",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "key": "6-8-4-7-12-10-9-11-14",
+          "permutation_to_representative": [
+            5,
+            6,
+            4,
+            3,
+            2,
+            1,
+            9,
+            8,
+            7
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": false
+    },
+    {
+      "representative": {
+        "key": "6-8-4-7-11-10-9-14-12",
+        "affine_permutation": [
+          6,
+          8,
+          4,
+          7,
+          11,
+          10,
+          9,
+          14,
+          12
+        ],
+        "grassmann_necklace": [
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            8
+          ],
+          [
+            4,
+            5,
+            6,
+            8
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            2,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            1,
+            2,
+            5,
+            9
+          ]
+        ],
+        "basis_mask_hex": "0xeff3fc003ffffffe00ffffffc1ffbde",
+        "basis_count": 92,
+        "source_dimension": 12,
+        "fiber_dimension": 0,
+        "image_dimension": 12,
+        "loop": [],
+        "fiber_zero_excluding_interval": {
+          "support": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "rank": 3,
+          "closure_excludes_label": 3
+        },
+        "exact_rank_presentation": [
+          {
+            "support": [
+              3,
+              4
+            ],
+            "rank": 1
+          },
+          {
+            "support": [
+              7,
+              8,
+              9
+            ],
+            "rank": 2
+          },
+          {
+            "support": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              1,
+              2,
+              3,
+              4,
+              9
+            ],
+            "rank": 3
+          },
+          {
+            "support": [
+              1,
+              6,
+              7,
+              8,
+              9
+            ],
+            "rank": 3
+          }
+        ],
+        "disjoint_presentation": false,
+        "two_chain_presentation": false,
+        "laminar_presentation": false,
+        "nonlaminar_circuit_witness": {
+          "circuit_left": [
+            7,
+            8,
+            9
+          ],
+          "closure_left": [
+            7,
+            8,
+            9
+          ],
+          "rank_left": 2,
+          "circuit_right": [
+            1,
+            2,
+            3,
+            9
+          ],
+          "closure_right": [
+            1,
+            2,
+            3,
+            4,
+            9
+          ],
+          "rank_right": 3
+        },
+        "dual_laminar": false,
+        "dual_nonlaminar_circuit_witness": {
+          "circuit_left": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "closure_left": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "rank_left": 3,
+          "circuit_right": [
+            1,
+            2,
+            8,
+            9
+          ],
+          "closure_right": [
+            1,
+            2,
+            8,
+            9
+          ],
+          "rank_right": 3
+        },
+        "physical_zero": [
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            8,
+            9
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ]
+        ],
+        "normality_reason": "intrinsic four-divisor normality",
+        "source_depth": 3,
+        "normality_reference": "four-divisor-geometry.md"
+      },
+      "member": [
+        {
+          "key": "6-8-4-7-11-10-9-14-12",
+          "permutation_to_representative": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "initially_unresolved": true,
+      "image_normality_proved": true,
+      "image_cohen_macaulay_proved": true,
+      "image_local_complete_intersection_proved": true,
+      "normality_reference": "four-divisor-geometry.md"
+    }
+  ],
+  "initial_source_count": 76,
+  "initial_model_count": 23,
+  "proved_normality_model_count": 4,
+  "remaining_source_count": 65,
+  "remaining_model_count": 19
+}

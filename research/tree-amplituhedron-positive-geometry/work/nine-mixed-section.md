@@ -1,6 +1,8 @@
 # Three sections of the nine-point mixed phase
 
-Date: 2026-11-15. Status: complete finite birational positroid tiling and unit rational-form identity for the nine-point mixed phase; independent review pending. Two tiles are established eight-point positive geometries. The third is a new birational positroid image whose full recursive positive geometry is not proved here.
+**Completion update:** The [closed height theorem](nine-mixed-height.md) now verifies the remaining phase-boundary hypotheses and proves the full mixed phase positive for generic positive data. Earlier reductions and cautions below are retained as the proof route; they are not an outstanding gap in this phase.
+
+Date: 2026-11-15. Status: complete finite birational positroid tiling and unit rational-form identity for the nine-point mixed phase; independent review pending. The two loop tiles are established eight-point positive geometries. The third is now a full positive geometry for generic positive external data by the separate [middle-tile theorem](nine-mixed-middle-recursion.md#complete-generic-middle-tile-theorem). Strict recursive gluing of the whole phase is not inferred merely from this cover.
 
 ## Statement
 
@@ -161,4 +163,4 @@ Internal cyclic-polytope triangulation poles cancel in (7). At $t=0$ and $t=1$, 
 
 The loop-7 and loop-9 tiles in (1) are already closed positive geometries: deleting the loop leaves an eight-point balanced facet, proved in [the balanced-facet theorem](rank-three-balanced-theorem.md). The middle tile is the new birational nine-point source image with ranks $r(C_{34})\leq1$, $r(C_{789})\leq1$, and $r(C_{2345})\leq2$. Its ambient image is the normal physical divisor $D_{1256}$, and the general positroid pole-center theorem controls poles of its transported source form.
 
-Neither that pole statement nor the closed tiling proves the middle tile's full recursive positive geometry. Its actual lower image closures and their canonical residues still need a closed source-image argument beyond the corank-one case. A proof of that tile and a strict shared-boundary gluing analysis would promote (7) to a full phase theorem. The present result supplies an exact finite three-section construction and its normalization, while keeping that remaining obligation explicit.
+The separate [middle-tile theorem](nine-mixed-middle-recursion.md#complete-generic-middle-tile-theorem) now proves its full closed recursion, using all 166 loop-free image models and the higher-corank source-image criterion. Hence every tile in (2) is a positive geometry on one common generic positive external-data set. The separate [closed height recursion](nine-mixed-height.md) now identifies every phase boundary pair and promotes (7) to a full phase theorem. The finite cover and generic seam cancellation alone do not establish that implication; see the [general gluing caution](codimension-three-gluing-obstruction.md).

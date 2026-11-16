@@ -1,0 +1,752 @@
+{
+  "status": "exact finite Bott enumeration; independent review pending",
+  "partition_count_R": 35,
+  "partition_count_H": 10,
+  "selected_child_counts": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "nonacyclic_root_pair_count": 120,
+  "surviving_summand_count": 27,
+  "homological_degree_count": {
+    "0": 2,
+    "1": 6,
+    "2": 9,
+    "3": 6,
+    "4": 3,
+    "5": 1
+  },
+  "nonpositive_summand": [
+    {
+      "selected_child_count": 0,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lambda_H": [
+        0,
+        0
+      ],
+      "mu": [
+        0,
+        0,
+        0
+      ],
+      "root_R_cohomology_degree": 0,
+      "root_H_cohomology_degree": 0,
+      "central_cohomology_degree": 0,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 0,
+      "homological_degree": 0
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "lambda_H": [
+        2,
+        0
+      ],
+      "mu": [
+        4,
+        4,
+        0
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 14,
+      "homological_degree": 0
+    }
+  ],
+  "only_trivial_nonpositive": false,
+  "expected_obstruction_verified": true,
+  "surviving_summand": [
+    {
+      "selected_child_count": 0,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "lambda_H": [
+        0,
+        0
+      ],
+      "mu": [
+        4,
+        1,
+        1
+      ],
+      "root_R_cohomology_degree": 2,
+      "root_H_cohomology_degree": 0,
+      "central_cohomology_degree": 2,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 6,
+      "homological_degree": 2
+    },
+    {
+      "selected_child_count": 0,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        3,
+        1,
+        1,
+        0
+      ],
+      "lambda_H": [
+        0,
+        0
+      ],
+      "mu": [
+        3,
+        1,
+        1
+      ],
+      "root_R_cohomology_degree": 2,
+      "root_H_cohomology_degree": 0,
+      "central_cohomology_degree": 2,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 5,
+      "homological_degree": 1
+    },
+    {
+      "selected_child_count": 0,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lambda_H": [
+        0,
+        0
+      ],
+      "mu": [
+        0,
+        0,
+        0
+      ],
+      "root_R_cohomology_degree": 0,
+      "root_H_cohomology_degree": 0,
+      "central_cohomology_degree": 0,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 0,
+      "homological_degree": 0
+    },
+    {
+      "selected_child_count": 1,
+      "child_choice_multiplicity": 3,
+      "lambda_R": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "lambda_H": [
+        2,
+        1
+      ],
+      "mu": [
+        5,
+        4,
+        2
+      ],
+      "root_R_cohomology_degree": 4,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 13,
+      "homological_degree": 3
+    },
+    {
+      "selected_child_count": 1,
+      "child_choice_multiplicity": 3,
+      "lambda_R": [
+        3,
+        3,
+        1,
+        0
+      ],
+      "lambda_H": [
+        2,
+        1
+      ],
+      "mu": [
+        4,
+        4,
+        2
+      ],
+      "root_R_cohomology_degree": 4,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 12,
+      "homological_degree": 2
+    },
+    {
+      "selected_child_count": 1,
+      "child_choice_multiplicity": 3,
+      "lambda_R": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "lambda_H": [
+        2,
+        1
+      ],
+      "mu": [
+        3,
+        1,
+        1
+      ],
+      "root_R_cohomology_degree": 2,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 2,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 7,
+      "homological_degree": 1
+    },
+    {
+      "selected_child_count": 2,
+      "child_choice_multiplicity": 3,
+      "lambda_R": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "lambda_H": [
+        3,
+        3
+      ],
+      "mu": [
+        6,
+        5,
+        5
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 2,
+      "central_cohomology_degree": 6,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 20,
+      "homological_degree": 4
+    },
+    {
+      "selected_child_count": 2,
+      "child_choice_multiplicity": 3,
+      "lambda_R": [
+        3,
+        3,
+        3,
+        0
+      ],
+      "lambda_H": [
+        3,
+        3
+      ],
+      "mu": [
+        5,
+        5,
+        5
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 2,
+      "central_cohomology_degree": 6,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 19,
+      "homological_degree": 3
+    },
+    {
+      "selected_child_count": 2,
+      "child_choice_multiplicity": 3,
+      "lambda_R": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "lambda_H": [
+        3,
+        3
+      ],
+      "mu": [
+        4,
+        4,
+        2
+      ],
+      "root_R_cohomology_degree": 4,
+      "root_H_cohomology_degree": 2,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 14,
+      "homological_degree": 2
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "lambda_H": [
+        3,
+        3
+      ],
+      "mu": [
+        6,
+        6,
+        6
+      ],
+      "root_R_cohomology_degree": 8,
+      "root_H_cohomology_degree": 2,
+      "central_cohomology_degree": 6,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 24,
+      "homological_degree": 5
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "lambda_H": [
+        3,
+        1
+      ],
+      "mu": [
+        6,
+        5,
+        5
+      ],
+      "root_R_cohomology_degree": 8,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 6,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 22,
+      "homological_degree": 4
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "lambda_H": [
+        3,
+        0
+      ],
+      "mu": [
+        5,
+        5,
+        5
+      ],
+      "root_R_cohomology_degree": 8,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 6,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 21,
+      "homological_degree": 3
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        3,
+        3,
+        3,
+        0
+      ],
+      "lambda_H": [
+        3,
+        3
+      ],
+      "mu": [
+        5,
+        5,
+        5
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 2,
+      "central_cohomology_degree": 6,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 21,
+      "homological_degree": 4
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        3,
+        3,
+        2,
+        0
+      ],
+      "lambda_H": [
+        2,
+        1
+      ],
+      "mu": [
+        5,
+        4,
+        2
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 17,
+      "homological_degree": 3
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        3,
+        3,
+        2,
+        0
+      ],
+      "lambda_H": [
+        2,
+        0
+      ],
+      "mu": [
+        4,
+        4,
+        2
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 16,
+      "homological_degree": 2
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        3,
+        2,
+        2,
+        0
+      ],
+      "lambda_H": [
+        3,
+        1
+      ],
+      "mu": [
+        5,
+        4,
+        2
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 17,
+      "homological_degree": 3
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        3,
+        2,
+        2,
+        0
+      ],
+      "lambda_H": [
+        3,
+        0
+      ],
+      "mu": [
+        4,
+        4,
+        2
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 16,
+      "homological_degree": 2
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        3,
+        2,
+        2,
+        0
+      ],
+      "lambda_H": [
+        2,
+        1
+      ],
+      "mu": [
+        4,
+        4,
+        2
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 16,
+      "homological_degree": 2
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        3,
+        2,
+        2,
+        0
+      ],
+      "lambda_H": [
+        2,
+        1
+      ],
+      "mu": [
+        5,
+        4,
+        1
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 16,
+      "homological_degree": 2
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        3,
+        2,
+        2,
+        0
+      ],
+      "lambda_H": [
+        2,
+        0
+      ],
+      "mu": [
+        4,
+        4,
+        1
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 15,
+      "homological_degree": 1
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "lambda_H": [
+        3,
+        3
+      ],
+      "mu": [
+        5,
+        5,
+        2
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 2,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 18,
+      "homological_degree": 3
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "lambda_H": [
+        3,
+        1
+      ],
+      "mu": [
+        4,
+        4,
+        2
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 16,
+      "homological_degree": 2
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "lambda_H": [
+        3,
+        1
+      ],
+      "mu": [
+        5,
+        4,
+        1
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 16,
+      "homological_degree": 2
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "lambda_H": [
+        3,
+        0
+      ],
+      "mu": [
+        4,
+        4,
+        1
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 15,
+      "homological_degree": 1
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "lambda_H": [
+        2,
+        1
+      ],
+      "mu": [
+        4,
+        4,
+        1
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 15,
+      "homological_degree": 1
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "lambda_H": [
+        2,
+        1
+      ],
+      "mu": [
+        5,
+        4,
+        0
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 15,
+      "homological_degree": 1
+    },
+    {
+      "selected_child_count": 3,
+      "child_choice_multiplicity": 1,
+      "lambda_R": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "lambda_H": [
+        2,
+        0
+      ],
+      "mu": [
+        4,
+        4,
+        0
+      ],
+      "root_R_cohomology_degree": 6,
+      "root_H_cohomology_degree": 1,
+      "central_cohomology_degree": 4,
+      "central_LR_multiplicity": 1,
+      "total_exterior_degree": 14,
+      "homological_degree": 0
+    }
+  ]
+}
