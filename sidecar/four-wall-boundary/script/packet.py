@@ -20,6 +20,7 @@ BASE = Path(__file__).resolve().parents[1]
 REPOSITORY = BASE.parents[1]
 PROJECT = "research/recursive-boundary-lean/output/lean"
 LOCK = BASE / "lean-source.json"
+INDEX = BASE / "lean-index.md"
 RELATIVE = "../../" + PROJECT + "/"
 CORE = {"lakefile.toml", "lake-manifest.json", "lean-toolchain",
         "PaperLib/LICENSE", "PaperLib/Topology/BorsukUlam/ORIGIN",
@@ -27,7 +28,7 @@ CORE = {"lakefile.toml", "lake-manifest.json", "lean-toolchain",
 PAPERS = ("paper-en", "paper-zh", "significance-en", "significance-zh")
 TEX = PAPERS + ("format", "reference", "scope-en", "scope-zh", "brief-scope-en",
                 "brief-scope-zh", "divisor-en", "divisor-zh")
-MARKDOWN = ("lean-map.md", "prior-art.md", "verification.md", "reproduce.md")
+MARKDOWN = ("lean-map.md", "lean-index.md", "prior-art.md", "verification.md", "reproduce.md")
 
 
 def digest(data):
@@ -78,7 +79,12 @@ def audited_closure(files):
                 ("Kernel", "Result", "Projective", "Global", "Trace", "Normal")}
     if not expected.issubset(audits):
         raise ValueError(f"Missing transcripts for {sorted(expected.difference(audits))}")
-    pending = list(audits | {"Boundary.lean"})
+    found = reachable(files, audits | {"Boundary.lean"})
+    return {n: files[n] for n in sorted(files) if not n.endswith(".lean") or n in found}
+
+
+def reachable(files, roots):
+    pending = list(roots)
     found = set()
     while pending:
         name = pending.pop()
@@ -89,7 +95,71 @@ def audited_closure(files):
         found.add(name)
         pending.extend(m.replace(".", "/") + ".lean"
                        for m in LOCAL_IMPORT.findall(files[name].decode()))
-    return {n: files[n] for n in sorted(files) if not n.endswith(".lean") or n in found}
+    return found
+
+
+def module_index(files):
+    """List the actual import routes. Import does not imply use of each result."""
+    titles = {
+        "Boundary": "Library entry importing Boundary.Main",
+        "Adjacent": "Signed additions between neighboring columns",
+        "AtlasChart": "Leading-row basis and the complete chart image",
+        "Basic": "Positive matrices, nonnegative sources and the sample",
+        "Bichart": "Rational coordinates on inverse open domains",
+        "Bracket": "Bracket expansion and sign constraints",
+        "CauchyBinet": "Finite Cauchy–Binet identities adapted from OpenAI",
+        "ChartData": "The two graph conditions at the reference point",
+        "Factor": "Factorization of the four bracket numerators",
+        "Flatten": "Matrices and indexed coordinates",
+        "Generic": "Real Zariski open sets and the quantifiers on size",
+        "GraphMap": "Rationality of the row map and its inverse",
+        "Leaf": "Two-row frames in the six-dimensional quotient",
+        "LeafInverse": "Solving the equations for the weight columns",
+        "RowEquation": "The two row conditions at the central locus",
+        "Shuffle": "The permutation sign for selected external rows",
+        "Source": "The strict core and its ten-column expansion",
+        "Sparse": "Nonnegativity of the sparse source",
+        "Stack": "Brackets of frames with two adjacent label pairs",
+        "Witness": "Maximal minors detecting the four openings",
+        "Sample": "A strictly positive external matrix of size ten by eight",
+        "AntipodalSphere": "Antipodal action and spheres",
+        "KuhnParity": "Kuhn triangulation and the parity lemma",
+    }
+    programs = sorted(n for n in files if n.startswith("audit/") and n.endswith(".lean"))
+    imports = {PurePosixPath(n).stem: reachable(files, {n}) for n in programs}
+    lines = [
+        "# Lean module index", "",
+        "The [proof map](lean-map.md) explains hypotheses and the [verification record]"
+        "(verification.md) identifies conclusions. The [inventory](lean-source.json) fixes "
+        "the file bytes. Each row below links to one included local source.", "",
+        "The right column lists audit programs that import the module directly or indirectly. "
+        "It does not count a theorem as used merely because the module was imported. "
+        "The entry module is listed separately from the audit programs.", "",
+        "右栏记录哪些审计入口直接或间接导入了该模块。某个模块出现在导入链中，不能据此断言"
+        "其中全部定理都用于主结论。请对照[定理映射](lean-map.md)和[核验记录](verification.md)阅读。", "",
+        "## Audit entry", "", "| Program | Printed types and axioms | Local modules imported |",
+        "| --- | --- | ---: |",
+    ]
+    for name in programs:
+        key = PurePosixPath(name).stem
+        printed = name.removesuffix(".lean") + ".txt"
+        lines.append(f"| [{key}]({RELATIVE}{name}) | [{key}.txt]({RELATIVE}{printed}) "
+                     f"| {len(imports[key]) - 1} |")
+    for folder, label in (("Boundary", "Boundary"), ("PaperLib", "PaperLib")):
+        lines += ["", "## " + label, "", "| Source | Subject | Imported by |", "| --- | --- | --- |"]
+        for name, data in files.items():
+            if not name.endswith(".lean") or not (name.startswith(folder + "/") or name == folder + ".lean"):
+                continue
+            stem = PurePosixPath(name).stem
+            heading = re.search(r"^# (.+)$", data.decode(), re.M)
+            title = titles.get(stem, heading[1] if heading else "")
+            if not title or "|" in title:
+                raise ValueError(f"Check the module description for {name}")
+            clients = ", ".join(k for k, paths in imports.items() if name in paths)
+            if not clients and name != "Boundary.lean":
+                raise ValueError(f"Unmapped module {name}")
+            lines.append(f"| [{stem}]({RELATIVE}{name}) | {title} | {clients or 'Library entry'} |")
+    return "\n".join(lines) + "\n"
 
 
 def record(rev, files):
@@ -233,10 +303,12 @@ if __name__ == "__main__":
     tracked = source_at(rev)
     inventory = record(rev, tracked)
     inspect_sources(tracked)
+    index = module_index(tracked)
     if args.pin:
         LOCK.write_text(json.dumps(inventory, indent=2, ensure_ascii=False) + "\n")
-    elif inventory != saved:
-        raise ValueError("Inventory differs from the pinned Git object")
+        INDEX.write_text(index)
+    elif inventory != saved or index != INDEX.read_text():
+        raise ValueError("Inventory or module index differs from the pinned Git object")
     print(f"Lean source commit {rev}")
     if args.assemble:
         write_local(tracked)

@@ -1,6 +1,6 @@
 # Reproducing the four-wall example
 
-Read the [English article](output/pdf/paper-en.pdf) or the [Chinese article](output/pdf/paper-zh.pdf). The [English explanation](output/pdf/significance-en.pdf) and [Chinese explanation](output/pdf/significance-zh.pdf) each stand alone. The [proof map](lean-map.md), [verification record](verification.md) and [comparison with prior work](prior-art.md) separate the mathematics from the scope of the code.
+Read the [English article](output/pdf/paper-en.pdf) or the [Chinese article](output/pdf/paper-zh.pdf). The [English explanation](output/pdf/significance-en.pdf) and [Chinese explanation](output/pdf/significance-zh.pdf) each stand alone. The [proof map](lean-map.md), [module index](lean-index.md), [verification record](verification.md) and [comparison with prior work](prior-art.md) separate the mathematics from the scope of the code.
 
 ## Exact arithmetic
 
