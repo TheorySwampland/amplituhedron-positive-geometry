@@ -76,7 +76,7 @@ def audited_closure(files):
     audits = {n.removesuffix(".txt") + ".lean" for n in files
               if n.startswith("audit/") and n.endswith(".txt")}
     expected = {f"audit/{name}.lean" for name in
-                ("Kernel", "Result", "Projective", "Global", "Trace", "Normal")}
+                ("Kernel", "Result", "Projective", "Global", "Trace", "Normal", "Atlas6")}
     if not expected.issubset(audits):
         raise ValueError(f"Missing transcripts for {sorted(expected.difference(audits))}")
     found = reachable(files, audits | {"Boundary.lean"})
@@ -101,7 +101,8 @@ def reachable(files, roots):
 def module_index(files):
     """List the actual import routes. Import does not imply use of each result."""
     titles = {
-        "Boundary": "Library entry importing Boundary.Main",
+        "Boundary": "Library entry importing " + " and ".join(
+            LOCAL_IMPORT.findall(files["Boundary.lean"].decode())),
         "Adjacent": "Signed additions between neighboring columns",
         "AtlasChart": "Leading-row basis and the complete chart image",
         "Basic": "Positive matrices, nonnegative sources and the sample",
@@ -191,6 +192,7 @@ def check_printout(files, name):
     if combined.difference({"propext", "Classical.choice", "Quot.sound"}):
         raise ValueError(f"Inspect the axiom list in {name}: {sorted(combined)}")
     print(f"{name}: {len(printed)} recorded queries, {sorted(combined)}")
+    return [full for full, _ in printed]
 
 
 def inspect_sources(files):
@@ -205,9 +207,11 @@ def inspect_sources(files):
     if not imports.issubset(modules):
         raise ValueError(f"Missing local imports {sorted(imports - modules)}")
     print(f"{len(files)} pinned files, {len(modules)} Lean files, {len(imports)} local import targets")
+    declarations = []
     for name in files:
         if name.startswith("audit/") and name.endswith(".txt"):
-            check_printout(files, name)
+            declarations.extend(check_printout(files, name))
+    print(f"{len(declarations)} queries on {len(set(declarations))} distinct declaration names")
 
 
 def local_archive(output, scratch):

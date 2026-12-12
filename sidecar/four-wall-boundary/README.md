@@ -17,6 +17,8 @@
 
 定理 7.3 见[独立正规性审计](../../research/recursive-boundary-lean/output/lean/audit/Normal.txt#L126-L162)。`Boundary.Normal.open_non_normal` 在样本邻域内直接证明指定第四个素理想在参考点处的复代数局部环不整闭。`Boundary.Normal.normal_failure` 进一步排除保留全部实点处局部整闭性、有限符号性质和相同实子区域递归的泛型断言。它不要求实内点图册或内点稠密性。
 
+**固定原坐标的增补。** 第 7.4 节使用前八行给出的基。[核验说明](verification.md) 以 `189b5d2` 为源码锁版，另列原坐标版本 [`Boundary.ABL.no_generic_open`](../../research/recursive-boundary-lean/output/lean/audit/Atlas6.txt#L345-L382)。它显式要求所有有序最大子式的正性，在整个实点子空间内取内点和闭包，并以固定基和原始行空间像陈述失败。`Boundary.ABL.transfer` 仍需逐个正矩阵的蕴涵。定向、典范形式和留数均未借此形式化。
+
 ## 稿源与增量
 
 本节给出私有工作区内的恢复坐标，不进入审阅 PDF 或独立分发包。
