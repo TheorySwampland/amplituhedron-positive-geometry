@@ -1,0 +1,828 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\newif\ifchinese
+\chinesetrue
+\newif\ifbrief
+\brieffalse
+\newcommand{\metatitle}{树级振幅体的四道边界}
+\newcommand{\metasubject}{对所有正的十行八列外部矩阵成立的正几何递归反例}
+\newcommand{\runningtitle}{树级振幅体的四道边界}
+\newcommand{\runningtopic}{正几何的边界递归}
+\input{format}
+\begin{document}
+\paperhead{树级振幅体的四道边界}{正几何递归公理的一个反例}
+
+\begin{summarytext}
+对于每一个有序最大子式全正的 $10\times8$ 实矩阵，我们从树级振幅体 $\A_{10,4,4}$ 出发，连续四次取边界，得到复维数为十二的不可约簇 $F$。
+按定义赋予第四层的实区域，其内点集同时含有十二维和八维的相对开片。
+在八维开片上，三维射影空间中的四条实直线恰有两条互为共轭的复公共横截线，没有实公共横截线。
+我们证明，这片实点能从上一层的十三维区域到达，并且在 $F$ 的全体实点中是开集。
+即使放宽通常的正规性假设，这一现象也违反 Arkani-Hamed、Bai 和 Lam 的流形公理。
+另取一个两点纤维，即可独立证明 $F$ 非正规。
+我们还刻画了两条局部分支，解释了正规化后上述八维开片上的点为何没有实原像。
+\end{summarytext}
+
+\section{问题与结论}\label{sec:statement}
+
+树级振幅体为散射振幅提供了一种几何描述 \cite{at}。
+要使它成为正几何，除了在环境 Grassmann 簇上给出微分形式，还须为每个不可约代数边界分量确定实区域，再对这个新得到的配对提出同样的要求。
+我们证明，这套递归对实拓扑的要求可以在第四层失效。
+
+给定 $k\geq1$、$n\geq k+4$，若 $Z\in\R^{n\times(k+4)}$ 的每个有序最大子式都严格为正，就称 $Z$ 为正外部矩阵。
+$\Gr_{\geq0}$ 和 $\Gr_{>0}$ 分别表示具有非负和严格正的满秩行标架的实平面全体，这里的符号条件针对全部有序最大子式。
+记
+\begin{equation}\label{eq:atlas}
+ X=\Gr(k,\C^{k+4}),\qquad
+ \A_{n,k,4}(Z)=\{\Row(CZ):\Row(C)\in\Gr_{\geq0}(k,n)\}\subset X(\R).
+\end{equation}
+《理论物理研究图谱》第 6 题 \cite{atlas} 指定的命题是，对每一组这样的 $(k,n)$，都存在整个矩阵空间中的一个非空实 Zariski 开集，使其中每一个正矩阵 $Z$ 都在选定内点集定向后给出文献 \cite[第 2.1 节及附录 A]{abl} 意义下的正几何。
+
+\subsection{哪些实点进入下一层}
+
+设 $V$ 是定义在实数域上的不可约复射影簇，复维数为 $d$，$S\subset V(\R)$ 是闭半代数集。
+这里 $V(\R)$ 取定义方程的\emph{全部实解}，赋予通常拓扑。
+记
+\begin{equation}\label{eq:rec}
+ \begin{gathered}
+  S^\circ=\Int_{V(\R)}S,\qquad
+  \partial_V S=S\setminus S^\circ,\qquad
+  \partial_{\mathrm{alg}} S=\overline{\partial_V S}^{\,\Zar,\C},\\
+  S_D=\overline{\Int_{D(\R)}\bigl(D(\R)\cap\partial_V S\bigr)}^{\,\Euc}.
+ \end{gathered}
+\end{equation}
+最后一式用于 $\partial_{\mathrm{alg}}S$ 中每个在 $V$ 内余维为一的不可约分量 $D$，闭包取在 $D(\R)$ 内。
+称 $(D,S_D)$ 为子对。
+这些集合运算本身不要求事先知道所得配对是否为正几何。
+
+Arkani-Hamed、Bai 和 Lam（下称 ABL）的附录 A.1 要求 $S^\circ$ 是 $d$ 维定向实流形，且 $\overline{S^\circ}=S$。
+公理 (P1) 要求每个子对均为 $d-1$ 维正几何。
+公理 (P2) 要求存在唯一的非零有理顶次形式，沿各边界除子只有单极点，留数由子对给定，此外无奇点。
+ABL 附录 A.3 把对数微分放在右侧，形如 $\omega'\wedge dz/z$ 的项给出留数 $\omega'$。
+零维点由定向决定取 $+1$ 或 $-1$。
+附录 A.2 通常假定复簇正规，同时明确讨论了放宽这一要求的可能。
+以下分开处理这两项要求。
+
+\begin{theorem}\label{thm:main}
+对每个正的 $10\times8$ 矩阵 $Z$，从 $(\Gr(4,\C^8),\A_{10,4,4}(Z))$ 出发，按 \eqref{eq:rec} 可连续四次取子对，各层的复维数依次为 $15,14,13,12$。
+记末层为 $(F,S_F)$，则下列两条结论均成立。
+\begin{enumerate}[label=\textup{(\roman*)}]
+ \item $\Int_{F(\R)}S_F$ 中有两个非空相对开片，分别同胚于 $\R^{12}$ 和 $\R^8$ 中的开集。
+ \item 复簇 $F$ 非正规。
+\end{enumerate}
+\end{theorem}
+
+无论如何选择定向，仅第 (i) 条便与 A.1 和 (P1) 矛盾。
+采用 A.2 通常的正规性约定时，第 (ii) 条给出另一项独立障碍。
+正矩阵构成非空欧氏开集，例如可在十个严格递增的实数 $s$ 处取行向量 $(1,s,\ldots,s^7)$。
+在非空欧氏开集上消失的实多项式必恒为零。
+因此在 $(k,n)=(4,10)$ 时，任何非空实 Zariski 开集都无法避开全部反例。
+
+\subsection{八维开片从何而来}
+
+我们在上一层实区域上依次令下列四组标号对应的括号为零，
+\begin{equation}\label{eq:labels}
+ (1,2,3,4),\quad(1,2,5,6),\quad(1,2,7,8),\quad(1,2,9,10)
+\end{equation}
+用一张有理坐标图证明它们确实给出逐层的边界。
+对第四层分量上的点，我们在六维商空间中记录一个四平面。
+在某些特殊点上，这个四平面有多种选择，每种选择对应于四条射影直线的一条公共横截线。
+即使两种选择互为共轭且都不是实的，原分量上的点仍可能是实点。
+关键在于证明，\emph{上一层实区域的相对边界}含有由这样的点组成的一整片相对开集。
+
+第 \ref{sec:wall}、\ref{sec:incidence} 节确定两条证明共用的分量。
+第 \ref{sec:reach}、\ref{sec:gram} 节证明第 (i) 条。
+第 \ref{sec:normal} 节从共用构造直接证明第 (ii) 条，再讨论正规化。
+第 \ref{sec:certificate} 节给出可用有理数核算的实例，并说明形式化范围。
+\section{四层实际边界的坐标图}\label{sec:wall}
+
+固定一个正的 $10\times8$ 矩阵，按顺序记各行为 $z_1,\ldots,z_{10}$。
+下文复空间均带有相应的实结构。
+记 $E=\C^8$、$X=\Gr(4,E)$、$\A=\A_{10,4,4}(Z)$，并设
+\begin{equation}\label{eq:blocks}
+ \begin{gathered}
+ U=\bb{z_1,z_2},\qquad H=E/U,\qquad p:E\longrightarrow H,\\
+ P_i=(2i+1,2i+2),\quad I_i=(1,2,P_i),\quad
+ L_i=\bb{pz_{2i+1},pz_{2i+2}}\quad(1\leq i\leq4).
+ \end{gathered}
+\end{equation}
+任意三个二平面 $L_i$ 的直和都是 $H$。
+称 $1,2$ 为中心对，称四个 $P_i$ 为叶对。
+
+\subsection{对所有原像都成立的不等式}
+
+定义 $\A$ 的投影处处有定义。
+为此，取代表 $Z$ 列空间的正可分解八向量。
+用余向量 $(1,-\epsilon,\epsilon^2,\ldots)$ 对正可分解 $r$ 向量作内乘。
+当 $\epsilon>0$ 充分小时，所得的 $(r-1)$ 向量仍为正且可分解，所代表的子空间包含在原空间中。
+事实上，固定一个 $(r-1)$ 元指标集，最低次项来自最小的缺失指标 $j$。
+将 $j$ 插入的符号为 $(-1)^{j-1}$，恰好抵消余向量中的符号。
+只需同时照顾有限个坐标。
+如此降到 $r=4$，便得到一个 $8\times4$ 矩阵 $Q$，使 $ZQ$ 的所有有序四行子式为正。
+因此对每个满秩非负标架 $C$，由 Cauchy--Binet 公式有 $\det(CZQ)>0$。
+全非负 Grassmann 簇是紧的，由连续性及半代数投影定理，像集是闭半代数集。
+
+若 $I$ 为升序四元组，记 $\br{I}$ 为在 $Y$ 的一个行标架下方接上 $Z_I$ 的四行所得的行列式。
+在 $\br{3456}\ne0$ 的图中，比值
+\begin{equation}\label{eq:q}
+ q_i(Y)=\frac{\br{I_i}}{\br{3456}}
+\end{equation}
+与标架的选择无关。
+只要 $I$ 由两对互不相交、且不跨越首尾的相邻指标构成，就有
+\begin{equation}\label{eq:cb}
+ [CZ;I]=
+ \sum_{\substack{|T|=4\\T\cap I=\varnothing}}
+ \Delta_T(C)\,\Delta_{T\cup I}(Z).
+\end{equation}
+这是因为把 $(T,I)$ 排成升序时，$T$ 的每个元素都越过偶数个 $I$ 中的元素。
+特别地，在这张图内，$\A$ 的每一点都满足 $q_i\geq0$。
+因此，只要有一个比值为负，就排除了所有可能的非负原像。
+
+\subsection{带四个开口参数的源标架}
+
+取 $a_i,x_i>0$ 及 $b_1/a_1>b_2/a_2>b_3/a_3>b_4/a_4>0$。
+源标架 $C(0)$ 的第 $i$ 行在以下位置取值，其余位置为零，
+\begin{equation}\label{eq:sparse}
+ C(0)_{i,\{1,2\}}=(-1)^{i-1}(a_i,b_i),\qquad
+ C(0)_{i,P_i}=(1,x_i).
+\end{equation}
+同时取某一叶对两列的四阶子式都为零，其余四阶子式都为正。
+只取一列中心列时，按该列展开的符号与行上的交替符号抵消。
+取两列中心列、缺少第 $i,j$ 个叶对且 $i<j$ 时，计入符号后的因子为 $b_i a_j-a_i b_j>0$。
+不取中心列时，所选各列构成对角矩阵。
+
+按 $i$ 递增的顺序，把第 $s_i$ 列的 $t_i$ 倍加到第 $d_i$ 列，每一步都使用当时的列。
+记结果为 $C(t)$。
+下表末列是精确等式，允许各 $t_i$ 取任意实数，也保留另外三次操作的作用。
+\begin{equation}\label{eq:table}
+ \begin{array}{cccc}
+  i &(s_i,d_i)& T &\Delta_T(C(t))\\ \midrule
+  1 &(4,5)&\{5,6,7,9\}&t_1 x_1 x_2\\
+  2 &(5,4)&\{3,4,7,9\}&t_2\\
+  3 &(8,9)&\{3,5,9,10\}&t_3 x_3 x_4\\
+  4 &(9,8)&\{3,5,7,8\}&t_4
+ \end{array}
+\end{equation}
+例如，更新后的第 $4,5$ 列在前两行形成矩阵
+$\bigl(\begin{smallmatrix}x_1(1+t_1t_2)&x_1t_1\\ t_2&1\end{smallmatrix}\bigr)$。
+第 $8,9$ 列在后两行具有相同的结构。
+展开子式即得上表，并且始终有 $\Delta_{1279}=b_1a_2-a_1b_2$。
+
+当四个 $t_i$ 全非负时，每一步都保持非负性，因为在子式中用相邻列替换某列，要么不改变顺序，要么出现重复列。
+由 $1279$ 项可知，取标架 $C(t)Z$ 时，式 \eqref{eq:q} 的分母为正。
+记 $N_i(t)=[C(t)Z;I_i]$，则
+\begin{equation}\label{eq:factor}
+ N_i(t)=t_i\,N_i(t_1,\ldots,t_{i-1},1,t_{i+1},\ldots,t_4).
+\end{equation}
+事实上，在与 $I_i$ 不交的子式中，第 $i$ 行只有第 $d_i$ 列可能有贡献。
+该处的元素与 $t_i$ 成正比，且删去这一列后，$I_i$ 以外其余各列不再依赖 $t_i$。
+代入 \eqref{eq:cb} 即得 \eqref{eq:factor}。
+按表 \eqref{eq:table}，在每个非负的 $t$ 处，$t_i$ 的乘子都严格为正。
+在允许十六个参数同时变化、开口参数可以越过零点的一个邻域内，这一严格不等式仍成立。
+
+\subsection{恢复十六个坐标}
+
+\begin{lemma}\label{lem:chart}
+在满足 \eqref{eq:sparse} 严格条件的任意 $(a,b,x)$ 和任意 $t\in\R_{\geq0}^4$ 处，映射 $(a,b,x,t)\mapsto\Row(C(t)Z)$ 都有局部有理逆。
+在这组坐标下，实像 $\A$ 局部恰由 $\{t_1,t_2,t_3,t_4\geq0\}$ 给出。
+\end{lemma}
+
+\begin{proof}
+将四行分别除以标号 $3,6,7,10$ 处的主元 $1,x_2,1,x_4$。
+这四列就成为单位矩阵。
+对 $(i,j)=(1,2)$ 或 $(3,4)$，这两行各自剩下的四个系数为
+\begin{equation}\label{eq:row}
+ \begin{aligned}
+ u_i&=(a_i,b_i,x_i(1+t_i t_j),x_i t_i),\\
+ u_j&=(-a_j/x_j,-b_j/x_j,t_j/x_j,1/x_j).
+ \end{aligned}
+\end{equation}
+相应的四个方向在前两行取标号 $J=1245$，在后两行取 $J=1289$。
+这两组辅助标号与四道边界的标号不同。
+主元子式为正且与这两组 $J$ 都不交，所以由 \eqref{eq:cb}，两个括号 $\br{J}$ 都非零。
+
+因此四个方向 $Z_J$ 投影到 $E/Y$ 后成为一组基。
+对每个主元标号 $h$，下式都有唯一解 $u$，
+\begin{equation}\label{eq:inverse}
+ z_h+u Z_J\in Y.
+\end{equation}
+解是 Grassmann 图坐标的有理函数。
+由于线性无关是开条件，在所考察的点附近，所得四行张成 $Y$。
+以 $u_{i\ell}$ 记 $u_i$ 的第 $\ell$ 个分量，可恢复
+\[
+ t_j=u_{j3}/u_{j4},\qquad x_i=u_{i3}-u_{i4}t_j,\qquad
+ t_i=u_{i4}/x_i,\qquad x_j=1/u_{j4}.
+\]
+再用前两个分量求出 $a,b$。
+这就构造了开集之间的双向有理逆。
+只需限制在各分母非零的开集，同一计算也在复数域上成立。
+
+缩小实邻域，使中心参数的严格条件、分母的正性和 \eqref{eq:factor} 中四个乘子的正性同时保持。
+四个开口非负就给出了非负源标架。
+只要某个 $t_i$ 为负，便有 $q_i<0$，由 \eqref{eq:cb} 排除所有非负源标架。
+\end{proof}
+
+\subsection{从局部坐标到递归子对}
+
+把满足严格条件且 $t_1=\cdots=t_j=0$、其余开口都为正的参数族的像取复 Zariski 闭包，记为 $V_j$。
+置 $V_0=X$、$S_0=\A$。
+
+\begin{lemma}\label{lem:flag}
+对 $1\leq j\leq4$，$V_j$ 是 $S_{j-1}$ 在 $V_{j-1}$ 中的代数边界的一个不可约除子分量。
+在这个分量上由 \eqref{eq:rec} 定义 $S_j$。
+在引理 \ref{lem:chart} 的图中，围绕任一中心参数满足严格条件、$t_1=\cdots=t_j=0$ 且其余开口非负的点，局部有
+\begin{equation}\label{eq:face}
+ V_j:\ t_1=\cdots=t_j=0,\qquad
+ S_j:\ t_1=\cdots=t_j=0,\quad t_{j+1},\ldots,t_4\geq0
+\end{equation}
+其中 $S_j$ 取实点。
+特别地，$\dim_{\C}V_j=16-j$。
+\end{lemma}
+
+\begin{proof}
+满足这些严格条件的参数在前 $j$ 个等式所定的实坐标平面中含有开集。
+这个开集在相应的复仿射空间中 Zariski 稠密，因为在实开集上消失的多项式必恒为零。
+所以 $V_j$ 是这个不可约空间的有理像的闭包。
+在有理逆有定义的开集上，它恰为所述坐标平面。
+一方面，相应的逆坐标在稠密族上为零。
+另一方面，正向映射在坐标平面上有定义的点都映入 $V_j$。
+这既给出维数，也说明整个参数族选中同一个分量。
+
+假定母对已有所述局部描述。
+令 $t_j=0$ 并保持其余尚未指定的开口为正，便得到 $V_j(\R)$ 的一个相对开集，落在母区域的欧氏边界上。
+母区域的全部欧氏边界在 $V_{j-1}$ 中的代数闭包是一个真子集。
+为看出这一点，在有限张仿射图中各用有限个多项式的符号描述半代数母区域。
+删去在相应母簇图上恒为零的多项式。
+在其余多项式的零集之外，是否属于母区域局部不变。
+这些零集的闭包是不可约母簇的有限多个真代数子集。
+按 \eqref{eq:rec}，各层区域均为闭半代数集。
+
+代数边界包含上述稠密开片，又不能包含整个母簇，故 $V_j$ 确为它的一个不可约分量。
+取相对内点再取闭包保留了开片及其全部局部极限。
+所得点既不会越出闭的母区域，也不会越出 $V_j(\R)$。
+从引理 \ref{lem:chart} 出发归纳，即得 \eqref{eq:face}。
+\end{proof}
+
+记 $(F_{13},S_{13})=(V_3,S_3)$、$(F,S_F)=(V_4,S_4)$，其中下标 $13$ 表示维数。
+到这里，$\Int_{F(\R)}S_F$ 中已有一片十二维开集。
+若直接取四个括号方程的整个交，就会多取点。
+任何与 $U$ 非平凡相交的 $Y$ 都满足这四个方程。
+在 $U$ 内选一条线，再选包含该线的四平面，由于这条线在一般点唯一，仅此一族的维数便是 $1+\dim\Gr(3,7)=13$。
+\section{第四层分量的关联描述}\label{sec:incidence}
+
+下文复簇都取约化结构。
+定义
+\begin{equation}\label{eq:incidence}
+ \begin{aligned}
+ M&=\{B\in\Gr(4,H): B\cap L_i\ne0\text{ for }1\leq i\leq4\},\\
+ \Gamma&=\{(B,Y):B\in M,\ Y\in\Gr(4,\inv{B})\},\qquad
+ \pi(B,Y)=Y .
+ \end{aligned}
+\end{equation}
+若 $B\in M$ 包含 $pY$，就称 $B$ 为 $pY$ 的一个\emph{补全}。
+
+\begin{lemma}\label{lem:image}
+$M$ 是四维不可约簇。
+投影 $\pi:\Gamma\to F$ 是适当双有理态射。
+\end{lemma}
+
+\begin{proof}
+在每个 $L_i$ 内选一条线。
+当四条线独立时，它们张成唯一的 $B$。
+独立选线的参数空间是 $(\PP^1)^4$ 的开集，其像的闭包不可约且为四维。
+为核对维数，取以下向量张成的线，
+\[
+ \bar v_i=p(z_{2i+1}+x_i z_{2i+2}),\qquad x_i>0 .
+\]
+任取两个整块 $L_i,L_j$ 中按标号排列的投影行，再取余下两块各自的 $\bar v$。
+这六个向量构成 $H$ 的一组基。
+事实上，补上 $z_1,z_2$ 后按标号顺序展开，得到正行列式之和。
+因此四条线独立，且张成的空间与每个 $L_i$ 恰交于原来所选的线。
+在这些开条件下，像点决定原参数。
+
+加法映射 $\bigoplus_i L_i\to H$ 的核为二维，投影到每个 $L_i$ 都是同构。
+所以相依的选线由核内一条线决定，四条线张成三维空间。
+把这个三维空间扩充为四平面，选择由 $\PP^2$ 参数化。
+这一部分的维数至多为三。
+另一方面，$M$ 由 $\Gr(4,6)$ 中四个 Schubert 超曲面方程给出，每个分量的维数至少为 $8-4=4$。
+因此没有额外分量。
+
+关联簇是 $M$ 上以 $\Gr(4,6)$ 为纤维的 Grassmann 丛，故不可约、射影，维数为十二。
+当 $Y\cap U=0$ 时，像上的正则逆由 $B=pY$ 给出。
+这个开集包含 \eqref{eq:sparse} 的参数族，其中 $pY$ 就是前面四条线张成的四平面。
+由引理 \ref{lem:flag}，闭像包含 $F$，再由维数知两者相等。
+\end{proof}
+
+两条证明都会用到以下子簇，
+\begin{equation}\label{eq:center}
+ \Dl=\{Y_D=\inv{D}:D\in\Gr(2,H)\}=\{Y\in X:U\subset Y\}.
+\end{equation}
+在 $Y_D$ 处，寻找补全等价于在四维空间 $H/D$ 中找二平面 $B/D$，使它与所有满足 $L_i\cap D=0$ 的 $L_i$ 的像非平凡相交。
+若 $L_i$ 已经与 $D$ 非平凡相交，就无需施加额外条件。
+每个有效条件在 Plücker 空间 $\PP^5$ 中都是线性的。
+至多四个超平面至少留下一条射影直线，它在复数域上必与 Klein 二次曲面相交。
+所以 $\Dl\subset F$。
+这里用到 $\Gr(2,4)$ 的基本描述，即非零二向量 $v$ 可分解当且仅当 $v\wedge v=0$，把反对称矩阵化为两个交替块即可看出。
+
+\begin{lemma}\label{lem:missing}
+若 $D$ 是实二平面且没有实补全，则 $F(\R)$ 与 $\Dl(\R)$ 在 $Y_D$ 附近局部相同。
+\end{lemma}
+
+\begin{proof}
+$F(\R)$ 中不属于 $\Dl$ 的点 $Y$ 都有实补全。
+若 $\dim pY=4$，补全就是 $pY$。
+若 $\dim pY=3$，置 $J=pY$。
+直线 $B/J$ 必须落在所有满足 $J\cap L_i=0$ 的子空间 $(J+L_i)/J$ 的交中。
+这已穷尽所需条件。
+这是实线性方程组，由引理 \ref{lem:image} 有非零复解，因而也有非零实解。
+紧集 $\pi(\Gamma(\R))$ 不含 $Y_D$。
+在它的补集中，$F$ 的实点恰为 $\Dl$ 的实点。
+\end{proof}
+
+这条引理给出的八维局部维数属于第四层的\emph{环境实点集}。
+还须证明，上一层的边界确实到达其中的一片开集。
+
+\section{从第三层到达一片开集}\label{sec:reach}
+
+保持 $t_1=t_2=t_3=0$，令 $t_4=t>0$。
+列操作 $9\to8$ 使第四个叶向量在前一个叶对上多出一个分量。
+置
+\begin{equation}\label{eq:v}
+ v_i=z_{2i+1}+x_i z_{2i+2}\ (i\leq3),\qquad
+ v_4=z_9+x_4 z_{10}+t z_8,\qquad B_t=\bb{pv_1,\ldots,pv_4}.
+\end{equation}
+取实 $2\times4$ 矩阵 $W=(w_1,\ldots,w_4)$，要求每当 $i<j$ 时都有 $\delta_{ij}=\det[w_i,w_j]>0$。
+定义
+\begin{equation}\label{eq:D}
+ D_t=\im\left(\R^2\longrightarrow H(\R),\quad
+ h\longmapsto\sum_{i=1}^4 (pv_i)\,w_i^{\trp}h\right).
+\end{equation}
+讨论关联条件时，约定用同一符号表示实平面及其复化。
+
+\subsection{实边界的两侧}
+
+\begin{lemma}\label{lem:reach}
+对任意 $x_i>0$、任意满足上述条件的 $W$ 和任意 $t>0$，均有
+\[
+ Y_{D_t}\in\partial_{F_{13}} S_{13}.
+\]
+\end{lemma}
+
+\begin{proof}
+固定叶向量和开口参数，式 \eqref{eq:sparse} 的四行经列操作后映为
+\[
+ (-1)^{i-1}(a_i z_1+b_i z_2)+v_i,\qquad i=1,\ldots,4.
+\]
+由引理 \ref{lem:flag}，这些行张成的平面属于 $S_{13}$。
+由 \eqref{eq:table} 和 \eqref{eq:cb}，第四个括号严格为正。
+换言之，$pv_1,\ldots,pv_4$ 构成四平面 $B_t$ 的一组基，且 $B_t\cap L_4=0$。
+用上述提升固定分裂后，在严格条件范围内改变八个中心系数，就得到一片实开集，其点是线性映射 $B_t\to U$ 的图像。
+它在 $\Gr(4,\inv{B_t})$ 中 Zariski 稠密，故
+\begin{equation}\label{eq:fullfiber}
+ \Gr(4,\inv{B_t})\subset F_{13}.
+\end{equation}
+此处的包含关系在复簇之间成立。
+下面确定 $Y_{D_t}$ 在实区域中的位置。
+
+为了明确给出从母区域趋近目标点的路径，置
+\begin{equation}\label{eq:core}
+ \begin{gathered}
+ A=(\delta_{23},\delta_{13},\delta_{12},0)^{\trp},\qquad
+ B=(0,\delta_{34},\delta_{24},\delta_{23})^{\trp},\\
+ \alpha=A+B,\qquad \beta=2A+B,\qquad
+ a=\alpha/\epsilon,\quad b=\beta/\epsilon\qquad(\epsilon>0).
+ \end{gathered}
+\end{equation}
+当 $i<j$ 时，$\beta_i\alpha_j-\alpha_i\beta_j=A_i B_j-B_i A_j>0$。
+中间一对用到了 $\delta_{13}\delta_{24}-\delta_{12}\delta_{34}=\delta_{14}\delta_{23}$。
+因此核心参数满足严格条件。
+置 $\Sigma=\diag(1,-1,1,-1)$。
+由第 $123$、$234$ 两组三列各自的线性关系，$W\Sigma\alpha=W\Sigma\beta=0$。
+把原来的四行换成前两行的 $\epsilon$ 倍及 $W$ 所给的两个行组合。
+这个换基矩阵的行列式为 $\epsilon^2\delta_{34}>0$。
+在极限中，前两行给出 $U$ 的一组基，后两行投影为 $D_t$ 的一组基。
+由闭性，$Y_{D_t}\in S_{13}$。
+
+为找出被排除的一侧，在前八行构成的基中取反射 $\sigma$，它把 $z_1$ 变为 $-z_1$，固定 $z_2,\ldots,z_8$。
+它在 $H$ 上诱导恒等映射，且每个包含 $U$ 的平面作为 $X$ 的点都被固定。
+反射保持 $\inv{B_t}$，由 \eqref{eq:fullfiber}，逼近点反射后仍在 $F_{13}(\R)$ 中。
+比值 $q_4$ 的分母中下方四行不动，故反射使分母变号。
+分子的下方四行包含 $z_1$，并且 $\sigma z_9,\sigma z_{10}$ 与原向量分别只差 $z_1$ 的倍数。
+$z_1$ 带来的额外负号抵消行列式变号，故分子不变。
+于是对这些逼近点，$q_4(\sigma Y)=-q_4(Y)<0$。
+反射后的点在 $\A$ 之外，从而在 $S_{13}$ 之外，却仍趋于 $Y_{D_t}$。
+这就证明了相对边界的断言。
+\end{proof}
+
+\subsection{固定第四个比值时的开性}
+
+\begin{lemma}\label{lem:open}
+任意固定 $r=x_4>0$。
+在引理 \ref{lem:reach} 所给的任一组参数处，让 $(x_1,x_2,x_3,W,t)$ 在任意邻域内变化，得到的平面覆盖 $D_t$ 在 $\Gr(2,H)(\R)$ 中的一个邻域。
+\end{lemma}
+
+\begin{proof}
+以 $pz_3,\ldots,pz_8$ 为 $H$ 的有序基。
+记 $pz_9,pz_{10}$ 的六个坐标分别为 $u,v$，置 $a=u+rv$。
+用这两个向量中的任一个替换第 $j$ 个基向量，再将其移到末尾，由正性可知原来替换所得行列式的符号为 $(-1)^{6-j}$。
+因此 $a$ 的奇数项为负，偶数项为正。
+
+用 $d_1,\ldots,d_6\in\R^2$ 表示 \eqref{eq:D} 中 $D_t$ 的两行标架的六列。
+当 $1\leq i\leq3$ 时，
+\begin{equation}\label{eq:leaf}
+ d_{2i-1}=w_i+a_{2i-1}w_4,\qquad
+ d_{2i}=x_i w_i+(a_{2i}+t\,\mathbf{1}_{i=3})w_4 .
+\end{equation}
+对两个列向量简记 $[b,c]=\det[b,c]$。
+当 $i=1,2$ 时，置
+\[
+ R_i=a_{2i}d_{2i-1}-a_{2i-1}d_{2i},\qquad
+ b_i=[d_{2i-1},d_{2i}].
+\]
+则 $R_i=(a_{2i}-x_i a_{2i-1})w_i$ 是 $w_i$ 的正倍数。
+两个方程 $[R_i,w_4]=b_i$ 的左端线性无关。
+反解公式为
+\begin{equation}\label{eq:leafinverse}
+ \begin{aligned}
+ w_4&=\frac{b_1 R_2-b_2 R_1}{[R_1,R_2]},&
+ w_i&=d_{2i-1}-a_{2i-1}w_4,\\
+ x_i&=\frac{[d_{2i},w_4]}{[w_i,w_4]}\quad(1\leq i\leq3),&
+ t&=\frac{[w_3,d_6]}{[w_3,w_4]}-a_6 .
+ \end{aligned}
+\end{equation}
+对邻近的标架，前两对各自由相应方程保证扣除 $w_4$ 的贡献后两列共线。
+最后一对在基 $w_3,w_4$ 下恢复。
+于是恢复出的参数满足 \eqref{eq:leaf}，并且一切严格条件都保持。
+由于 $[d_5,d_6]=(a_6+t-x_3a_5)[w_3,w_4]>0$，固定这两列便在 Grassmann 簇上得到八个自由坐标。
+这里开口 $t$ 仍须允许变化。
+\end{proof}
+\section{维数不符的实内点}\label{sec:gram}
+
+现在要在第 \ref{sec:reach} 节的开族中找到没有实补全的点。
+以下符号计算对每个正矩阵 $Z$ 都成立。
+
+\subsection{四条直线的判据}
+
+设 $D$ 是 $H$ 中的实二平面，记 $Q=H(\R)/D$。
+取 $L_i$ 的一组有序基，把两根基向量在 $Q$ 中的像作外积，得到 $\ell_i\in\bigwedge^2 Q$。
+选定体积形式后，外积在 $\bigwedge^2 Q$ 上给出对称配对。
+把互补指标的基二向量配成三对，可见其惯性指数对为 $(3,3)$。
+记 $\ell_i,\ell_j$ 的配对为 $\GG_{ij}$。
+$\det\GG$ 的符号与四组基和体积形式的选择无关。
+
+\begin{lemma}\label{lem:gram}
+若 $\det\GG\ne0$，则 $D$ 恰有两个复补全。
+它们在 $Q_{\C}$ 中给出的两个商平面互补。
+若 $\det\GG<0$，两平面非实且互为共轭。
+若 $\det\GG>0$，两平面都是实的。
+\end{lemma}
+
+\begin{proof}
+每个 $\ell_i$ 都非零，故 $L_i$ 都单射到 $Q$。
+与四条投影直线都相交的射影直线，对应于这些 $\ell_i$ 的正交补内的一条迷向线。
+这是因为可分解条件就是 Klein 二次曲面方程，相交条件则是正交。
+这个正交补是二维非退化二次空间。
+其二次型在复射影直线上有两个单根，这两条迷向线之间的配对非零，故相应的二平面互补。
+若 $\det\GG<0$，则 $\ell_i$ 张成的四维空间有一个或三个负方向，正交补因而定号。
+若 $\det\GG>0$，四维空间的惯性指数对为 $(2,2)$，正交补的惯性指数对为 $(1,1)$。
+\end{proof}
+
+\subsection{对任意正矩阵选取参数}
+
+考虑实线性映射 $\R^8\to H(\R)$，它把八个坐标向量依次映到 $pz_3,\ldots,pz_{10}$。
+记其核为 $N$。
+在第 \ref{sec:reach} 节的基下，所有有序六阶子式都为正。
+由核的互补子式恒等式，给 $N$ 上的八个坐标泛函交替变号并选取定向后，全部有序二阶子式为正。
+事实上，在标准基下展开外积，互补指标对 $j<k$ 的符号就是一个公共符号乘以 $(-1)^{j+k}$。
+变号后的泛函依次落在一个张角小于 $\pi$ 的扇形内。
+首尾两个泛函界定了这个扇形，与它们之间的行列式符号保证其余泛函都在扇形内部。
+选基使各泛函的第二个坐标为正，便可将原坐标泛函写为
+\begin{equation}\label{eq:gale}
+ (a,b)\longmapsto(-1)^{j-1}\alpha_j(b-s_j a),\qquad
+ \alpha_j>0,\qquad s_1<\cdots<s_8 .
+\end{equation}
+用其中第 $2i-1,2i$ 个泛函组成映射 $R_i:N\to\R^2$。
+有
+\[
+ \det R_i=\alpha_{2i-1}\alpha_{2i}(s_{2i-1}-s_{2i})<0.
+\]
+对 $N$ 的四个副本分别施以 $R_i$，得到的分块同构把对角子空间映到上述核。
+因此可以把 $H(\R)$ 识别为 $N^4/\diag N$，四个因子分别映到四个 $L_i$。
+
+选取
+\begin{equation}\label{eq:choice}
+ \begin{gathered}
+ r_i=(1,y_i)^{\trp},\quad s_{2i-1}<y_i<s_{2i},\quad
+ (\lambda_i,\mu_i)^{\trp}=R_i r_i,\qquad x_i=\mu_i/\lambda_i,\\
+ c=(2,1,1,1),\qquad w_i=c_i r_i .
+ \end{gathered}
+\end{equation}
+于是 $\lambda_i,\mu_i$ 都为正，且对 $i<j$ 有 $[w_i,w_j]>0$。
+把 $\lambda_i w_i$ 作为 \eqref{eq:D} 中权矩阵的列。
+把式 \eqref{eq:D} 中线性映射的两个列向量提升到 $N^4$，所得矩阵的四个 $2\times2$ 块可取为
+\begin{equation}\label{eq:A}
+ A_i(t)=r_i w_i^{\trp}\quad (i\ne3),\qquad
+ A_3(t)=r_3 w_3^{\trp}+t\lambda_4 R_3^{-1}e_2 w_4^{\trp},
+\end{equation}
+其中 $e_2=(0,1)^{\trp}$。
+修正项出现在第三块，是因为 \eqref{eq:v} 中加入的是 $z_8$ 的倍数。
+先左乘 $R_3$ 再取行列式，可得
+\begin{equation}\label{eq:gamma}
+ \det A_3(t)=t\gamma,\qquad
+ \gamma=\frac{\lambda_3\lambda_4[w_3,w_4]}{\det R_3}<0 .
+\end{equation}
+
+\subsection{从母区域到达哪一侧}
+
+用 $N$ 的每个副本的标准基计算 $\ell_i$。
+把 $Q$ 的四个向量提升到 $N^4$，在它们前面依次放入对角子空间的两列基向量和 \eqref{eq:A} 的两列，再取行列式，以此规定 $Q$ 的体积形式。
+置 $\PPm_{ij}(t)=\det(A_i(t)-A_j(t))$。
+对不同的 $i,j$，记其互补指标为 $k,l$，则
+\begin{equation}\label{eq:opposite}
+ \GG_{ij}=\det\begin{pmatrix} I&A_k(t)\\ I&A_l(t)\end{pmatrix}
+       =\PPm_{kl}(t),\qquad \det\GG=\det\PPm(t).
+\end{equation}
+沿选中的两对坐标列展开即得第一个等式，因为交换两个两行块不变号。
+为证最后一个等式，注意四阶零对角对称矩阵的行列式为
+$a^2+b^2+c^2-2ab-2bc-2ca$，
+其中 $a,b,c$ 是三对对边上元素的乘积，例如 $a=\GG_{12}\GG_{34}$。
+把每条边的元素换到对边不改变这三个乘积。
+
+在 $t=0$ 处，有
+\begin{equation}\label{eq:eta}
+ \PPm_{ij}(0)=-c_i c_j(y_i-y_j)^2,\qquad
+ \eta_i=\frac{1}{c_i\prod_{j\ne i}(y_i-y_j)},\qquad
+ \eta_*=\sum_i\eta_i .
+\end{equation}
+在 Lagrange 插值公式中比较三次项系数，得对每个次数不超过二的多项式 $f$ 都有 $\sum_i\eta_i c_i f(y_i)=0$。
+因而 $\PPm(0)\eta=0$ 且 $\sum_i\eta_i A_i(0)=0$。
+另有 $\eta_3<0$ 和 $\eta_*>0$。
+事实上，若 $c_i$ 全取一，则和为零，而现在选的 $c_1$ 把负的第一项减半了。
+$\PPm(0)$ 的每个三阶主子式都是三个负数之积的两倍。
+故秩恰为三，且 $\adj(\PPm(0))=\rho\eta\eta^{\trp}$，其中 $\rho<0$。
+
+将二阶行列式极化，得到
+\[
+ \eta^{\trp}\PPm(t)\eta=
+ 2\eta_*\sum_i\eta_i\det A_i(t)-2\det\left(\sum_i\eta_i A_i(t)\right).
+\]
+末项中的矩阵在零点为零，故该项在零点的导数也为零。
+再用只有第三块随 $t$ 变化这一事实，得到
+\begin{equation}\label{eq:sign}
+ \left.\frac{d}{dt}\det\GG\right|_{t=0}
+ =\rho\,\eta^{\trp}\PPm'(0)\eta
+ =2\rho\,\eta_*\eta_3\gamma<0.
+\end{equation}
+由于 $\det\GG$ 在零点取零值，由引理 \ref{lem:gram}，对充分小的每个 $t>0$，打开第四道边界后都没有实补全。
+
+\begin{proof}[定理 \ref{thm:main} 第 \textup{(i)} 条的证明]
+选取一个这样的 $t$。
+在商空间中局部连续地选基，严格负号就在邻近的 $D$ 处保持。
+由引理 \ref{lem:reach}、\ref{lem:open}，$\Dl(\R)$ 中有一片非空开集包含在 $\partial_{F_{13}}S_{13}$ 中，且行列式在其上始终为负。
+由引理 \ref{lem:missing}，它在 $F(\R)$ 本身也是开集。
+所以 \eqref{eq:rec} 保留这片开集，并使它包含在 $\Int_{F(\R)}S_F$ 中。
+其维数是 $\dim_{\R}\Gr(2,6)(\R)=8$。
+引理 \ref{lem:flag} 则给出了十二维开片。
+
+如果八维开片上的点有十二维流形坐标图，就得到从 $\R^{12}$ 的非空开集到 $\R^8$ 的连续单射。
+把它限制到九维仿射截面内的一个小八维球面上。
+由 Borsuk--Ulam 定理 \cite{borsuk}，必有一对对径点的像相同，矛盾。
+这条证明不依赖正规性或留数约定。
+\end{proof}
+
+\section{非正规性与正规化的影响}\label{sec:normal}
+
+\subsection{不连通的纤维}
+
+以下论证从引理 \ref{lem:image} 出发。
+它不需要实退化、式 \eqref{eq:sign} 的符号或流形公理。
+
+\begin{proof}[定理 \ref{thm:main} 第 \textup{(ii)} 条的证明]
+取二维复空间 $A$，把 $H$ 识别为 $A^3$，前三个 $L_i$ 分别为坐标因子，$L_4$ 为对角子空间。
+这是可行的，因为 $L_4$ 到每个因子的投影都是同构。
+在 $A$ 的一组基下置
+\begin{equation}\label{eq:kernel}
+ N_0=\diag(3,4),\qquad g(a,b,c)=(b-2a,c-N_0a),\qquad D_*=\ker g .
+\end{equation}
+在 $H/D_*\simeq A\oplus A$ 中，$L_2,L_3$ 的像是两个坐标平面，$L_1,L_4$ 的像分别是 $N_0/2$ 和 $N_0-I$ 的图像。
+四个块到商空间的映射都是单射。
+
+与两个坐标平面都非平凡相交的二平面必形如 $\ell\oplus m$，其中 $\ell,m\subset A$ 为直线。
+要再与两个图像平面非平凡相交，必须且只须
+\[
+ m=(N_0/2)\ell=(N_0-I)\ell.
+\]
+矩阵 $(N_0-I)^{-1}N_0/2$ 有两个不同的特征值 $3/4,2/3$。
+因此恰有两条特征线可选。
+由 \eqref{eq:incidence}，这已经穷尽了 $Y_{D_*}$ 上的纤维。
+复数域上有限型的纤维若只有两个闭点，就必为零维，故其底空间恰由两个孤立点构成。
+
+若适当态射在某点的纤维有限，就能在该点的一个开邻域上限制为有限态射 \cite[Tag 02UP]{stacks}。
+假如 $F$ 正规，$\pi$ 的这个有限双有理限制必为同构 \cite[Tag 0AB1]{stacks}。
+事实上，相应仿射坐标环同处一个函数域，且上方的环整于下方的整闭整环。
+两点纤维排除了同构的可能。
+这里既不需要 $\Gamma$ 正规，也不需要 $Y_{D_*}$ 落在指定实区域中。
+\end{proof}
+
+这与 A.2 通常的假设矛盾。
+ABL 在第 5.3 节对边界曲线使用了正规性，又在第 5.3.1 节讨论了放宽这一要求的例子。
+单凭非正规性，尚不能判定某一具体留数公式是否失效。
+只要保留 A.1 的实点规则和流形要求，第 \ref{sec:gram} 节的论证在放宽正规性后依然成立。
+
+\subsection{换到正规化空间之后}
+
+\begin{lemma}\label{lem:branches}
+在引理 \ref{lem:gram} 中 Gram 行列式非零的每个 $Y_{D_0}$ 处，$F$ 的约化复解析芽同构于下列集合在原点的芽，
+\begin{equation}\label{eq:germ}
+ \C^8\times\bigl((\C^4\times\{0\})\cup(\{0\}\times\C^4)\bigr)
+\end{equation}
+在相应的开图上，关联投影就是正规化。
+若实二平面 $D_0$ 处的行列式为负，则正规化空间中没有实点映到 $Y_{D_0}$。
+\end{lemma}
+
+\begin{proof}
+选取分裂 $E=U\oplus H$ 和 $H=D_0\oplus K$，若 $D_0$ 为实平面就取实分裂。
+附近的四平面唯一写为
+\[
+ Y=D\oplus\{u+R(u):u\in U\},\qquad
+ H=D\oplus K,\qquad R\in\Hom(U,K).
+\]
+这里 $D=Y\cap H$ 在一张八维图中变化。
+补全必形如 $D\oplus T$，其中 $T\subset K\simeq H/D$ 为横截二平面，且 $\im R\subset T$。
+反过来这样的 $D\oplus T$ 也一定是补全。
+
+把参数 $D$ 限制到 $\det\GG\ne0$ 的 Zariski 开集。
+引理 \ref{lem:gram} 中的正交补构成带非退化二次型的秩二向量丛。
+其中的迷向线给出底空间的有限 étale 二重覆盖。
+局部选取一个非迷向点作为无穷远点后，覆盖就由一个首项系数可逆且判别式非零的二次方程给出。
+设 $\mathcal T$ 是覆盖上的横截平面族。
+在所选图上，$\Gamma$ 是向量丛 $\Hom(U,\mathcal T)$，因而光滑。
+把环境坐标图拉回到二重覆盖，条件 $\im R\subset T$ 使这个向量丛成为其中的闭子簇。
+所以 $\pi$ 在这里是有限的。
+正规簇到像的有限双有理态射就是正规化，这由公共函数域内的整闭包刻画立即得到。
+
+在复解析拓扑下局部拆开二重覆盖。
+两个平面 $T_+(D),T_-(D)$ 互补，分别选局部标架，就把 $R$ 分成两组各四个独立坐标。
+属于 $F$ 等价于其中一组坐标全为零。
+这证明了 \eqref{eq:germ}。
+行列式为负时，复共轭交换两个横截平面。
+若实映射 $R$ 的像包含在其中一个平面内，就也包含在另一个平面内，故 $R=0$。
+该实点上方的两点都不是实点。
+行列式为正时，两个平面都是实的，选取实局部标架便得到将 \eqref{eq:germ} 中 $\C$ 换成 $\R$ 的并集。
+
+\end{proof}
+
+尽管局部复解析芽分裂，整体复簇 $F$ 仍不可约。
+$\pi$ 与正规化的等同仅在上述开集上使用。
+特别地，若先换到正规化空间取实点，第 (i) 条所用的八维开片就消失了。
+在正规化空间上递归、只在光滑实部取内点或只保留满维部分，都会改变 \eqref{eq:rec} 的输入。
+本文没有判定这些变体。
+有关正规性和修改空间的其他处理，见文献 \cite[注 3]{invitation} 和 \cite[第 7 节]{icm}。
+\section{有理数证书及其范围}\label{sec:certificate}
+
+对正外部矩阵的一个开集，还可以用另一种办法核查实点障碍。
+这里使用两个不同的标架，一个对应打开的第四道边界，另一个对应闭合的第四道边界。
+本节写出算术计算及从标架过渡到邻域的论证，并说明哪些断言无需把典范形式的理论形式化就可以检验。
+
+\subsection{同一外部矩阵上的两个标架}
+
+取 $Z_0$ 的前八行为 $I_8$，末两行为
+\begin{equation}\label{eq:sample}
+ \begin{aligned}
+ z_9&=(-9,8,-7,6,-5,4,-3,2),\\
+ z_{10}&=(-8,7,-6,5,-4,3,-2,1).
+ \end{aligned}
+\end{equation}
+删去第 $i<j$ 两行后，余下各行的有序行列式为 $j-i$。
+例如，行向量之间有以 $(-1)^{i-1}(a-i+1)$ 为系数的线性关系，其中 $1\leq i\leq10$，$a$ 任意。
+由互补子式恒等式即得上述差值，比例因子由删去第 $9,10$ 行确定。
+取 $a_i=x_i=1$、$b_i=5-i$、$t_i=0$ 时，分母括号为 $8$，四个分子关于 $t_1,\ldots,t_4$ 的一阶导数矩阵为 $8I_4$。
+
+在式 \eqref{eq:leaf} 中令全部 $x_i=1$，分别取
+\begin{equation}\label{eq:frames}
+ W_+=\begin{pmatrix}4&2&2&2\\6&7&11&15\end{pmatrix},\quad t=\tfrac12,
+ \qquad
+ W_0=\begin{pmatrix}1&1&1&1\\0&1&2&4\end{pmatrix},\quad t=0 .
+\end{equation}
+两矩阵的所有有序二阶子式严格为正，每列首项也为正。
+式 \eqref{eq:leafinverse} 中前两个残差向量的行列式 $[R_1,R_2]$ 分别为 $6144,384$。
+标架末两列的行列式分别为 $68,16$。
+
+对 $W_+$，标架为
+\[
+ \begin{pmatrix}
+ -22&26&-16&16&-8&9\\
+ -189&171&-128&112&-64&127/2
+ \end{pmatrix}.
+\]
+用末两列把标架归一化为 $[E_0\mid I_2]$。
+在列向量约定下，商映射把 $(b,c)\in\R^4\oplus\R^2$ 映到 $b-E_0^{\trp}c$。
+前两块成为两个坐标二平面。
+对另外两块，分别把投影后的两根生成向量排成两列，分成上、下矩阵 $L,R$ 后计算 $RL^{-1}$。
+所得两个图像矩阵为
+\begin{equation}\label{eq:graph}
+ A=\frac1{72}\begin{pmatrix}37&-13\\-11&35\end{pmatrix},\qquad
+ B=\frac1{171}\begin{pmatrix}67&-24\\-12&63\end{pmatrix}.
+\end{equation}
+二者均可逆。
+存在实公共横截线等价于 $B^{-1}A$ 有实特征线。
+但
+\[
+ B^{-1}A=\frac1{1656}
+ \begin{pmatrix}2067&21\\-293&2189\end{pmatrix},\qquad
+ (\operatorname{tr}(B^{-1}A))^2-4\det(B^{-1}A)=-\frac{152}{42849}.
+\]
+判别式严格为负。
+
+固定由 $W_0$ 在 $x_i=1$、$t=0$ 时得到的六列 $d_1,\ldots,d_6$。
+保持 $t=0$，把第四个比值 $r$ 视为从这六列反求的未知量。
+沿用前面的记号，令 $R_3=a_6d_5-a_5d_6$、$b_3=[d_5,d_6]$，其中 $a=u+rv$。
+将 \eqref{eq:leafinverse} 代入 $[R_3,w_4]=b_3$，在第二个标架处得到相容性多项式
+\begin{equation}\label{eq:poly}
+ K(r)=b_1[R_3,R_2]-b_2[R_3,R_1]-b_3[R_1,R_2]=64(1-r^2)
+\end{equation}
+根 $r=1$ 为单根，在外部数据和标架作小扰动后仍有邻近的正根。
+其他严格条件也都保持。
+因此，闭合第四道边界的参数族也覆盖包含 $U$ 的平面族中的一片八维开集。
+取 $t=0$，使用 \eqref{eq:core} 的极限标架。
+由引理 \ref{lem:flag} 在 $j=4$ 时的结论，每个逼近点都在 $S_F$ 内，由闭性，其极限也在 $S_F$ 内。
+
+这两个标架共用一张坐标图。
+以 $\bb{z_3,\ldots,z_8}$ 代表商空间 $H$，取 $K=\bb{pz_3,\ldots,pz_6}$。
+取主元列 $1,2,7,8$，自由列 $3,4,5,6$，两个中心点处的子式 $68$ 和 $16$ 保证这一选择可行。
+按引理 \ref{lem:branches} 的记号，自由块为
+$\bigl(\begin{smallmatrix} R^{\trp}\\ E_0\end{smallmatrix}\bigr)$，其中 $[E_0\mid I_2]$ 表示随参数变化的 $D$。
+在刚得到的中心开片上消失的多项式，当 $R=0$ 时对所有 $E_0$ 都消失。
+于是这张图中整个中心平面族都在 $F$ 中，包括\emph{第一个}标架附近的点。
+这一步只给出复簇中的包含关系，不能由此推断全部中心平面都属于 $S_F$。
+
+\subsection{用坐标约束附近的全部实点}
+
+为便于核查，下面不用适当性证明反向包含。
+在引理 \ref{lem:branches} 的图中，令 $x$ 为 $U$ 的任一基向量在 $R$ 下的像。
+对 $w\in K$，考虑下列关于 $w$ 的四个线性方程的左端，
+\begin{equation}\label{eq:rank}
+ M(x)w=\bigl(\operatorname{vol}(x\wedge w\wedge\ell_i)\bigr)_{i=1}^4 .
+\end{equation}
+在定义 $F$ 的稠密参数族中，凡商空间坐标有定义的点，$x$ 都属于一个公共横截二平面，这个平面内的每个向量 $w$ 都在核中。
+因此 $M(x)$ 的所有三阶子式都为零。
+各系数是图坐标的有理函数，清去分母后，这些等式延伸到图内的整个 $F$。
+这里需要商图在稠密族的一个稠密开子集上有定义。
+由前面的延拓，第一标架所对应的点已经在 $F$ 中，且各分母在那里非零，故这样的开集确实存在。
+
+对邻近的实点，若 $x\ne0$，实核至少二维且包含 $x$。
+再在核内取一个与它独立的向量，便由 \eqref{eq:rank} 得到实公共横截线。
+这与从 \eqref{eq:graph} 算出的判别式在附近仍严格为负矛盾。
+所以两个中心基向量的像都为零。
+在这个邻域内，自由块下方的八个坐标可以区分 $F$ 的任意两个不同实点。
+
+上述计算对 $\R^{80}$ 中 $Z_0$ 的一个欧氏邻域内的所有 $Z$ 都有效。
+先右乘前八行构成的方阵的逆，这一运算在 $Z_0$ 附近连续且保持正性。
+由于各分母非零、各符号条件严格且上述根为单根，两个标架邻域与归一化的末两行可以同时变化。
+由引理 \ref{lem:open} 和 \ref{lem:reach}，第一个标架附近的中心开片落在上一层的相对边界上。
+上述坐标计算说明它在 $F(\R)$ 中也是开集，故由 \eqref{eq:rec} 进入 $S_F$ 的相对内点集。
+引理 \ref{lem:flag} 给出复维数十二，再用前面的 Borsuk--Ulam 论证即可。
+孤立的单个矩阵不足以排除题面的 Zariski 一般量词。
+对每个正矩阵都成立的结论来自第 \ref{sec:gram} 节。
+
+\subsection{仿射图内的必要条件}\label{sec:scope}
+
+取任意可逆的 $(k+4)\times(k+4)$ 实矩阵 $B$，并以 $e$ 指定 $k$ 个主元列与四个自由列的位置及顺序。
+记按此列序排布的 $[I_k\mid y]$ 为 $G_e(y)$。
+以 $\mathcal C_{k,n}$ 表示所有有序最大子式非负的满秩 $k\times n$ 行标架组成的集合。
+考察图中的区域
+\begin{equation}\label{eq:necessary}
+ S_{B,e}(Z)=\{y\in\R^{k\times4}:\exists\, C\in\mathcal C_{k,n},
+ \ \Row(CZ)=\Row(G_e(y)B)\}.
+\end{equation}
+在仿射空间内，用 $\mathcal R_d(V,S)$ 表示如下要求。
+$V$ 的复维数为 $d$，$S\subset V(\R)$ 是闭半代数集，等于其相对内点集的闭包，且该内点集有以 $\R^d$ 为模型空间的图册。
+若 $d>0$，还要求由 \eqref{eq:rec} 得到的\emph{每一个}子对都满足 $\mathcal R_{d-1}$。
+在某张图内允许实区域为空。
+记 $\mathcal N_{k,n}(Z)$ 为对上述每组 $B,e$ 都满足 $\mathcal R_{4k}(\C^{4k},S_{B,e}(Z))$ 的条件。
+
+由 A.1 和 (P1) 可以推出这一必要条件。
+事实上，在 Grassmann 仿射开图上作限制，与在其中取相对内点和相对闭包可交换。
+取复 Zariski 闭包同样与限制到 Zariski 开集可交换。
+不可约分量的非空限制仍不可约、维数不变，且恰好给出图内的所有不可约分量。
+图册可以限制到开集上，半代数区域在图内的归属则由有限个实多项式的符号决定。
+归纳即得所需蕴含。
+这一步与典范形式的选择无关。
+
+\input{scope-zh}
+
+\section{与已有工作的关系}\label{sec:literature}
+
+在 \eqref{eq:D} 中取 $t=0$，得到四对成比例的列，对应文献 \cite[例 4.5]{lamcell} 和 \cite[例 13.12]{gl} 中投影次数为二的四质量盒。
+四线 Schubert 问题也见于散射振幅计算 \cite{yang}。
+这里的贡献是将这种几何结构定位到更大振幅体的实际第四层边界上，证明对每个正矩阵 $Z$，上一层实区域都能到达无实补全的一侧，并刻画所选分量的局部结构。
+即使借助文献 \cite{lm} 一类工具列出了可能的分层，也仍须检验相对内点条件。
+
+BCFW 剖分 \cite{eltt} 及其圈级推广 \cite{galashin}、文献 \cite{juan} 中的拓扑结果和闭球定理 \cite[定理 1.1]{ball} 各自考察了不同性质。
+一个闭球的递归代数边界可以有奇点。
+仅凭文献 \cite{genus} 的正亏格结果还不能排除原始公理。
+文献 \cite[定理 B]{kps} 中的正几何定理处理的是 $m=2$ 和一般正外部数据。
+本文的反例在 $m=4$ 的树级情形。
+它没有计算新的振幅，也没有排除具有预期顶层极点的振幅形式。
+
+\input{reference}
+\end{document}

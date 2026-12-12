@@ -1,0 +1,832 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\newif\ifchinese
+\chinesefalse
+\newif\ifbrief
+\brieffalse
+\newcommand{\metatitle}{Four walls of the tree amplituhedron}
+\newcommand{\metasubject}{A counterexample to recursive positive geometry for all positive 10 by 8 external matrices}
+\newcommand{\runningtitle}{Four walls of the tree amplituhedron}
+\newcommand{\runningtopic}{Recursive positive geometry}
+\input{format}
+\begin{document}
+\paperhead{Four walls of the tree amplituhedron}{A counterexample to recursive positive geometry}
+
+\begin{summarytext}
+For every real $10\times8$ matrix with positive ordered maximal minors, we follow four successive boundaries of the tree amplituhedron $\A_{10,4,4}$ to a complex irreducible variety $F$ of dimension twelve.
+The prescribed real interior of this fourth boundary contains open sets of dimensions twelve and eight.
+The smaller set lies where four lines in projective three-space have two conjugate transversals and no real one.
+We prove that this set is reached from the preceding thirteen-dimensional region and is open in the entire real locus of $F$.
+This violates the manifold axiom of Arkani-Hamed, Bai and Lam, even if one drops their usual normality assumption.
+A separate two-point fiber proves that $F$ is nonnormal.
+We describe the two local branches and show that the normalization has no real point over the eight-dimensional patch.
+\end{summarytext}
+
+\section{The question and the obstruction}\label{sec:statement}
+
+The tree amplituhedron was introduced to encode scattering amplitudes geometrically \cite{at}.
+The proposed positive geometry asks for more than a differential form on the ambient Grassmannian.
+Each irreducible algebraic boundary must carry its own real region, and the same test applies again to that pair.
+We show that the real topology required by this recursion can fail already at depth four.
+
+For $k\geq 1$ and $n\geq k+4$, call $Z\in\R^{n\times(k+4)}$ \emph{positive} if every ordered maximal minor is strictly positive.
+The symbols $\Gr_{\geq0}$ and $\Gr_{>0}$ refer to real planes admitting a full row frame with all ordered maximal minors nonnegative and positive, respectively.
+Put
+\begin{equation}\label{eq:atlas}
+ X=\Gr(k,\C^{k+4}),\qquad
+ \A_{n,k,4}(Z)=\{\Row(CZ):\Row(C)\in\Gr_{\geq0}(k,n)\}\subset X(\R).
+\end{equation}
+The precise assertion in Problem~6 of the Theoretical Physics Research Atlas \cite{atlas} is that \emph{for each} such $(k,n)$ there exists a nonempty real Zariski open subset of the full matrix space on which \emph{every positive} $Z$ yields a positive geometry in the sense of \cite[\S2.1 and Appendix~A]{abl}.
+An orientation is chosen on the interior.
+
+\subsection{Which real points enter the recursion?}
+
+We spell out the relevant part of the definition.
+Let $V$ be an irreducible complex projective variety defined over $\R$, of complex dimension $d$, and let $S\subset V(\R)$ be closed and semialgebraic.
+Here $V(\R)$ consists of \emph{all} real solutions of the defining equations, with their ordinary topology.
+Write
+\begin{equation}\label{eq:rec}
+ \begin{gathered}
+  S^\circ=\Int_{V(\R)}S,\qquad
+  \partial_V S=S\setminus S^\circ,\qquad
+  \partial_{\mathrm{alg}} S=\overline{\partial_V S}^{\,\Zar,\C},\\
+  S_D=\overline{\Int_{D(\R)}\bigl(D(\R)\cap\partial_V S\bigr)}^{\,\Euc}.
+ \end{gathered}
+\end{equation}
+The last line is used for each irreducible component $D$ of $\partial_{\mathrm{alg}} S$ of codimension one in $V$.
+The closure in that line is taken in $D(\R)$.
+Call $(D,S_D)$ a child.
+One can perform these set operations without assuming in advance that the pairs are positive geometries.
+
+Appendix~A.1 of Arkani-Hamed, Bai and Lam (ABL) requires $S^\circ$ to be an oriented real manifold of dimension $d$ and $\overline{S^\circ}=S$.
+Axiom (P1) requires every child to be a positive geometry of dimension $d-1$.
+Axiom (P2) asks for a unique nonzero rational top form, with only simple poles on the boundary divisors, the prescribed residues there and no further singularities.
+In the convention of ABL Appendix~A.3 the term at a pole is $\omega'\wedge dz/z$, with residue $\omega'$.
+A signed point carries $+1$ or $-1$.
+Appendix~A.2 makes normality of the complex variety a standing assumption, while expressly contemplating relaxations.
+We separate the two issues.
+
+\begin{theorem}\label{thm:main}
+For every positive $10\times8$ matrix $Z$, there exists a chain of four children of $(\Gr(4,\C^8),\A_{10,4,4}(Z))$ under \eqref{eq:rec}.
+Their complex dimensions are $15,14,13,12$.
+Write $(F,S_F)$ for the last pair.
+\begin{enumerate}[label=\textup{(\roman*)}]
+ \item The interior $\Int_{F(\R)}S_F$ contains nonempty relatively open patches homeomorphic to open subsets of $\R^{12}$ and $\R^8$, respectively.
+ \item The complex variety $F$ is not normal.
+\end{enumerate}
+\end{theorem}
+
+Part~(i) alone contradicts A.1 and (P1), for every orientation.
+Part~(ii) gives an independent obstruction under the usual A.2 convention.
+Positive matrices form a nonempty Euclidean open set, as seen from the rows $(1,s,\ldots,s^7)$ at ten increasing real values of $s$.
+A real polynomial vanishing on this open set vanishes identically.
+Thus no nonempty real Zariski open set for $(k,n)=(4,10)$ avoids the counterexamples.
+
+\subsection{Where the smaller open set comes from}
+
+At each step we set one bracket with labels
+\begin{equation}\label{eq:labels}
+ (1,2,3,4),\quad(1,2,5,6),\quad(1,2,7,8),\quad(1,2,9,10)
+\end{equation}
+to zero on the preceding real region.
+A rational coordinate chart proves that these are successive boundaries.
+On the fourth component we record a four-plane in a six-dimensional quotient.
+At special points this record is no longer unique.
+The choices become the common transversals to four projective lines.
+If the two choices are nonreal and conjugate, a real point of the original component can survive even though neither choice is real.
+The main step is proving that a whole open set of these points lies on the \emph{preceding real boundary}.
+
+Sections~\ref{sec:wall} and~\ref{sec:incidence} identify the common component.
+Sections~\ref{sec:reach} and~\ref{sec:gram} prove~(i).
+Section~\ref{sec:normal} proves~(ii) directly from the common construction and then explains normalization.
+Section~\ref{sec:certificate} gives a rational example and specifies the scope of the formal calculations.
+\section{A chart for four successive boundaries}\label{sec:wall}
+
+Fix a positive $10\times8$ matrix with rows $z_1,\ldots,z_{10}$.
+All complex spaces below have the indicated real structures.
+Put $E=\C^8$, $X=\Gr(4,E)$, $\A=\A_{10,4,4}(Z)$ and set
+\begin{equation}\label{eq:blocks}
+ \begin{gathered}
+ U=\bb{z_1,z_2},\qquad H=E/U,\qquad p:E\longrightarrow H,\\
+ P_i=(2i+1,2i+2),\quad I_i=(1,2,P_i),\quad
+ L_i=\bb{pz_{2i+1},pz_{2i+2}}\quad(1\leq i\leq4).
+ \end{gathered}
+\end{equation}
+Every three of the two-planes $L_i$ sum directly to $H$.
+We refer to $1,2$ as the central pair and to the four $P_i$ as the leaves.
+
+\subsection{An inequality for every preimage}
+
+The projection defining $\A$ is everywhere defined.
+To see this, take the positive decomposable eight-vector of the column space of $Z$.
+Contraction of a positive decomposable $r$-vector by $(1,-\epsilon,\epsilon^2,\ldots)$ gives a positive decomposable $(r-1)$-vector in the same space for sufficiently small $\epsilon>0$.
+Indeed, at a fixed $(r-1)$-set the first term comes from the least missing index $j$.
+Its insertion sign is $(-1)^{j-1}$, canceling the sign in the covector.
+There are only finitely many coordinates to check.
+Iterating to $r=4$ gives an $8\times4$ matrix $Q$ with all four-row minors of $ZQ$ positive.
+Thus $\det(CZQ)>0$ by Cauchy--Binet for every full nonnegative frame $C$.
+The nonnegative Grassmannian is compact, and the image is closed and semialgebraic by continuity and semialgebraic projection.
+
+For a four-set $I$ in increasing order, let $\br{I}$ denote the determinant obtained by stacking the rows $Z_I$ below a frame of $Y$.
+On $\br{3456}\ne0$ the quotients
+\begin{equation}\label{eq:q}
+ q_i(Y)=\frac{\br{I_i}}{\br{3456}}
+\end{equation}
+are independent of the frame.
+For any $I$ consisting of two disjoint adjacent pairs without wraparound,
+\begin{equation}\label{eq:cb}
+ [CZ;I]=
+ \sum_{\substack{|T|=4\\T\cap I=\varnothing}}
+ \Delta_T(C)\,\Delta_{T\cup I}(Z).
+\end{equation}
+In putting $(T,I)$ in order, each element of $T$ crosses an even number of elements of $I$.
+In particular every $q_i$ is nonnegative on the part of $\A$ in the chart.
+This tests a point against \emph{all} nonnegative preimages.
+
+\subsection{A source with four signed parameters}
+
+Take $a_i,x_i>0$ and $b_1/a_1>b_2/a_2>b_3/a_3>b_4/a_4>0$.
+The $i$th row of $C(0)$ has the following entries, with zeros elsewhere,
+\begin{equation}\label{eq:sparse}
+ C(0)_{i,\{1,2\}}=(-1)^{i-1}(a_i,b_i),\qquad
+ C(0)_{i,P_i}=(1,x_i).
+\end{equation}
+A four-minor using both columns of a leaf vanishes.
+All other four-minors are positive.
+With one central column its Laplace sign cancels the row sign.
+With two central columns and missing leaves $i<j$ the signed factor is $b_i a_j-a_i b_j>0$.
+With no central column the matrix of selected columns is diagonal.
+
+For $i$ in increasing order, add $t_i$ times column $s_i$ to column $d_i$, using the current columns at each step.
+Call the resulting matrix $C(t)$.
+The last column of the following table gives exact minors, valid even for signed $t$ and with the other three operations present.
+\begin{equation}\label{eq:table}
+ \begin{array}{cccc}
+  i &(s_i,d_i)& T &\Delta_T(C(t))\\ \midrule
+  1 &(4,5)&\{5,6,7,9\}&t_1 x_1 x_2\\
+  2 &(5,4)&\{3,4,7,9\}&t_2\\
+  3 &(8,9)&\{3,5,9,10\}&t_3 x_3 x_4\\
+  4 &(9,8)&\{3,5,7,8\}&t_4
+ \end{array}
+\end{equation}
+For example, on rows $1,2$ the updated columns $4,5$ form the matrix
+$\bigl(\begin{smallmatrix}x_1(1+t_1t_2)&x_1t_1\\ t_2&1\end{smallmatrix}\bigr)$.
+Rows $3,4$ have the same pattern on columns $8,9$.
+The table follows by expansion.
+Also $\Delta_{1279}=b_1a_2-a_1b_2$ throughout.
+
+For $t_i\geq0$ all four operations preserve nonnegativity, since an adjacent replacement in a minor preserves order or repeats a column.
+Hence the denominator in \eqref{eq:q} is positive in the frame $C(t)Z$ by the $1279$ term.
+Write $N_i(t)=[C(t)Z;I_i]$.
+Then
+\begin{equation}\label{eq:factor}
+ N_i(t)=t_i\,N_i(t_1,\ldots,t_{i-1},1,t_{i+1},\ldots,t_4).
+\end{equation}
+In a minor disjoint from $I_i$, row $i$ can contribute only in column $d_i$.
+That entry is proportional to $t_i$, and after its column is deleted the remaining entries outside $I_i$ are independent of $t_i$.
+This proves \eqref{eq:factor} using \eqref{eq:cb}.
+At every nonnegative $t$ the multiplier is positive by \eqref{eq:table}.
+It stays positive on a neighborhood allowing signed variation of all sixteen parameters.
+
+\subsection{Recovering the sixteen coordinates}
+
+\begin{lemma}\label{lem:chart}
+At every strict choice of $(a,b,x)$ in \eqref{eq:sparse} and every $t\in\R_{\geq0}^4$, the map $(a,b,x,t)\mapsto\Row(C(t)Z)$ admits a rational inverse on a neighborhood.
+In these coordinates the real image $\A$ is locally exactly $\{t_1,t_2,t_3,t_4\geq0\}$.
+\end{lemma}
+
+\begin{proof}
+Divide the rows by the four pivots $1,x_2,1,x_4$ on labels $3,6,7,10$.
+These columns become the identity.
+For $(i,j)=(1,2)$ or $(3,4)$ the four remaining coefficients in the two rows are
+\begin{equation}\label{eq:row}
+ \begin{aligned}
+ u_i&=(a_i,b_i,x_i(1+t_i t_j),x_i t_i),\\
+ u_j&=(-a_j/x_j,-b_j/x_j,t_j/x_j,1/x_j).
+ \end{aligned}
+\end{equation}
+Their directions are the rows with labels $J=1245$ in the first pair and $J=1289$ in the second.
+These are auxiliary labels, distinct from the four walls.
+Both brackets $\br{J}$ are nonzero by \eqref{eq:cb}, since the pivot minor is positive and disjoint from both $J$.
+
+Consequently the four directions $Z_J$ project to a basis of $E/Y$.
+For each pivot label $h$ there is a unique $u$ solving
+\begin{equation}\label{eq:inverse}
+ z_h+u Z_J\in Y.
+\end{equation}
+The solution is rational in a Grassmann chart.
+The resulting four rows span $Y$ near the point in question, since independence is open.
+Writing $u_{i\ell}$ for entry $\ell$ of $u_i$, recover
+\[
+ t_j=u_{j3}/u_{j4},\qquad x_i=u_{i3}-u_{i4}t_j,\qquad
+ t_i=u_{i4}/x_i,\qquad x_j=1/u_{j4}.
+\]
+The first two entries then give $a,b$.
+This constructs a two-sided inverse on open sets, also over $\C$ after restricting to nonzero denominators.
+
+Shrink the real neighborhood so that the core inequalities, the denominator and all four multipliers in \eqref{eq:factor} remain strict.
+A nonnegative $t$ supplies a nonnegative source.
+A negative $t_i$ makes $q_i<0$, excluding every such source by \eqref{eq:cb}.
+\end{proof}
+\subsection{From a chart to a child}
+
+Let $V_j$ be the complex Zariski closure of the strict family with $t_1=\cdots=t_j=0$ and all remaining openings positive.
+Take $V_0=X$ and $S_0=\A$.
+
+\begin{lemma}\label{lem:flag}
+For $1\leq j\leq4$, $V_j$ is an irreducible divisor in the algebraic boundary of $S_{j-1}$ in $V_{j-1}$.
+Define $S_j$ by \eqref{eq:rec} on this divisor.
+In the chart of Lemma~\ref{lem:chart}, around any strict core with $t_1=\cdots=t_j=0$ and all other $t_i\geq0$, the pair is given by
+\begin{equation}\label{eq:face}
+ V_j:\ t_1=\cdots=t_j=0,\qquad
+ S_j:\ t_1=\cdots=t_j=0,\quad t_{j+1},\ldots,t_4\geq0
+\end{equation}
+with $S_j$ on the real locus.
+In particular $\dim_{\C} V_j=16-j$.
+\end{lemma}
+
+\begin{proof}
+The strict real parameters contain an open set of the real coordinate plane cut out by the first $j$ equalities.
+It is Zariski dense in the corresponding complex affine space, since a polynomial zero on a real open set is identically zero.
+Thus $V_j$ is the closure of the rational image of this irreducible space.
+In the open set of the rational inverse it is exactly the indicated coordinate plane.
+Indeed the inverse coordinates vanish there on the dense family, and the direct map sends the coordinate plane wherever defined into $V_j$.
+This also proves the dimension claim and identifies a single component along the entire family.
+
+Assume the local description for the parent.
+With the remaining inequalities strict, setting $t_j=0$ gives a relatively open subset of $V_j(\R)$ on the Euclidean boundary of the parent.
+The full boundary has proper algebraic closure in $V_{j-1}$.
+To check this, describe the semialgebraic parent region on each of finitely many affine charts by finitely many polynomial signs.
+Discard polynomials vanishing identically on the chart of the parent.
+Off the remaining zero sets membership is locally constant.
+The closures of these zero sets form a finite union of proper algebraic subsets of the irreducible parent.
+All parent regions are closed and semialgebraic by \eqref{eq:rec}.
+
+The algebraic boundary consequently contains $V_j$ as a component, since it contains its dense patch and cannot contain the entire parent.
+Taking the relative interior and closure retains the open wall and all its local limits.
+It adds nothing outside the closed parent or outside $V_j(\R)$.
+This proves \eqref{eq:face} by induction from Lemma~\ref{lem:chart}.
+\end{proof}
+
+Write $(F_{13},S_{13})=(V_3,S_3)$ and $(F,S_F)=(V_4,S_4)$, using the dimension in the first subscript.
+We already have a twelve-dimensional patch in $\Int_{F(\R)}S_F$.
+Taking the full intersection of the four bracket equations would give the wrong answer.
+Every $Y$ meeting $U$ nontrivially satisfies them all.
+Choosing a line in $U$ and then a four-plane containing it gives a locus of dimension $1+\dim\Gr(3,7)=13$, since the line is generically unique.
+
+\section{The component as an incidence image}\label{sec:incidence}
+
+Use reduced complex varieties throughout.
+Define
+\begin{equation}\label{eq:incidence}
+ \begin{aligned}
+ M&=\{B\in\Gr(4,H): B\cap L_i\ne0\text{ for }1\leq i\leq4\},\\
+ \Gamma&=\{(B,Y):B\in M,\ Y\in\Gr(4,\inv{B})\},\qquad
+ \pi(B,Y)=Y .
+ \end{aligned}
+\end{equation}
+A \emph{completion} of $pY$ is a $B\in M$ containing $pY$.
+
+\begin{lemma}\label{lem:image}
+The variety $M$ is irreducible of dimension four.
+The map $\pi:\Gamma\to F$ is proper and birational.
+\end{lemma}
+
+\begin{proof}
+Choose a line in each $L_i$.
+Independent lines span a unique $B$.
+Their parameter space is open in $(\PP^1)^4$ and its image has four-dimensional irreducible closure.
+For the dimension, take the lines spanned by
+\[
+ \bar v_i=p(z_{2i+1}+x_i z_{2i+2}),\qquad x_i>0 .
+\]
+Take the two ordered projected rows in each of any two blocks $L_i,L_j$, together with the $\bar v$'s in the remaining blocks.
+These six vectors form a basis of $H$.
+After adjoining $z_1,z_2$, expansion in label order is a sum of positive determinants.
+It follows that the four lines are independent and that their span meets each $L_i$ in the chosen line alone.
+These open conditions recover the parameters.
+
+The kernel of addition $\bigoplus_i L_i\to H$ is two-dimensional and projects isomorphically to each $L_i$.
+A dependent choice of lines is therefore determined by a line in this kernel, and the four lines span a three-space.
+Its extensions to a four-plane form a $\PP^2$.
+This gives a locus of dimension at most three.
+Every component of $M$, however, has dimension at least $8-4=4$ by the four Schubert hypersurface equations in $\Gr(4,6)$.
+Thus no further component occurs.
+
+The incidence variety is a Grassmann bundle over $M$ with fiber $\Gr(4,6)$, hence irreducible and projective of dimension twelve.
+On $Y\cap U=0$ the regular inverse on the image is $B=pY$.
+This open set contains the family \eqref{eq:sparse}, where $pY$ is the span just described.
+The closed image contains $F$ by Lemma~\ref{lem:flag} and equals it by dimension.
+\end{proof}
+
+Both proofs will use the locus
+\begin{equation}\label{eq:center}
+ \Dl=\{Y_D=\inv{D}:D\in\Gr(2,H)\}=\{Y\in X:U\subset Y\}.
+\end{equation}
+At $Y_D$, a completion amounts to a two-plane $B/D$ in the four-space $H/D$ meeting the images of all $L_i$ disjoint from $D$.
+A block meeting $D$ imposes no condition.
+Each active condition is linear in Plücker $\PP^5$.
+At most four such hyperplanes leave at least a projective line, which meets the Klein quadric over $\C$.
+Thus $\Dl\subset F$.
+Here we use the elementary description of $\Gr(2,4)$ by $v\wedge v=0$ for nonzero bivectors $v$, obtained by reducing a skew matrix to two alternating blocks.
+
+\begin{lemma}\label{lem:missing}
+If $D$ is real and has no real completion, then $F(\R)$ coincides locally at $Y_D$ with $\Dl(\R)$.
+\end{lemma}
+
+\begin{proof}
+Every real $Y\in F$ outside $\Dl$ has a real completion.
+For $\dim pY=4$ it is $pY$.
+For $\dim pY=3$ put $J=pY$.
+The line $B/J$ must lie in the intersection of the subspaces $(J+L_i)/J$ for which $J\cap L_i=0$.
+These are all the conditions.
+The system is real and has a nonzero complex solution by Lemma~\ref{lem:image}, hence also a nonzero real solution.
+The compact image $\pi(\Gamma(\R))$ omits $Y_D$.
+Its complement gives a neighborhood where the only real points of $F$ are those of $\Dl$.
+\end{proof}
+
+The lemma gives a local dimension of eight in the \emph{ambient real locus} of the fourth pair.
+It remains to show that the previous boundary reaches an open part of it.
+\section{Reaching an open set from the third pair}\label{sec:reach}
+
+Keep $t_1=t_2=t_3=0$ and write $t_4=t>0$.
+The operation $9\to8$ replaces the fourth leaf vector by one with a component on the preceding leaf.
+Set
+\begin{equation}\label{eq:v}
+ v_i=z_{2i+1}+x_i z_{2i+2}\ (i\leq3),\qquad
+ v_4=z_9+x_4 z_{10}+t z_8,\qquad B_t=\bb{pv_1,\ldots,pv_4}.
+\end{equation}
+For a real $2\times4$ matrix $W=(w_1,\ldots,w_4)$ assume
+$\delta_{ij}=\det[w_i,w_j]>0$ whenever $i<j$.
+Define
+\begin{equation}\label{eq:D}
+ D_t=\im\left(\R^2\longrightarrow H(\R),\quad
+ h\longmapsto\sum_{i=1}^4 (pv_i)\,w_i^{\trp}h\right).
+\end{equation}
+We identify real planes with their complexifications when discussing incidence.
+
+\subsection{Both sides of the real boundary}
+
+\begin{lemma}\label{lem:reach}
+For every $x_i>0$, every such $W$ and every $t>0$,
+\[
+ Y_{D_t}\in\partial_{F_{13}} S_{13}.
+\]
+\end{lemma}
+
+\begin{proof}
+For fixed leaves and opening, the four rows \eqref{eq:sparse} after the operation map to
+\[
+ (-1)^{i-1}(a_i z_1+b_i z_2)+v_i,\qquad i=1,\ldots,4.
+\]
+They span points of $S_{13}$ by Lemma~\ref{lem:flag}.
+The fourth bracket is strictly positive by \eqref{eq:table} and~\eqref{eq:cb}.
+Equivalently $pv_1,\ldots,pv_4$ form a basis of a four-plane $B_t$ disjoint from $L_4$.
+Varying the eight central entries over their strict range gives a real open set of graphs $B_t\to U$ after choosing the displayed lifts.
+It is Zariski dense in $\Gr(4,\inv{B_t})$, so
+\begin{equation}\label{eq:fullfiber}
+ \Gr(4,\inv{B_t})\subset F_{13}.
+\end{equation}
+The inclusion concerns the complex variety. We still have to locate $Y_{D_t}$ in its real region.
+
+For an explicit approach from that region put
+\begin{equation}\label{eq:core}
+ \begin{gathered}
+ A=(\delta_{23},\delta_{13},\delta_{12},0)^{\trp},\qquad
+ B=(0,\delta_{34},\delta_{24},\delta_{23})^{\trp},\\
+ \alpha=A+B,\qquad \beta=2A+B,\qquad
+ a=\alpha/\epsilon,\quad b=\beta/\epsilon\qquad(\epsilon>0).
+ \end{gathered}
+\end{equation}
+For $i<j$ we have $\beta_i\alpha_j-\alpha_i\beta_j=A_i B_j-B_i A_j>0$.
+The middle pair uses $\delta_{13}\delta_{24}-\delta_{12}\delta_{34}=\delta_{14}\delta_{23}$.
+Thus the core is strict.
+The alternating diagonal $\Sigma=\diag(1,-1,1,-1)$ gives $W\Sigma\alpha=W\Sigma\beta=0$ by the three-column relations on $123$ and $234$.
+Replace the four spanning rows by $\epsilon$ times the first two and the two combinations specified by $W$.
+This change of frame has determinant $\epsilon^2\delta_{34}>0$.
+In the limit the first two rows form a basis of $U$ and the last two project to a basis of $D_t$.
+Hence $Y_{D_t}\in S_{13}$ by closedness.
+
+For the excluded side let $\sigma$ negate $z_1$ and fix $z_2,\ldots,z_8$ in the basis of the first eight rows of $Z$.
+It induces the identity on $H$ and fixes every plane containing $U$ as a point of $X$.
+It preserves $\inv{B_t}$, so the reflected approximants belong to $F_{13}(\R)$ by \eqref{eq:fullfiber}.
+In the denominator of $q_4$ the four lower rows are fixed, so reflection changes its sign.
+In the numerator the lower rows include $z_1$, and $\sigma z_9,\sigma z_{10}$ differ from $z_9,z_{10}$ only by multiples of $z_1$.
+The extra sign from $z_1$ cancels the determinant sign, leaving the numerator unchanged.
+Thus $q_4(\sigma Y)=-q_4(Y)<0$ on the approximants.
+They reflect outside $\A$, hence outside $S_{13}$, and still converge to $Y_{D_t}$.
+This proves the relative boundary assertion.
+\end{proof}
+
+\subsection{Openness with a fixed fourth ratio}
+
+\begin{lemma}\label{lem:open}
+Fix any $r=x_4>0$.
+At every choice in Lemma~\ref{lem:reach}, varying $(x_1,x_2,x_3,W,t)$ in any neighborhood produces a neighborhood of $D_t$ in $\Gr(2,H)(\R)$.
+\end{lemma}
+
+\begin{proof}
+Use $pz_3,\ldots,pz_8$ as the ordered basis of $H$.
+Write $u,v$ for the six coordinates of $pz_9,pz_{10}$ and put $a=u+rv$.
+Replacing the $j$th basis vector by either of these two vectors and moving it to the end gives sign $(-1)^{6-j}$ by positivity.
+Thus the odd entries of $a$ are negative and the even entries positive.
+
+Let $d_1,\ldots,d_6\in\R^2$ be the columns of the two-row frame of $D_t$ in \eqref{eq:D}.
+For $1\leq i\leq3$,
+\begin{equation}\label{eq:leaf}
+ d_{2i-1}=w_i+a_{2i-1}w_4,\qquad
+ d_{2i}=x_i w_i+(a_{2i}+t\,\mathbf{1}_{i=3})w_4 .
+\end{equation}
+Write $[b,c]=\det[b,c]$ for two columns.
+For $i=1,2$ set
+\[
+ R_i=a_{2i}d_{2i-1}-a_{2i-1}d_{2i},\qquad
+ b_i=[d_{2i-1},d_{2i}].
+\]
+Then $R_i=(a_{2i}-x_i a_{2i-1})w_i$ is a positive multiple of $w_i$.
+The equations $[R_i,w_4]=b_i$ have independent left sides.
+The inverse formulas are
+\begin{equation}\label{eq:leafinverse}
+ \begin{aligned}
+ w_4&=\frac{b_1 R_2-b_2 R_1}{[R_1,R_2]},&
+ w_i&=d_{2i-1}-a_{2i-1}w_4,\\
+ x_i&=\frac{[d_{2i},w_4]}{[w_i,w_4]}\quad(1\leq i\leq3),&
+ t&=\frac{[w_3,d_6]}{[w_3,w_4]}-a_6 .
+ \end{aligned}
+\end{equation}
+For nearby frames the two equations enforce collinearity of the residual columns in each of the first two pairs.
+The last pair is recovered in the basis $w_3,w_4$.
+This proves \eqref{eq:leaf} for the reconstructed data, with all strict conditions preserved.
+Since $[d_5,d_6]=(a_6+t-x_3a_5)[w_3,w_4]>0$, holding these two columns fixed gives eight free coordinates on the Grassmannian.
+The opening $t$ is allowed to vary.
+\end{proof}
+\section{A real interior of the wrong dimension}\label{sec:gram}
+
+We now produce a point of the open family of Section~\ref{sec:reach} without a real completion.
+The sign computation will work for every positive $Z$.
+
+\subsection{A test using four lines}
+
+Let $D$ be a real two-plane in $H$, and set $Q=H(\R)/D$.
+For each $i$ let $\ell_i\in\bigwedge^2 Q$ be the wedge of the images of an ordered basis of $L_i$.
+A choice of volume form makes exterior multiplication on $\bigwedge^2 Q$ a symmetric pairing of signature $(3,3)$, by grouping complementary basis wedges.
+Write $\GG_{ij}$ for the pairing of $\ell_i,\ell_j$.
+The sign of $\det\GG$ is independent of the four bases and the volume form.
+
+\begin{lemma}\label{lem:gram}
+If $\det\GG\ne0$, there are exactly two complex completions of $D$.
+Their quotient planes in $Q_{\C}$ are complementary.
+When $\det\GG<0$ these two planes are nonreal and conjugate.
+When $\det\GG>0$ both are real.
+\end{lemma}
+
+\begin{proof}
+All $\ell_i$ are nonzero, so each $L_i$ injects into $Q$.
+A projective line meeting the four projected lines is specified by an isotropic line in the orthogonal complement of the $\ell_i$.
+Indeed decomposability is the equation of the Klein quadric and incidence is orthogonality.
+The complement is a nondegenerate two-space.
+Its quadratic form has two simple projective roots over $\C$, and their mutual pairing is nonzero, giving complementary planes.
+If $\det\GG<0$ the four-space spanned by the $\ell_i$ has either one or three negative directions, so the complement is definite.
+If $\det\GG>0$ the four-space has signature $(2,2)$ and the complement has signature $(1,1)$.
+\end{proof}
+
+\subsection{Adapting the data to an arbitrary positive matrix}
+
+Let $N$ be the real kernel of the map $\R^8\to H(\R)$ sending coordinate vectors to $pz_3,\ldots,pz_{10}$.
+All ordered six-minors are positive in the basis of Section~\ref{sec:reach}.
+The complementary minor identity for a kernel shows that the coordinate functionals on $N$ have positive ordered two-minors after alternating sign changes and a choice of orientation.
+Indeed the sign for a complementary pair $j<k$ is a common sign times $(-1)^{j+k}$, by expanding the exterior product in the standard basis.
+The corrected functionals are in order inside an angle of width less than $\pi$.
+The first and last bound such an angle, and the signs with these two place all others inside.
+Choosing their second coordinates positive gives the following form for the original functionals in a basis of $N$,
+\begin{equation}\label{eq:gale}
+ (a,b)\longmapsto(-1)^{j-1}\alpha_j(b-s_j a),\qquad
+ \alpha_j>0,\qquad s_1<\cdots<s_8 .
+\end{equation}
+Let $R_i:N\to\R^2$ be the pair of functionals with indices $2i-1,2i$.
+Then
+\[
+ \det R_i=\alpha_{2i-1}\alpha_{2i}(s_{2i-1}-s_{2i})<0.
+\]
+The block map $(R_1,\ldots,R_4)$ acting separately on four copies of $N$ takes the diagonal copy onto the kernel.
+It identifies $H(\R)$ with $N^4/\diag N$, the four factors mapping to the $L_i$.
+
+Choose
+\begin{equation}\label{eq:choice}
+ \begin{gathered}
+ r_i=(1,y_i)^{\trp},\quad s_{2i-1}<y_i<s_{2i},\quad
+ (\lambda_i,\mu_i)^{\trp}=R_i r_i,\qquad x_i=\mu_i/\lambda_i,\\
+ c=(2,1,1,1),\qquad w_i=c_i r_i .
+ \end{gathered}
+\end{equation}
+Both $\lambda_i,\mu_i$ are positive.
+So are all $[w_i,w_j]$ for $i<j$.
+Use the columns $\lambda_i w_i$ as the weights in \eqref{eq:D}.
+In $N^4$ the two columns lifting the resulting frame have $2\times2$ blocks
+\begin{equation}\label{eq:A}
+ A_i(t)=r_i w_i^{\trp}\quad (i\ne3),\qquad
+ A_3(t)=r_3 w_3^{\trp}+t\lambda_4 R_3^{-1}e_2 w_4^{\trp},
+\end{equation}
+where $e_2=(0,1)^{\trp}$.
+The correction occurs in block three because the term added in \eqref{eq:v} is a multiple of $z_8$.
+Taking determinants after multiplying by $R_3$ gives
+\begin{equation}\label{eq:gamma}
+ \det A_3(t)=t\gamma,\qquad
+ \gamma=\frac{\lambda_3\lambda_4[w_3,w_4]}{\det R_3}<0 .
+\end{equation}
+
+\subsection{The sign on the side reached by the parent}
+
+Use the standard basis in each copy of $N$ to compute $\ell_i$.
+Normalize the volume form on $Q$ by lifting four vectors to $N^4$ and preceding them by the two diagonal basis columns and the two columns of \eqref{eq:A}.
+Set $\PPm_{ij}(t)=\det(A_i(t)-A_j(t))$.
+For distinct $i,j$ with complementary indices $k,l$,
+\begin{equation}\label{eq:opposite}
+ \GG_{ij}=\det\begin{pmatrix} I&A_k(t)\\ I&A_l(t)\end{pmatrix}
+       =\PPm_{kl}(t),\qquad \det\GG=\det\PPm(t).
+\end{equation}
+For the first equality expand along the two coordinate pairs, observing that exchanges of two-row blocks have positive sign.
+For the last equality note that a symmetric zero-diagonal matrix of order four has determinant
+$a^2+b^2+c^2-2ab-2bc-2ca$,
+where $a,b,c$ are the products on opposite pairs of edges, for instance $a=\GG_{12}\GG_{34}$.
+Exchanging each edge with its opposite preserves these products.
+
+At $t=0$ we have
+\begin{equation}\label{eq:eta}
+ \PPm_{ij}(0)=-c_i c_j(y_i-y_j)^2,\qquad
+ \eta_i=\frac{1}{c_i\prod_{j\ne i}(y_i-y_j)},\qquad
+ \eta_*=\sum_i\eta_i .
+\end{equation}
+Comparison of cubic coefficients in Lagrange interpolation gives
+$\sum_i\eta_i c_i f(y_i)=0$ for every polynomial of degree at most two.
+Hence $\PPm(0)\eta=0$ and $\sum_i\eta_i A_i(0)=0$.
+Also $\eta_3<0$ and $\eta_*>0$.
+Indeed the sum would be zero with all $c_i=1$, and the chosen $c_1$ halves the negative first term.
+Every principal three-minor of $\PPm(0)$ is twice a product of three negative entries.
+Thus the rank is three and $\adj(\PPm(0))=\rho\eta\eta^{\trp}$ with $\rho<0$.
+
+Polarizing the determinant of a two-by-two matrix gives
+\[
+ \eta^{\trp}\PPm(t)\eta=
+ 2\eta_*\sum_i\eta_i\det A_i(t)-2\det\left(\sum_i\eta_i A_i(t)\right).
+\]
+The last term has zero derivative at zero, since its matrix vanishes there.
+Only block three varies.
+Consequently
+\begin{equation}\label{eq:sign}
+ \left.\frac{d}{dt}\det\GG\right|_{t=0}
+ =\rho\,\eta^{\trp}\PPm'(0)\eta
+ =2\rho\,\eta_*\eta_3\gamma<0.
+\end{equation}
+As $\det\GG$ starts at zero, the opened family has no real completion for all sufficiently small $t>0$ by Lemma~\ref{lem:gram}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}\textup{(i)}]
+Choose one such $t$.
+The strict sign persists for nearby $D$ by continuity in a local choice of quotient bases.
+Lemmas~\ref{lem:reach} and~\ref{lem:open} give a nonempty open subset of $\Dl(\R)$ contained in $\partial_{F_{13}}S_{13}$ on which the sign stays negative.
+By Lemma~\ref{lem:missing} it is open in $F(\R)$ itself.
+It is therefore retained by \eqref{eq:rec} and lies in $\Int_{F(\R)}S_F$.
+It has dimension $\dim_{\R}\Gr(2,6)(\R)=8$.
+Lemma~\ref{lem:flag} gives the twelve-dimensional open set.
+
+A chart of a twelve-dimensional manifold at a point of the smaller set would give a continuous injection from a nonempty open subset of $\R^{12}$ into $\R^8$.
+Restrict to a small $8$-sphere in a nine-dimensional affine slice.
+The Borsuk--Ulam theorem \cite{borsuk} forces two antipodal points to agree, a contradiction.
+This argument uses no normality or residue convention.
+\end{proof}
+\section{Nonnormality and the effect of normalization}\label{sec:normal}
+
+\subsection{A disconnected fiber}
+
+The following argument starts from Lemma~\ref{lem:image}.
+In particular, it does not require the real degeneration, the sign in \eqref{eq:sign}, or the manifold axiom.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}\textup{(ii)}]
+Identify $H$ with $A^3$ for a complex two-space $A$, with the first three $L_i$ the coordinate factors and $L_4$ the diagonal.
+This is possible because the projection of $L_4$ to each factor is an isomorphism.
+In a basis of $A$ put
+\begin{equation}\label{eq:kernel}
+ N_0=\diag(3,4),\qquad g(a,b,c)=(b-2a,c-N_0a),\qquad D_*=\ker g .
+\end{equation}
+In $H/D_*\simeq A\oplus A$ the images of $L_2,L_3$ are the coordinate planes.
+Those of $L_1,L_4$ are the graphs of $N_0/2$ and $N_0-I$, respectively.
+All four maps to the quotient are injective on the indicated blocks.
+
+A two-plane meeting both coordinate planes has the form $\ell\oplus m$ for lines $\ell,m\subset A$.
+Meeting the graphs requires
+\[
+ m=(N_0/2)\ell=(N_0-I)\ell.
+\]
+The matrix $(N_0-I)^{-1}N_0/2$ has distinct eigenvalues $3/4,2/3$.
+Exactly the two eigenlines occur.
+By \eqref{eq:incidence} this accounts for the whole fiber over $Y_{D_*}$.
+A finite-type complex fiber with just two closed points is zero-dimensional, hence its underlying space consists of two isolated points.
+
+A proper map with finite fiber is finite over a neighborhood of that point \cite[Tag 02UP]{stacks}.
+If $F$ were normal, the finite birational restriction of $\pi$ would be an isomorphism \cite[Tag 0AB1]{stacks}.
+Indeed its affine rings would lie inside the same function field and be integral over an integrally closed domain.
+The two-point fiber rules this out.
+We have used neither normality of $\Gamma$ nor membership of $Y_{D_*}$ in the real region.
+\end{proof}
+
+This contradicts A.2 with its usual assumption.
+ABL apply normality to boundary curves in \S5.3 and discuss a relaxation in \S5.3.1.
+Nonnormality alone says nothing about failure of a particular residue formula.
+The argument in Section~\ref{sec:gram} survives the relaxation as long as the real-point rule and manifold requirement of A.1 are retained.
+
+\subsection{What changes upstairs}
+
+\begin{lemma}\label{lem:branches}
+At every $Y_{D_0}$ with nonzero Gram determinant as in Lemma~\ref{lem:gram}, the reduced complex analytic germ of $F$ is isomorphic to
+\begin{equation}\label{eq:germ}
+ \C^8\times\bigl((\C^4\times\{0\})\cup(\{0\}\times\C^4)\bigr)
+\end{equation}
+at the origin.
+On the corresponding open chart the incidence map is the normalization.
+For real $D_0$ with negative determinant the normalization has no real point above $Y_{D_0}$.
+\end{lemma}
+
+\begin{proof}
+Choose splittings $E=U\oplus H$ and $H=D_0\oplus K$, over $\R$ when $D_0$ is real.
+Nearby four-planes are uniquely written
+\[
+ Y=D\oplus\{u+R(u):u\in U\},\qquad
+ H=D\oplus K,\qquad R\in\Hom(U,K).
+\]
+Here $D=Y\cap H$ varies in an eight-dimensional graph chart.
+A completion has the form $D\oplus T$, where $T\subset K\simeq H/D$ is a transversal two-plane and $\im R\subset T$.
+
+Restrict the base of $D$'s to the Zariski open set with $\det\GG\ne0$.
+The orthogonal complements in Lemma~\ref{lem:gram} form a rank-two vector bundle with nondegenerate quadratic form.
+Its isotropic lines give a finite étale double cover of the base.
+Locally this is just a quadratic with invertible leading coefficient and nonzero discriminant, after choosing a nonisotropic point at infinity.
+Let $\mathcal T$ be the family of transversal planes on the cover.
+On our chart $\Gamma$ is the vector bundle $\Hom(U,\mathcal T)$, so it is smooth.
+Its inclusion in the pullback of the ambient chart to the double cover is closed by the condition $\im R\subset T$.
+Thus $\pi$ is finite there.
+A finite birational map from a normal variety identifies it with the normalization of its image, by integral closure in the common function field.
+
+Split the cover locally in the complex analytic topology.
+The two planes $T_+(D),T_-(D)$ are complementary, so choosing local frames in them gives two independent blocks of four coordinates for $R$.
+Membership in $F$ means that one block vanishes.
+This proves \eqref{eq:germ}.
+When the determinant is negative, conjugation exchanges the two transversal planes.
+A real $R$ with image in one must have image in both, so $R=0$.
+Both points above this real point are nonreal.
+For positive determinant both planes are real, and real local frames give the union in \eqref{eq:germ} with $\R$ in place of $\C$.
+\end{proof}
+
+The global variety $F$ is irreducible, although its local analytic germ splits.
+The description of $\pi$ as normalization here is local.
+In particular the eight-dimensional open set used in part~(i) disappears if one first passes to real points of the normalization.
+Recursing there, taking only smooth real points, or retaining only full-dimensional pieces changes the input to \eqref{eq:rec}.
+Our result leaves those variants open.
+For other treatments of normality and modifications see \cite[Remark~3]{invitation} and \cite[\S7]{icm}.
+\section{A rational certificate and its scope}\label{sec:certificate}
+
+There is a second way to check the real obstruction on an open set of positive matrices.
+It uses two different frames, one on the opened wall and one on the closed wall.
+This section gives the arithmetic and the passage from frames to neighborhoods.
+It also specifies which claims can be tested without a formal theory of canonical forms.
+
+\subsection{Two frames over one external matrix}
+
+Let $Z_0$ start with $I_8$ and end with the rows
+\begin{equation}\label{eq:sample}
+ \begin{aligned}
+ z_9&=(-9,8,-7,6,-5,4,-3,2),\\
+ z_{10}&=(-8,7,-6,5,-4,3,-2,1).
+ \end{aligned}
+\end{equation}
+Deleting rows $i<j$ leaves ordered determinant $j-i$.
+For instance the kernel of the row configuration has the relations with coefficients $(-1)^{i-1}(a-i+1)$, $1\leq i\leq10$, for every $a$.
+The complementary minor identity gives the stated differences, with scale fixed by deleting $9,10$.
+At $a_i=x_i=1$, $b_i=5-i$ and $t_i=0$, the denominator bracket is $8$ and the matrix of first derivatives of the four numerators in $t_1,\ldots,t_4$ is $8I_4$.
+
+In \eqref{eq:leaf} take all four $x_i=1$ and use
+\begin{equation}\label{eq:frames}
+ W_+=\begin{pmatrix}4&2&2&2\\6&7&11&15\end{pmatrix},\quad t=\tfrac12,
+ \qquad
+ W_0=\begin{pmatrix}1&1&1&1\\0&1&2&4\end{pmatrix},\quad t=0 .
+\end{equation}
+Both matrices have strictly positive ordered two-minors and positive first entries in every column.
+The first two residuals of \eqref{eq:leafinverse} give $[R_1,R_2]=6144,384$, respectively.
+The last two frame columns have determinants $68,16$, respectively.
+
+For $W_+$ the frame is
+\[
+ \begin{pmatrix}
+ -22&26&-16&16&-8&9\\
+ -189&171&-128&112&-64&127/2
+ \end{pmatrix}.
+\]
+Normalize it on its last two columns, so its form is $[E_0\mid I_2]$.
+The quotient map sends $(b,c)\in\R^4\oplus\R^2$ to $b-E_0^{\trp}c$ in column coordinates.
+The first two blocks become the coordinate two-planes.
+For each of the other two, put the two projected generators in columns, split them into top and bottom matrices $L,R$ and compute $RL^{-1}$.
+This gives
+\begin{equation}\label{eq:graph}
+ A=\frac1{72}\begin{pmatrix}37&-13\\-11&35\end{pmatrix},\qquad
+ B=\frac1{171}\begin{pmatrix}67&-24\\-12&63\end{pmatrix}.
+\end{equation}
+Both are invertible.
+The transverse line condition is that $B^{-1}A$ have a real eigenline.
+But
+\[
+ B^{-1}A=\frac1{1656}
+ \begin{pmatrix}2067&21\\-293&2189\end{pmatrix},\qquad
+ (\operatorname{tr}(B^{-1}A))^2-4\det(B^{-1}A)=-\frac{152}{42849}.
+\]
+This is an exact negative discriminant.
+
+Fix the six columns $d_1,\ldots,d_6$ obtained from $W_0$ at $x_i=1$ and $t=0$.
+Keeping $t=0$, solve for the unknown fourth ratio $r$.
+In the same notation set $R_3=a_6d_5-a_5d_6$ and $b_3=[d_5,d_6]$, with $a=u+rv$.
+Substituting \eqref{eq:leafinverse} in $[R_3,w_4]=b_3$ gives the compatibility polynomial
+\begin{equation}\label{eq:poly}
+ K(r)=b_1[R_3,R_2]-b_2[R_3,R_1]-b_3[R_1,R_2]=64(1-r^2)
+\end{equation}
+at this second frame.
+The root $r=1$ is simple and stays positive under small changes of the data and frame.
+All the strict conditions persist.
+Thus the closed family also covers an eight-dimensional open set of central planes.
+Use the limiting frame \eqref{eq:core} with $t=0$.
+Each approximant belongs to $S_F$ by Lemma~\ref{lem:flag} with $j=4$, and closedness retains its limit.
+
+Both frames use a single chart.
+Represent $H$ by $\bb{z_3,\ldots,z_8}$ and put $K=\bb{pz_3,\ldots,pz_6}$.
+Use pivot columns $1,2,7,8$ and free columns $3,4,5,6$, justified at the two central points by the minors $68$ and $16$.
+The free block in the notation of Lemma~\ref{lem:branches} is
+$\bigl(\begin{smallmatrix} R^{\trp}\\ E_0\end{smallmatrix}\bigr)$, with $[E_0\mid I_2]$ representing the variable $D$.
+Polynomials vanishing on the open central patch just obtained vanish for all $E_0$ at $R=0$.
+This places the entire central chart in $F$, including points near the \emph{first} frame, without asserting that all of it belongs to $S_F$.
+
+\subsection{A coordinate check on all nearby real points}
+
+For clarity we give the reverse inclusion without using properness.
+In the graph chart of Lemma~\ref{lem:branches} let $x$ be either image under $R$ of a basis vector of $U$.
+For $w\in K$ form the four linear equations in $w$ given by
+\begin{equation}\label{eq:rank}
+ M(x)w=\bigl(\operatorname{vol}(x\wedge w\wedge\ell_i)\bigr)_{i=1}^4 .
+\end{equation}
+On the dense four-wall family where the quotient chart is valid, $x$ belongs to a common transversal plane, and every vector $w$ of that plane is in the kernel.
+Hence all three-minors of $M(x)$ vanish.
+The coefficients are rational in the chart, so clearing denominators extends the identities to $F$ there.
+This argument needs the chart on a dense open subset of the family.
+Nonvanishing of the denominators at the first frame, already placed in $F$ by the preceding continuation, ensures that such a subset exists.
+
+At a nearby real point with nonzero $x$, the real kernel has dimension at least two and contains $x$.
+A second independent vector in it would give a real transversal by \eqref{eq:rank}.
+This is impossible because the negative discriminant computed from \eqref{eq:graph} persists nearby.
+Both images of the central basis vectors therefore vanish.
+The lower eight coordinates separate all real points of $F$ in this neighborhood.
+
+All calculations survive for $Z$ in an ordinary neighborhood of $Z_0$ in $\R^{80}$.
+First right-multiply by the inverse of the leading eight-row block, a continuous operation preserving positivity near $Z_0$.
+The two frame neighborhoods persist jointly with the last two normalized rows by the nonzero denominators, strict inequalities and simple root above.
+By Lemmas~\ref{lem:open} and~\ref{lem:reach}, an open central patch near the first frame lies on the relative boundary of the preceding region.
+The coordinate calculation makes it open in $F(\R)$, so \eqref{eq:rec} puts it in the relative interior of $S_F$.
+Lemma~\ref{lem:flag} gives complex dimension twelve, and the same Borsuk--Ulam argument applies.
+One matrix in isolation would not suffice for the Zariski quantifier.
+The uniform result for every positive matrix follows from Section~\ref{sec:gram}.
+
+\subsection{The necessary condition in an affine chart}\label{sec:scope}
+
+For an invertible real $(k+4)\times(k+4)$ matrix $B$ and a placement $e$ of the $k$ pivot columns and four free columns, write $G_e(y)$ for $[I_k\mid y]$ in that column order.
+Let $\mathcal C_{k,n}$ consist of all full $k\times n$ row frames with nonnegative ordered maximal minors.
+Use the chart region
+\begin{equation}\label{eq:necessary}
+ S_{B,e}(Z)=\{y\in\R^{k\times4}:\exists\, C\in\mathcal C_{k,n},
+ \ \Row(CZ)=\Row(G_e(y)B)\}.
+\end{equation}
+On affine space let $\mathcal R_d(V,S)$ require complex dimension $d$, a closed semialgebraic subset $S\subset V(\R)$ equal to the relative closure of its interior, and an atlas modeled on $\R^d$ on that interior.
+For $d>0$ it also requires $\mathcal R_{d-1}$ for \emph{every} child of \eqref{eq:rec}.
+The empty region in a chart is allowed.
+Let $\mathcal N_{k,n}(Z)$ require $\mathcal R_{4k}(\C^{4k},S_{B,e}(Z))$ for every $B,e$ just described.
+
+This condition is necessary under A.1 and (P1).
+Indeed, restricting to an affine Grassmann chart commutes with relative interiors and relative closures on that open set.
+Complex Zariski closure also commutes with restriction to a Zariski open set.
+The nonempty restrictions of the irreducible components remain irreducible, retain dimension and give exactly the components there.
+An atlas restricts to open subsets, and semialgebraic membership is described in the chart by finitely many real polynomial signs.
+Induction gives the claimed implication.
+It uses no choice of a canonical form.
+
+\input{scope-en}
+
+\section{Relation to earlier work}\label{sec:literature}
+
+The four proportional pairs at $t=0$ in \eqref{eq:D} are the degree-two four-mass box of \cite[Example~4.5]{lamcell} and \cite[Example~13.12]{gl}.
+Four-line Schubert problems also occur in scattering calculations \cite{yang}.
+The contribution here is the placement of that geometry inside an actual four-step boundary of the larger amplituhedron, the proof that the preceding real region reaches the side with no real completion for every positive $Z$, and the local description of the selected component.
+A list of possible strata, such as one might investigate using \cite{lm}, would still require the relative-interior test.
+
+The BCFW triangulation \cite{eltt}, its loop extension \cite{galashin}, the topological results of \cite{juan} and the closed-ball theorem \cite[Theorem~1.1]{ball} concern different properties.
+A ball can have singular recursive algebraic boundaries.
+The positive-genus result of \cite{genus} alone does not obstruct the original axioms.
+The positive-geometry theorem of \cite[Theorem~B]{kps} concerns $m=2$ and generic positive external data.
+Our counterexample is at tree level for $m=4$.
+It neither computes a new amplitude nor precludes an amplitude form with the expected top-level poles.
+
+\input{reference}
+\end{document}

@@ -1,0 +1,125 @@
+% Shared by the article and the standalone note in each language.
+\usepackage[a4paper,left=29mm,right=29mm,top=27mm,bottom=26mm,headheight=15pt,headsep=7mm,footskip=13mm]{geometry}
+\usepackage{fontspec}
+\ifchinese
+  \usepackage[scheme=plain,heading=false,fontset=fandol]{ctex}
+  \setlength{\parindent}{2em}
+\else
+  \setlength{\parindent}{1.4em}
+\fi
+\usepackage{amsmath,amsthm}
+\usepackage{unicode-math}
+\setmainfont{texgyrepagella}[
+  Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,
+  BoldFont=*-bold,BoldItalicFont=*-bolditalic]
+\setsansfont{texgyreheros}[
+  Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,
+  BoldFont=*-bold,BoldItalicFont=*-bolditalic,Scale=MatchLowercase]
+\setmonofont{lmmono10-regular.otf}[ItalicFont=lmmono10-italic.otf,Scale=MatchLowercase]
+\setmathfont{texgyrepagella-math.otf}
+\usepackage{booktabs,array}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{hyperref}
+\usepackage{bookmark}
+\definecolor{ink}{HTML}{122E40}
+\definecolor{accent}{HTML}{00665E}
+\definecolor{quiet}{HTML}{465F6E}
+\newcommand{\loc}[2]{\ifchinese#2\else#1\fi}
+\usepackage{etoolbox}
+\IfFileExists{yurie-thm.sty}{
+  \usepackage{yurie-thm}
+  \ifchinese
+    \patchcmd{\theorem}{Theorem}{定理}{}{\PackageWarning{format}{Check the theorem heading}}
+    \patchcmd{\lemma}{Lemma}{引理}{}{\PackageWarning{format}{Check the lemma heading}}
+  \fi
+}{
+  \theoremstyle{plain}
+  \newtheorem{theorem}{\loc{Theorem}{定理}}[section]
+  \newtheorem{lemma}[theorem]{\loc{Lemma}{引理}}
+  \theoremstyle{definition}
+  \newtheorem{definition}[theorem]{\loc{Definition}{定义}}
+  \theoremstyle{remark}
+  \newtheorem{remark}[theorem]{\loc{Remark}{注}}
+}
+\ifchinese
+  \renewcommand{\proofname}{证明}
+  \renewcommand{\refname}{参考文献}
+  \linespread{1.15}
+\else
+  \linespread{1.045}
+\fi
+\setlist{topsep=4pt,itemsep=3pt,parsep=0pt,leftmargin=1.7em}
+\setlength{\parskip}{1.8pt}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\jot}{4pt}
+\setlength{\abovedisplayskip}{8pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{8pt plus 2pt minus 2pt}
+\raggedbottom
+\widowpenalty=9500
+\clubpenalty=9500
+\displaywidowpenalty=9500
+\setcounter{secnumdepth}{2}
+\titleformat{\section}{\large\bfseries\color{ink}}{\textcolor{accent}{\thesection}}{.7em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{ink}}{\textcolor{accent}{\thesubsection}}{.65em}{}
+\titlespacing*{\section}{0pt}{16pt plus 4pt minus 2pt}{5pt}
+\titlespacing*{\subsection}{0pt}{11pt plus 3pt minus 1pt}{3pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{quiet}\runningtitle}
+\fancyhead[R]{\small\color{quiet}\runningtopic}
+\fancyfoot[C]{\small\color{quiet}\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\small\color{quiet}\thepage}\renewcommand{\headrulewidth}{0pt}}
+\hypersetup{
+  unicode=true,bookmarksopen=true,bookmarksopenlevel=1,
+  colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent,
+  pdfauthor={},pdfcreator={LaTeX},pdftitle={\metatitle},
+  pdfsubject={\metasubject},pdflang={\loc{en}{zh-CN}}}
+\newcommand{\paperhead}[2]{%
+  \thispagestyle{opening}
+  \begin{center}
+    {\color{ink}\fontsize{21pt}{26pt}\selectfont\bfseries #1\par}
+    \vspace{5pt}
+    {\color{accent}\large #2\par}
+  \end{center}
+  \vspace{4pt}}
+\newenvironment{summarytext}
+  {\begin{list}{}{\setlength{\leftmargin}{1.05em}\setlength{\rightmargin}{1.05em}}\item\small\noindent\textbf{\loc{Abstract.}{摘要}}\enspace}
+  {\end{list}\vspace{2pt}}
+\newcommand{\heading}[1]{\par\smallskip\noindent\textbf{\textcolor{ink}{#1}}\enspace}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\software}[1]{\texttt{#1}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\A}{\mathcal{A}}
+\newcommand{\Dl}{\mathcal{D}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\trp}{\mathsf{T}}
+\newcommand{\GG}{\mathsf{G}}
+\newcommand{\PPm}{\mathsf{P}}
+\newcommand{\Zar}{\mathrm{Zar}}
+\newcommand{\Euc}{\mathrm{Eucl}}
+\newcommand{\codim}{\operatorname{codim}}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\GL}{\operatorname{GL}}
+\newcommand{\Int}{\operatorname{Int}}
+\newcommand{\Row}{\operatorname{rowspan}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\adj}{\operatorname{adj}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\spn}{\operatorname{span}}
+\newcommand{\br}[1]{[Y;#1]}
+\newcommand{\bb}[1]{\langle #1\rangle}
+\newcommand{\inv}[1]{p^{-1}(#1)}
+\newcommand{\ct}{\ensuremath{\mathfrak c}}
+\newcommand{\op}{\ensuremath{\mathfrak o}}
+\newcommand{\centerloc}{\mathcal D}
+\newcommand{\rank}{\operatorname{rank}}
