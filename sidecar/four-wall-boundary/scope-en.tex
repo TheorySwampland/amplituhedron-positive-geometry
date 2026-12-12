@@ -22,6 +22,7 @@ Within that real locus it must be the closure of its relative interior.
 Require an atlas modeled on $\R^d$ on that interior.
 Membership must be given by a finite union of systems of homogeneous equations and strict inequalities in real Plücker coordinates.
 A point qualifies if some common nonzero scalar multiple of its coordinates satisfies one of the systems.
+Here the minors may be taken in the original real basis, since a change of basis acts by an invertible real linear map on Plücker coordinates and preserves homogeneous sign descriptions.
 For $d>0$, repeat these requirements on \emph{every} irreducible component of the projective algebraic boundary of dimension $d-1$, with its region from \eqref{eq:rec}.
 Here dimension is the supremum of the lengths of strict chains of nonempty irreducible closed sets in the complex projective point space, with its Zariski topology.
 
@@ -58,6 +59,50 @@ The sign and atlas conditions restrict as in Theorem~\ref{thm:test}.
 Induction gives $\mathcal R_{16}$ in the selected chart from $\mathcal P(Z)$.
 But the proof of \eqref{eq:failure} excludes $\mathcal R_{16}$ in this very chart throughout a neighborhood of $Z_0$.
 The Zariski conclusion follows as before.
+\end{proof}
+
+\subsection{An independent test of normality}\label{sec:normaltest}
+
+Use the same chart with pivots $1,2,7,8$.
+Define $\mathcal L(Z)$ starting with the set \eqref{eq:necessary} in this chart at depth sixteen.
+Require the complex algebraic local ring of the ambient variety to be integrally closed at \emph{every} real point of the variety, whether or not the point belongs to the region.
+At positive depth require in addition a finite polynomial sign description of the region and repeat the test at depth one less on every child of \eqref{eq:rec}.
+At depth zero only the local ring condition remains.
+Semialgebraicity supplies the finite sign descriptions.
+The test is necessary under the usual A.2 convention and (P1).
+It asks for no atlas or density of the interior.
+
+\begin{theorem}\label{thm:normaltest}
+For every $Z$ sufficiently close to $Z_0$ in $\R^{10\times8}$, $Z$ is positive and $\mathcal L(Z)$ fails.
+Every nonempty real Zariski open set of external matrices of this size contains such a counterexample.
+\end{theorem}
+
+\begin{proof}
+If $\mathcal L(Z)$ holds, the two-sided orthant and the successive sign conditions force all four components by Lemma~\ref{lem:flag}.
+We give a local ring computation on the last prime, without using the manifold contradiction.
+Take the central point of the first frame in \eqref{eq:frames} at $Z_0$ and hold its graph coordinates fixed in the leading-row basis as $Z$ varies.
+Call this chart point $p$.
+The continuation from the closed frame in Section~\ref{sec:twoframes} puts $p$ on this prime.
+The two graph pivots of \eqref{eq:graph} remain nonzero there.
+The binary quadratic $\det[Ax,Bx]$ has negative discriminant there, since its discriminant is $\det(B)^2$ times that of $B^{-1}A$.
+
+Let $x=(d,e)^{\trp}$ be the first two coordinates of either of the two free rows coming from $U$.
+On the strict four-wall family generating the prime, the two rows span a plane containing the projected vector $(1,x_1,0,0)^{\trp}$ of the first pair, with $x_1$ the slope of that pair.
+Thus one can choose the row so that $d$ is nonzero at some generating point.
+Where the graph pivots are nonzero, the transversal condition gives
+$\det[Ax,Bx]=a d^2+bde+c e^2=0$ as in Section~\ref{sec:fraction}.
+Here $A,B$ are the variable graphs, and $a,b,c$ are regular near $p$.
+
+For precision, write $bd+2ce=f/h$ and $b^2-4ac=\alpha/\beta$ using real polynomials with denominators nonzero wherever the pivot product $g$ is nonzero.
+Then $g(\beta f^2-\alpha h^2d^2)$ vanishes on the entire generating set, including the points where graph coordinates fail.
+Since $g(p)\ne0$, we can cancel $g$ in the coordinate domain.
+In the fraction field, $f/(hd)$ therefore has square $\alpha/\beta\in\mathcal O_{F,p}$.
+The fourth prime is the complex vanishing ideal of a real generating set, so conjugation preserves both this prime and the maximal ideal at $p$.
+The fraction is integral and fixed by conjugation.
+If the local ring were integrally closed, the fraction would therefore have a real value at $p$.
+The negative discriminant rules this out.
+The pivots, negative discriminant and closed-frame continuation persist jointly near $Z_0$ by Section~\ref{sec:twoframes}.
+This gives the Zariski conclusion.
 \end{proof}
 
 \heading{Scope of machine checking.}
@@ -100,7 +145,9 @@ The first premise is used by \texttt{Boundary.transfer} and the second by \textt
 For the published definition these implications follow on paper from A.1 and (P1).
 Neither formal test imposes orientation, a canonical form or residues.
 
-A separate algebra lemma checks the last contradiction in Section~\ref{sec:fraction} given a domain with compatible evaluation and conjugation, the quadratic relation, a nonzero denominator in the domain and a negative discriminant at the point.
-The geometric construction that realizes these hypotheses for every positive $Z$ is on paper.
+The independent proof of Theorem~\ref{thm:normaltest} is in the namespace \mbox{\texttt{Boundary.Normal}}.
+For every sufficiently near matrix, \mbox{\texttt{open\_non\_normal}} shows that the local ring at the reference point is not integrally closed.
+This gives \mbox{\texttt{normal\_failure}}, the negation of the generic local ring test without any atlas assumption.
+The construction in Section~\ref{sec:fraction} that works for every positive $Z$ is on paper.
 The same is true of the uniform real obstruction, the two-point fiber, the normalization and the singular divisor in Appendix~\ref{sec:divisor}.
 There is no Lean Comparator acceptance of the full statement of Problem~6.
