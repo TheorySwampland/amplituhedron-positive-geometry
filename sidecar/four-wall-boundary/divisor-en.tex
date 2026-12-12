@@ -1,0 +1,115 @@
+\appendix
+\section{A divisor contained in the singular locus}\label{sec:divisor}
+
+Here we continue only the set operations \eqref{eq:rec}, even after a pair has failed A.1.
+The two proofs of Theorem~\ref{thm:main} are complete without this appendix.
+This further result is a paper argument.
+
+\begin{theorem}\label{thm:divisor}
+For every positive $10\times8$ matrix $Z$, four further choices starting at $(F,S_F)$ give components of dimensions $11,10,9,8$.
+Writing $F_j$ for the component of dimension $j$ in this continuation, one has
+\begin{equation}\label{eq:sing}
+ F_8=\Dl\subseteq\operatorname{Sing}(F_9).
+\end{equation}
+\end{theorem}
+
+\subsection{One chart for the next three walls}
+
+Use \eqref{eq:v} with $t=0$ and $x_i>0$, and write $\bar v_i=pv_i$, $B=\bb{\bar v_1,\ldots,\bar v_4}$.
+In the ordered basis $z_1,z_2,v_1,\ldots,v_4$ of $\inv{B}$ take $Y$ to be the kernel in column coordinates of
+\begin{equation}\label{eq:dual}
+ [-c,\ d,\ -h_1,\ h_2,\ -h_3,\ h_4],\qquad
+ \Lambda=[c,\ d,\ h_1,\ h_2,\ h_3,\ h_4].
+\end{equation}
+These are two-row matrices up to left change of basis.
+We assume $[h_i,h_j]>0$ for $i<j$, with $[a,b]=\det[a,b]$.
+By complementary minors the six-coordinate four-plane is nonnegative precisely when $\Lambda$ is nonnegative.
+Strict positivity of $\Lambda$ gives the strict family \eqref{eq:sparse}, by pivoting on the four leaf coordinates.
+
+Here is the inverse, including the rank-three points needed below.
+Let $J=pY$.
+Whenever $J+L_2,J+L_3$ have dimension five and sum to $H$, one has
+\begin{equation}\label{eq:recover}
+ B=(J+L_2)\cap(J+L_3).
+\end{equation}
+Indeed every completion $B'$ has $\dim(B'+L_i)\leq5$, so is contained in both five-spaces, and at least one exists by Lemma~\ref{lem:image}.
+The intersection has dimension four.
+These rank conditions are open in $F$ because five is already an upper bound.
+The lines $B\cap L_i$ recover $x_i$, and then \eqref{eq:dual} recovers $\Lambda$.
+All these operations are regular where the relevant minors are nonzero.
+The forward and reverse constructions are inverse there after requiring the recovered lines to span $B$ and lie in the chosen affine coordinates.
+This gives a smooth chart with four leaf parameters and eight parameters in $\Gr(2,6)$.
+
+In this chart $Y\in S_F$ implies $\Lambda\geq0$.
+First suppose $\dim J=4$ and take any nonnegative source for $Y$.
+For each $i$ the bracket $[Y;I_i]$ vanishes, so \eqref{eq:cb} forces every four-minor outside $I_i$ to vanish.
+Thus the source row space has a nonzero vector supported on $I_i$.
+Its leaf part cannot vanish since $Y\cap U=0$.
+The four vectors are independent by disjointness of their leaf parts.
+Each leaf direction is the recovered one.
+Deleting the second column of every leaf in a nonnegative frame now gives a full nonnegative frame in the six coordinates of \eqref{eq:dual}.
+For $\dim J=3$ use that $S_F$ is the closure of a relatively open set by \eqref{eq:rec}.
+The equation $[c,d]=0$ has empty interior in the smooth chart.
+Every point of $S_F$ in this chart is therefore a limit of points just treated.
+This argument is local and makes no assertion about density of rank four on the rest of $S_F$.
+
+Put
+\begin{equation}\label{eq:next}
+ d=\tau h_1-\beta h_4,\qquad c=\mu d-\nu h_4,\qquad \tau>0 .
+\end{equation}
+The four scalars are coordinates since $[h_1,h_4]\ne0$ and $[d,h_4]\ne0$.
+In these coordinates $\Lambda\geq0$ is exactly $\beta,\mu,\nu\geq0$.
+Necessity follows from $[d,h_1],[c,h_4],[c,d]$.
+For sufficiency expand the remaining minors using \eqref{eq:next}.
+Strict inequalities give strictly positive matrices and approach every point of the closed orthant.
+
+The inverse \eqref{eq:recover} holds throughout this orthant.
+When $[c,d]\ne0$ one has $J=B$.
+Otherwise $c$ is proportional to $d$, and $J$ is the hyperplane of $B$ on which
+$\bigl[d,\sum_i(-1)^i h_i r_i\bigr]=0$ in the coordinates $\sum_i r_i\bar v_i$.
+Since $[d,h_2],[d,h_3]>0$, it contains neither $\bar v_2$ nor $\bar v_3$.
+Thus $J+L_i=B+L_i$ for $i=2,3$, and their sum is $H$ by the basis test in Lemma~\ref{lem:image}.
+Taking limits of strict points gives the converse inclusion in $S_F$.
+The local region is exactly the orthant.
+
+Set $\nu,\mu,\beta$ successively to zero.
+The argument of Lemma~\ref{lem:flag} gives three actual children.
+Their closures are irreducible because the parameter sets are open pieces of affine spaces after pivoting on $h_1,h_4$.
+This constructs $F_{11},F_{10},F_9$ with their assigned closed regions.
+
+\subsection{The last wall and its tangent directions}
+
+Write $K=\ker[-h_1,h_2,-h_3,h_4]\in\Gr_{>0}(2,4)$ and $v(K)=\{\sum_i r_i v_i:r\in K\}$.
+On the last face the plane is
+\begin{equation}\label{eq:last}
+ Y(\tau)=\bb{z_1,z_2+\tau v_1}+v(K).
+\end{equation}
+At $\tau=0$ it contains $U$.
+Every strict choice of $(x_i,K)$ gives a point on the real boundary of the nine-dimensional region.
+Indeed $\tau>0$ approaches it from inside.
+The entire algebraic curve lies in $F_9$, since the positive half does.
+For $\tau<0$ the rank-three inverse still works because $[d,h_2],[d,h_3]\ne0$.
+Now $[d,h_4]<0<[h_1,h_4]$ excludes even membership in $S_F$.
+No inverse at $\tau=0$ is needed.
+
+Consider the irreducible eight-dimensional variety
+$\mathcal T=\{(B,D):B\in M,\ D\in\Gr(2,B)\}$.
+Over a nonempty open set of $D$'s it is the étale double cover in Lemma~\ref{lem:branches}.
+For nonemptiness one may use \eqref{eq:kernel}, where the four incidence conditions give two simple eigenlines.
+A dense open set in $\mathcal T$ has coordinates $(x_i,K)$, by recovering the four independent lines of $B$ and expressing $D$ in that basis.
+The omitted set has dimension at most seven, so both choices over a general $D$ lie in these coordinates.
+The strict real parameters meet this open set by Zariski density.
+The real inverse function theorem now gives an open subset of $\Dl(\R)$ in the preceding boundary.
+Its complex closure $\Dl$ has codimension one in $F_9$.
+The properness argument for the algebraic boundary in Lemma~\ref{lem:flag} makes it an actual divisor component, and \eqref{eq:rec} retains this patch.
+
+For general complex $D$ apply \eqref{eq:last} to each of the two choices, by algebraic continuation from the strict parameter family.
+In the normal space of $\Dl$ in $X$ at $Y_D$, identified with $\Hom(U,H/D)$ by restriction to $U$, their derivatives send $z_1$ to zero and $z_2$ to the respective $\bar v_1\bmod D$.
+These two vectors are nonzero and belong to complementary transversal planes by Lemma~\ref{lem:gram}.
+They give two independent directions in addition to the eight tangent directions of $\Dl$.
+Thus $\dim T_{Y_D} F_9\geq10>9$.
+Closedness of the singular locus proves \eqref{eq:sing}.
+
+There is consequently no dense open subset of this divisor in the smooth locus of its parent on which to take the ordinary ABL residue.
+This statement concerns the original divisor.
+It does not decide a rule using separated branches or a trace.

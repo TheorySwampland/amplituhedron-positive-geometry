@@ -29,10 +29,9 @@
 我们证明，这套递归对实拓扑的要求可以在第四层失效。
 
 给定 $k\geq1$、$n\geq k+4$，若 $Z\in\R^{n\times(k+4)}$ 的每个有序最大子式都严格为正，就称 $Z$ 为正外部矩阵。
-$\Gr_{\geq0}$ 和 $\Gr_{>0}$ 分别表示具有非负和严格正的满秩行标架的实平面全体，这里的符号条件针对全部有序最大子式。
-记
+$\Gr_{\geq0}$ 和 $\Gr_{>0}$ 分别表示具有非负和严格正的满秩行标架的实平面全体，符号条件针对全部有序最大子式。
+令 $X=\Gr(k,\C^{k+4})$，记
 \begin{equation}\label{eq:atlas}
- X=\Gr(k,\C^{k+4}),\qquad
  \A_{n,k,4}(Z)=\{\Row(CZ):\Row(C)\in\Gr_{\geq0}(k,n)\}\subset X(\R).
 \end{equation}
 《理论物理研究图谱》第 6 题 \cite{atlas} 指定的命题是，对每一组这样的 $(k,n)$，都存在整个矩阵空间中的一个非空实 Zariski 开集，使其中每一个正矩阵 $Z$ 都在选定内点集定向后给出文献 \cite[第 2.1 节及附录 A]{abl} 意义下的正几何。
@@ -62,6 +61,7 @@ ABL 附录 A.3 把对数微分放在右侧，形如 $\omega'\wedge dz/z$ 的项�
 附录 A.2 通常假定复簇正规，同时明确讨论了放宽这一要求的可能。
 以下分开处理这两项要求。
 
+\Needspace{9\baselineskip}
 \begin{theorem}\label{thm:main}
 对每个正的 $10\times8$ 矩阵 $Z$，从 $(\Gr(4,\C^8),\A_{10,4,4}(Z))$ 出发，按 \eqref{eq:rec} 可连续四次取子对，各层的复维数依次为 $15,14,13,12$。
 记末层为 $(F,S_F)$，则下列两条结论均成立。
@@ -93,6 +93,7 @@ ABL 附录 A.3 把对数微分放在右侧，形如 $\omega'\wedge dz/z$ 的项�
 第 \ref{sec:reach}、\ref{sec:gram} 节证明第 (i) 条。
 第 \ref{sec:normal} 节从共用构造直接证明第 (ii) 条，再讨论正规化。
 第 \ref{sec:certificate} 节给出可用有理数核算的实例，并说明形式化范围。
+附录 \ref{sec:divisor} 继续进行集合运算，得到一个整个位于母簇奇异集中的边界除子。
 \section{四层实际边界的坐标图}\label{sec:wall}
 
 固定一个正的 $10\times8$ 矩阵，按顺序记各行为 $z_1,\ldots,z_{10}$。
@@ -518,7 +519,7 @@ $\det\GG$ 的符号与四组基和体积形式的选择无关。
 \end{equation}
 于是 $\lambda_i,\mu_i$ 都为正，且对 $i<j$ 有 $[w_i,w_j]>0$。
 把 $\lambda_i w_i$ 作为 \eqref{eq:D} 中权矩阵的列。
-把式 \eqref{eq:D} 中线性映射的两个列向量提升到 $N^4$，所得矩阵的四个 $2\times2$ 块可取为
+将该线性映射的两个列向量提升到 $N^4$，所得矩阵的四个 $2\times2$ 块可取为
 \begin{equation}\label{eq:A}
  A_i(t)=r_i w_i^{\trp}\quad (i\ne3),\qquad
  A_3(t)=r_3 w_3^{\trp}+t\lambda_4 R_3^{-1}e_2 w_4^{\trp},
@@ -732,6 +733,16 @@ $\pi$ 与正规化的等同仅在上述开集上使用。
  (\operatorname{tr}(B^{-1}A))^2-4\det(B^{-1}A)=-\frac{152}{42849}.
 \]
 判别式严格为负。
+还可固定 $W_+$ 和四个比值，只改变 $t$，再做一次独立核算。
+在基 $pz_3,\ldots,pz_8$ 下，把两个标架行放在最上方，接着放入 $P_i,P_j$ 两对原始投影行，所得行列式记为 $\widehat G_{ij}$。
+这里的体积标度与 \eqref{eq:opposite} 不同。
+计算得到
+\begin{equation}\label{eq:samplegram}
+ \det\widehat G(t)=2^{23}t(29t-24).
+\end{equation}
+由于只有标架的第六列变化，每个元素关于 $t$ 至多一次，故行列式的次数至多为四。
+代入 $t=-2,-1,0,1,2$ 就足以验证这个恒等式。
+特别地，在整个区间 $0<t<24/29$ 内行列式都严格为负。
 
 固定由 $W_0$ 在 $x_i=1$、$t=0$ 时得到的六列 $d_1,\ldots,d_6$。
 保持 $t=0$，把第四个比值 $r$ 视为从这六列反求的未知量。
@@ -826,5 +837,6 @@ BCFW 剖分 \cite{eltt} 及其圈级推广 \cite{galashin}、文献 \cite{juan} 
 本文的反例在 $m=4$ 的树级情形。
 它没有计算新的振幅，也没有排除具有预期顶层极点的振幅形式。
 
+\input{divisor-zh}
 \input{reference}
 \end{document}

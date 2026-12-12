@@ -37,7 +37,7 @@ One isolated matrix would not have settled this question.
 
 ABL take the interior of a closed region $S$ relative to \emph{all} real points of its complex ambient variety $V$.
 It must be an oriented real manifold of dimension $\dim_{\C}V$, with closure $S$.
-For each irreducible divisor $D$ of the complex Zariski closure of the actual boundary $\partial_V S$, the assigned region is
+For each codimension-one component $D$ of the complex Zariski closure of the actual boundary $\partial_V S$, the assigned region is
 \[
  S_D=\overline{\Int_{D(\R)}\bigl(D(\R)\cap\partial_V S\bigr)}^{\,\Euc}.
 \]
@@ -72,7 +72,7 @@ Put $U=\bb{z_1,z_2}$ and $H=\R^8/U$.
 For a four-plane containing $U$, its image $D$ in $H$ is a two-plane.
 In the projective three-space of $H/D$, the four remaining pairs give four lines on the chart of interest.
 The complex choices of a four-plane containing $D$ and meeting all four blocks correspond to their common transversals.
-An explicit determinant starts at zero and becomes negative when the fourth opening is made slightly positive.
+For each positive $Z$, we choose the remaining parameters so that the Gram determinant of the four projected lines vanishes at $t=0$ and is negative for all sufficiently small fourth openings $t>0$.
 There are then two conjugate choices and no real one.
 Nearby real points of the fourth component must contain $U$.
 They have just $\dim\Gr(2,6)=8$ real coordinates.
@@ -97,6 +97,11 @@ On the conjugate side, neither point above an affected real point is real.
 Taking real points \emph{after} normalization therefore removes the patch that caused the contradiction.
 A recursion on a modified space, or on smooth real points alone, is a different question.
 See \cite[Remark~3]{invitation} for related modifications.
+
+There is a further difficulty with keeping the original divisors while relaxing normality.
+Continuing the same set operations for four more steps gives a nine-dimensional parent singular along an entire eight-dimensional boundary divisor.
+There is no smooth part of the parent on that divisor from which to read an ordinary logarithmic residue.
+The four-step contradiction does not rely on this additional paper proof.
 
 \newpage
 \section*{What is new, and what survives?}

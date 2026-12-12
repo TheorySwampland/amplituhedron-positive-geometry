@@ -31,9 +31,8 @@ We show that the real topology required by this recursion can fail already at de
 
 For $k\geq 1$ and $n\geq k+4$, call $Z\in\R^{n\times(k+4)}$ \emph{positive} if every ordered maximal minor is strictly positive.
 The symbols $\Gr_{\geq0}$ and $\Gr_{>0}$ refer to real planes admitting a full row frame with all ordered maximal minors nonnegative and positive, respectively.
-Put
+For $X=\Gr(k,\C^{k+4})$, put
 \begin{equation}\label{eq:atlas}
- X=\Gr(k,\C^{k+4}),\qquad
  \A_{n,k,4}(Z)=\{\Row(CZ):\Row(C)\in\Gr_{\geq0}(k,n)\}\subset X(\R).
 \end{equation}
 The precise assertion in Problem~6 of the Theoretical Physics Research Atlas \cite{atlas} is that \emph{for each} such $(k,n)$ there exists a nonempty real Zariski open subset of the full matrix space on which \emph{every positive} $Z$ yields a positive geometry in the sense of \cite[\S2.1 and Appendix~A]{abl}.
@@ -66,6 +65,7 @@ A signed point carries $+1$ or $-1$.
 Appendix~A.2 makes normality of the complex variety a standing assumption, while expressly contemplating relaxations.
 We separate the two issues.
 
+\Needspace{9\baselineskip}
 \begin{theorem}\label{thm:main}
 For every positive $10\times8$ matrix $Z$, there exists a chain of four children of $(\Gr(4,\C^8),\A_{10,4,4}(Z))$ under \eqref{eq:rec}.
 Their complex dimensions are $15,14,13,12$.
@@ -100,6 +100,7 @@ Sections~\ref{sec:wall} and~\ref{sec:incidence} identify the common component.
 Sections~\ref{sec:reach} and~\ref{sec:gram} prove~(i).
 Section~\ref{sec:normal} proves~(ii) directly from the common construction and then explains normalization.
 Section~\ref{sec:certificate} gives a rational example and specifies the scope of the formal calculations.
+Appendix~\ref{sec:divisor} continues the set operations to a divisor entirely contained in its parent's singular locus.
 \section{A chart for four successive boundaries}\label{sec:wall}
 
 Fix a positive $10\times8$ matrix with rows $z_1,\ldots,z_{10}$.
@@ -738,6 +739,16 @@ But
  (\operatorname{tr}(B^{-1}A))^2-4\det(B^{-1}A)=-\frac{152}{42849}.
 \]
 This is an exact negative discriminant.
+For a second check, keep $W_+$ and the four ratios fixed but vary $t$.
+Form $\widehat G_{ij}$ by stacking the two frame rows above the two original projected row pairs $P_i,P_j$ in the basis $pz_3,\ldots,pz_8$.
+This uses a different volume scale from \eqref{eq:opposite}.
+The resulting determinant is
+\begin{equation}\label{eq:samplegram}
+ \det\widehat G(t)=2^{23}t(29t-24).
+\end{equation}
+Only the sixth frame column varies, so each entry is affine and the determinant has degree at most four.
+Substitution at $t=-2,-1,0,1,2$ suffices to verify the identity.
+In particular the sign is negative on the whole interval $0<t<24/29$.
 
 Fix the six columns $d_1,\ldots,d_6$ obtained from $W_0$ at $x_i=1$ and $t=0$.
 Keeping $t=0$, solve for the unknown fourth ratio $r$.
@@ -820,7 +831,7 @@ The four proportional pairs at $t=0$ in \eqref{eq:D} are the degree-two four-mas
 Four-line Schubert problems also occur in scattering calculations \cite{yang}.
 Algebraic degree alone cannot decide what happens on a positive region.
 For example, \cite[Theorem~1.3]{degree} exhibits an $m=4$ positroid cell of degree two on which the positive map is injective.
-The contribution here is the placement of that geometry inside an actual four-step boundary of the larger amplituhedron, the proof that the preceding real region reaches the side with no real completion for every positive $Z$, and the local description of the selected component.
+The contribution here is the placement of the four-mass box inside an actual four-step boundary of the larger amplituhedron, the proof that the preceding real region reaches the side with no real completion for every positive $Z$, and the local description of the selected component.
 A list of possible strata, such as one might investigate using \cite{lm}, would still require the relative-interior test.
 
 The BCFW triangulation \cite{eltt}, its loop extension \cite{galashin}, the topological results of \cite{juan} and the closed-ball theorem \cite[Theorem~1.1]{ball} concern different properties.
@@ -830,5 +841,6 @@ The positive-geometry theorem of \cite[Theorem~B]{kps} concerns $m=2$ and generi
 Our counterexample is at tree level for $m=4$.
 It neither computes a new amplitude nor precludes an amplitude form with the expected top-level poles.
 
+\input{divisor-en}
 \input{reference}
 \end{document}
