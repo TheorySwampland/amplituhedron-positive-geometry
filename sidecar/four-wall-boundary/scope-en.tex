@@ -1,26 +1,106 @@
+\subsection{A test on the space of real planes}\label{sec:planes}
+
+The contradiction uses only one chart.
+This allows a second formulation directly on the \emph{whole} Grassmannian.
+Fix $(k,n)=(4,10)$ and use the first eight rows $B$ of a positive $Z$ as a basis.
+Give the real four-planes the quotient topology from full real row frames.
+For the complex algebraic boundary use projective points in Plücker coordinates relative to $B$.
+
+Here are two elementary checks on this description.
+A nonzero tuple of minors $\delta$ determines the set of homogeneous polynomials vanishing at it.
+That set determines the projective point, since for $\delta_I\ne0$ it contains the linear forms $\delta_I X_J-\delta_J X_I$ for all $J$.
+A point is real exactly when all ratios $\delta_J/\delta_I$ are real.
+Indeed, reduce the $I$-block of a representative to the identity.
+Its remaining entries are signed ratios of this kind.
+This gives a real frame, unique up to real row operations.
+On each pivot domain the reduction is continuous and constant on row orbits, with the graph frame as a continuous section.
+Thus the graph is an open chart for the quotient topology as well.
+
+Define $\mathcal P(Z)$ by starting with \eqref{eq:atlas} in dimension sixteen.
+At dimension $d$ the region must lie in the full real locus of the component and be closed in the space of real four-planes.
+Within that real locus it must be the closure of its relative interior.
+Require an atlas modeled on $\R^d$ on that interior.
+Membership must be given by a finite union of systems of homogeneous equations and strict inequalities in real Plücker coordinates.
+A point qualifies if some common nonzero scalar multiple of its coordinates satisfies one of the systems.
+For $d>0$, repeat these requirements on \emph{every} irreducible component of the projective algebraic boundary of dimension $d-1$, with its region from \eqref{eq:rec}.
+Here dimension is the supremum of the lengths of strict chains of nonempty irreducible closed sets in the complex projective point space, with its Zariski topology.
+
+\begin{theorem}\label{thm:planes}
+There is a neighborhood of $Z_0$ in $\R^{10\times8}$ on which $Z$ is positive and $\mathcal P(Z)$ fails.
+Every nonempty real Zariski open subset of this matrix space contains such a counterexample.
+\end{theorem}
+
+\begin{proof}
+Restrict to pivots $1,2,7,8$ in the basis $B$.
+Take any affine child in this chart.
+Its projective closure is an irreducible component of the algebraic boundary of the parent.
+Indeed the real boundary restricts by openness, and its complex closure restricts to the complex closure of that trace.
+For the latter assertion, write graph coordinates as signed ratios with denominator the pivot minor.
+Homogenize each polynomial of the affine vanishing ideal by clearing this denominator.
+An extra factor of the pivot minor makes it vanish on boundary points outside the chart as well.
+Conversely, a homogeneous equation pulls back to a polynomial on graph frames.
+If an irreducible closed subset of the parent's algebraic boundary strictly contained the projective closure of the child, its trace would strictly contain the child, contrary to maximality.
+
+One can track the global dimension along the recursion using just these chains.
+The full Grassmannian is irreducible as the image of the full frames.
+It has dimension sixteen.
+Indeed a pivot chart through a point of the smallest member of a chain meets every member.
+The intersections preserve all strict inclusions, by density in each member, and the chart has dimension sixteen.
+Conversely, taking projective closures preserves a strict chain of affine irreducible closed sets.
+Now suppose the parent has dimension $d$ globally and in the chart.
+An affine child of dimension $d-1$ has projective closure of dimension at least $d-1$ by the same closure argument.
+It is strictly contained in the parent, as seen on the chart.
+Appending the parent to each chain gives the reverse bound.
+
+On real points the trace of the child is the full real zero set of the affine prime, by pivot reduction.
+Interiors and closures in the real child commute with this same restriction, so the child regions agree.
+The sign and atlas conditions restrict as in Theorem~\ref{thm:test}.
+Induction gives $\mathcal R_{16}$ in the selected chart from $\mathcal P(Z)$.
+But the proof of \eqref{eq:failure} excludes $\mathcal R_{16}$ in this very chart throughout a neighborhood of $Z_0$.
+The Zariski conclusion follows as before.
+\end{proof}
+
 \heading{Scope of machine checking.}
-The formal proof uses Lean~4.37.0-rc1 and Mathlib \cite{mathlib}.
+The proofs use Lean~4.37.0-rc1 and Mathlib \cite{mathlib}.
 The finite Cauchy--Binet argument is adapted from OpenAI \cite{openai}.
 The sphere obstruction and scalar fraction rules draw on PaperLib \cite{gdm}.
+A separate identification with Mathlib's Grassmannian as a set of points adapts Tau Ceti \cite{tau}.
 
-The checked theorem \texttt{Boundary.open\_counterexample} proves \eqref{eq:failure} for the affine predicate $\mathcal N$ just defined.
-In particular \texttt{Boundary.generic\_failure} negates the assertion with all the original size and Zariski quantifiers applied to $\mathcal N$.
-The proof works in the sixteen coordinates of the actual row-space image.
-It verifies the two-sided orthant, computes dimensions of the primes of the slices and, assuming the recursive condition, obtains all four prescribed children.
+In the namespace \texttt{Boundary}, the theorem \mbox{\texttt{open\_counterexample}} proves \eqref{eq:failure}.
+With the original size and Zariski quantifiers applied to $\mathcal N$, the resulting assertion is refuted by \mbox{\texttt{generic\_failure}}.
+In the sixteen coordinates of the actual row-space image the proof verifies the two-sided orthant and the dimensions of the slice primes.
 The two graph neighborhoods in \eqref{eq:frames} can be fixed throughout one open set of external matrices.
-The conditional fourth-child theorem takes the chain as input.
-The contradiction at the initial pair supplies the chain from the assumption it refutes.
+In the proof by contradiction the assumed recursion forces the chain of four children.
 
-The theorem \texttt{Boundary.transfer} applies to any family of predicates $P_{k,n}$ provided one proves
+There is also a direct calculation of the real regions.
+Along the four fixed primes apply the last line of \eqref{eq:rec} successively, before testing whether the primes are components.
+At each step the region lies in the closure of the initial image.
+The reflected points stay outside even this closure, since a strictly negative bracket ratio excludes limits as well.
+Thus the third boundary argument still applies.
+For all $Z$ sufficiently close to $Z_0$, the same fourth interior has open sets of dimensions eight and twelve and admits no twelve-dimensional atlas.
+This is the conclusion of \mbox{\texttt{Boundary.Pivot.open\_two\_patches}}.
+To verify component selection separately, \texttt{FourStep.select\_four} requires the orthant and finite polynomial sign descriptions of the initial region and the first three induced regions.
+Lemma~\ref{lem:flag} supplies these descriptions on paper by semialgebraicity.
+
+In the namespace \texttt{Boundary.Pivot.Plucker}, the theorems \texttt{global\_open\_family} and \texttt{global\_counterexample} give Theorem~\ref{thm:planes}.
+The proof checks the projective component, its global Krull dimension, its full real locus and the induced region at each restriction step.
+It yields \texttt{global\_failure} without an external hypothesis.
+Write $\mathcal Z^+_{k,n}$ for the positive $n\times(k+4)$ matrices.
+For any family of predicates $G_{k,n}$, both transfer theorems exclude the every-size generic assertion for $G$.
+Their respective premises are
 \[
- \begin{gathered}
-  \forall k\geq1,\quad\forall n\geq k+4,\quad\forall Z\in\R^{n\times(k+4)},\\
-  \left(\min_{|I|=k+4}\Delta_I(Z)>0\ \land\ P_{k,n}(Z)\right)
-    \ \Longrightarrow\ \mathcal N_{k,n}(Z).
- \end{gathered}
+ \begin{aligned}
+  &\forall k\ge1,\ \forall n\ge k+4,\ \forall Z\in\mathcal Z^+_{k,n},&
+  G_{k,n}(Z)&\ \Longrightarrow\ \mathcal N_{k,n}(Z),\\
+  &\forall Z\in\mathcal Z^+_{4,10},&
+  G_{4,10}(Z)&\ \Longrightarrow\ \mathcal P(Z).
+ \end{aligned}
 \]
-For positive geometry this comparison is the first part of the proof of Theorem~\ref{thm:test}.
-The uniform result for every positive $Z$ in Theorem~\ref{thm:main}, complex nonnormality, normalization and the singular divisor in Appendix~\ref{sec:divisor} are paper results.
-The formal predicate omits orientation, canonical forms and residues.
-The companion source map gives the computed types and axiom dependencies.
+The first premise is used by \texttt{Boundary.transfer} and the second by \texttt{global\_transfer}.
+For the published definition these implications follow on paper from A.1 and (P1).
+Neither formal test imposes orientation, a canonical form or residues.
+
+A separate algebra lemma checks the last contradiction in Section~\ref{sec:fraction} given a domain with compatible evaluation and conjugation, the quadratic relation, a nonzero denominator in the domain and a negative discriminant at the point.
+The geometric construction that realizes these hypotheses for every positive $Z$ is on paper.
+The same is true of the uniform real obstruction, the two-point fiber, the normalization and the singular divisor in Appendix~\ref{sec:divisor}.
 There is no Lean Comparator acceptance of the full statement of Problem~6.

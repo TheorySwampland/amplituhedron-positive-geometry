@@ -699,6 +699,52 @@ In particular the eight-dimensional open set used in part~(i) disappears if one 
 Recursing there, taking only smooth real points, or retaining only full-dimensional pieces changes the input to \eqref{eq:rec}.
 Our result leaves those variants open.
 For other treatments of normality and modifications see \cite[Remark~3]{invitation} and \cite[\S7]{icm}.
+
+\subsection{An integral fraction at a real point}\label{sec:fraction}
+
+One can see the failure of integral closure in an explicit local ring, independently of the real boundary computation.
+Use the identification $H=A^3$ of \eqref{eq:kernel}, now in real bases, and replace $N_0$ by
+$J=\bigl(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\bigr)$.
+Let $D_\diamond$ be the new kernel and put $K=L_2\oplus L_3$.
+For $D$ near $D_\diamond$, project along $D$ onto $K$.
+Write $D=\{(u,Pu,Qu):u\in A\}$.
+The planes $L_1,L_4$ project to the graphs of
+\[
+ M(D)=QP^{-1},\qquad N(D)=(I-Q)(I-P)^{-1}.
+\]
+At $(P,Q)=(2I,J)$ these are $J/2$ and $J-I$.
+Both matrices are regular and invertible on a neighborhood.
+
+Use $R:U\to K$ as in Lemma~\ref{lem:branches}.
+Let $x=(d,e)^{\trp}$ be the first two coordinates of $R(z_1)$.
+In the complex algebraic local ring $\mathcal O_{F,Y_{D_\diamond}}$ we have
+\[
+ q_D(x)=\det[\,M(D)x,\ N(D)x\,]=a d^2+bde+c e^2=0.
+\]
+The variety is reduced, and every completion supplies a plane $\ell\oplus m$ with $x\in\ell$ and $M(D)\ell=N(D)\ell=m$.
+At the center the binary form is $(d^2+e^2)/2$.
+Thus $x_0=(1,i)^{\trp}$ gives a completion via $\ell=\C x_0$, $m=M(D_\diamond)\ell$, so $Y_{D_\diamond}\in F$.
+Keeping this completion and $D_\diamond$ fixed, set $R(z_1)=s(x_0,0)$ and $R(z_2)=0$.
+This complex curve in $F$ has $d=s$.
+Thus $d$ is nonzero in the local domain although its value at the center is zero.
+
+In the fraction field put
+\[
+ w=\frac{bd+2ce}{d},\qquad w^2=b^2-4ac .
+\]
+The second identity follows by completing the square in $q_D$.
+Hence $w$ is integral and fixed by conjugation, since all its coefficients and coordinates are defined over $\R$.
+If it belonged to the local ring, its value at the real center would be real with square $-1$.
+This gives a second proof of nonnormality.
+The same evaluation on the integral closure rules out a real point of the normalization above this center.
+
+This argument works at every point of the negative Gram patch.
+Indeed a zero off-diagonal entry of $\GG$ would make its determinant a square by the formula preceding \eqref{eq:eta}.
+Thus any two projected planes are complementary.
+Use two of them as coordinate planes and write the other two as invertible graphs.
+By Lemma~\ref{lem:gram} the resulting real binary quadratic has no real projective zero, so its discriminant is negative.
+A complex root again has nonzero first coordinate and supplies the curve used above.
+
 \section{A rational certificate and its scope}\label{sec:certificate}
 
 There is a second way to check the real obstruction on an open set of positive matrices.
@@ -890,8 +936,12 @@ A list of possible strata, such as one might investigate using \cite{lm}, would 
 The BCFW triangulation \cite{eltt}, its loop extension \cite{galashin}, the topological results of \cite{juan} and the closed-ball theorem \cite[Theorem~1.1]{ball} concern different properties.
 A ball can have singular recursive algebraic boundaries.
 The positive-genus result of \cite{genus} alone does not obstruct the original axioms.
-The positive-geometry theorem of \cite[Theorem~B]{kps} concerns $m=2$ and generic positive external data.
-Our counterexample is at tree level for $m=4$.
+For generic positive data with $m=2$, positive geometry holds in $\Gr(2,4)$ by \cite[Theorem~1.3]{rst} and in general by \cite[Theorem~B]{kps}.
+
+There is a different obstruction at loop level.
+Dian, Heslop and Stewart \cite{dhs} relate maximal residues of magnitude other than one to internal boundaries between regions of opposite orientation.
+The four-point two-loop stratification studied in \cite{dmt} also takes place in a product of Grassmannians.
+The obstruction here occurs at tree level for $m=4$, before choosing an orientation or computing a residue.
 It neither computes a new amplitude nor precludes an amplitude form with the expected top-level poles.
 
 \input{divisor-en}

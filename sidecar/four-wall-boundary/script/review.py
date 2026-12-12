@@ -96,6 +96,7 @@ def numbering(name):
     if name.startswith("paper-"):
         # These references are also used by the independent proof map.
         cited = {"thm:main": "1.1", "thm:test": "7.1", "sec:scope": "7.3",
+                 "sec:planes": "7.4", "thm:planes": "7.2",
                  "thm:divisor": "A.1", "eq:rec": "2", "eq:sample": "30",
                  "eq:frames": "31", "eq:graph": "32", "eq:samplegram": "33",
                  "eq:poly": "34", "eq:rank": "35", "eq:necessary": "36",

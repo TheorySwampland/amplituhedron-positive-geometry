@@ -1,4 +1,4 @@
-"""Independent exact checks for the rational example in section 7.
+"""Independent exact checks for the two pencils in section 6 and the sample in section 7.
 
 No CAS, project files, network or floating point. The exterior Gram determinant
 uses the ordered basis pz3,...,pz8, so its scale differs from section 5.
@@ -141,6 +141,30 @@ def gram(t):
     return det([[det(d + a + b) for a in pairs] for b in pairs])
 
 
+def pencils():
+    """Recover the graphs from P, Q in section 6, using column vectors."""
+    def one_minus(matrix):
+        return [vector(1, a, -1, b) for a, b in zip(identity(2), matrix, strict=True)]
+
+    def graphs(q):
+        p = [[2, 0], [0, 2]]
+        return multiply(q, inverse2(p)), multiply(one_minus(q), inverse2(one_minus(p)))
+
+    m, n = graphs([[3, 0], [0, 4]])
+    check(multiply(inverse2(n), m), [[Q(3, 4), 0], [0, Q(2, 3)]], "two eigenlines")
+    m, n = graphs([[0, -1], [1, 0]])
+
+    def binary(x):
+        # Transposing the two image columns preserves the determinant.
+        return det([multiply([x], transpose(matrix))[0] for matrix in (m, n)])
+
+    a, c = binary([1, 0]), binary([0, 1])
+    b = binary([1, 1]) - a - c
+    check((a, b, c), (Q(1, 2), 0, Q(1, 2)), "central quadratic")
+    check(b*b - 4*a*c, -1, "negative square")
+    print("Eigenvalues 3/4 and 2/3. Central quadratic (d^2+e^2)/2, discriminant -1.")
+
+
 def two_frames():
     for weights, t, pivot, tail in [(OPEN, Q(1, 2), 6144, 68), (CLOSED, 0, 384, 16)]:
         check(all(det(pair) > 0 for pair in combinations(transpose(weights), 2)), True, "positive weights")
@@ -168,5 +192,6 @@ def two_frames():
 
 
 if __name__ == "__main__":
+    pencils()
     external_and_wall()
     two_frames()

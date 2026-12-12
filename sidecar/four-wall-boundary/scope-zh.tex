@@ -1,24 +1,101 @@
+\subsection{实四平面空间上的检验}\label{sec:planes}
+
+上面的矛盾只用到一张图。
+因此还可以直接在\emph{整个} Grassmann 簇上陈述一项必要条件。
+固定 $(k,n)=(4,10)$，以正矩阵 $Z$ 的前八行 $B$ 为基。
+实四平面的拓扑取自满秩实行标架的商拓扑。
+复代数边界则使用相对于 $B$ 的 Plücker 坐标所给的射影点。
+
+先核对这种描述的两点细节。
+非零的子式组 $\delta$ 确定在其上消失的全体齐次多项式。
+这些多项式反过来确定射影点，因为取 $\delta_I\ne0$ 后，其中包括对每个 $J$ 的线性式 $\delta_I X_J-\delta_J X_I$。
+该点是实点当且仅当所有比值 $\delta_J/\delta_I$ 都是实数。
+事实上，将代表标架的 $I$ 列块化成单位阵，剩余各项就是这类比值加上相应的符号。
+所得实标架在实行变换的意义下唯一。
+在每个主元非零的开集内，化简连续，在每条行变换轨道上为常值，并以图标架为连续截面。
+因此这张图在商拓扑中也是开图。
+
+从十六维的 \eqref{eq:atlas} 出发，定义条件 $\mathcal P(Z)$。
+在维数 $d$ 处，要求区域包含于该分量的全部实点中，在实四平面空间中闭，且等于其相对内点集在该分量实点集中的闭包。
+内点集须具有以 $\R^d$ 为模型的图册。
+区域须由实 Plücker 坐标的齐次方程和严格不等式所成的有限多个系统取并给出。
+一个点属于区域，当且仅当把所有坐标乘以某个共同的非零比例因子后，能满足其中一个系统。
+当 $d>0$ 时，对射影代数边界中维数为 $d-1$ 的\emph{每个}不可约分量，配以 \eqref{eq:rec} 给出的区域，重复上述要求。
+这里的维数取复射影点空间在 Zariski 拓扑下非空不可约闭集严格递增链长度的上确界。
+
+\begin{theorem}\label{thm:planes}
+在 $\R^{10\times8}$ 中 $Z_0$ 的某个邻域内，$Z$ 均为正矩阵且 $\mathcal P(Z)$ 失效。
+此矩阵空间中每个非空实 Zariski 开集都含有这样的反例。
+\end{theorem}
+
+\begin{proof}
+在基 $B$ 下限制到以 $1,2,7,8$ 为主元的图。
+任取图中的一个仿射子分量。
+它的射影闭包是母区域代数边界的不可约分量。
+事实上，实边界因图为开集而与限制交换，随后取复闭包再作限制，就得到图内实边界的复闭包。
+为核对后一步，将图坐标写成以主元子式为分母的带符号比值。
+对仿射消失理想中的每个多项式，清去分母得到齐次式。
+再乘一次主元子式，就使它在图外的边界点也消失。
+反之，齐次方程在图标架上拉回为多项式方程。
+若母区域的代数边界中有不可约闭子集严格包含该子分量的射影闭包，则它在图内也严格包含该子分量，与极大性矛盾。
+
+只用这样的链就能在递归中逐层确定整体维数。
+整个 Grassmann 簇是满秩标架空间的像，因而不可约，维数为十六。
+事实上，在链中最小的集合内取一点，经过该点的主元图与链中每个集合都相交。
+交集在各集合中稠密，故保留了所有严格包含关系，而图的维数为十六。
+反之，取射影闭包也保留仿射不可约闭集链的严格包含关系。
+现设母簇的整体维数与图内维数同为 $d$。
+对一个 $d-1$ 维仿射子分量，取闭包的论证表明它的射影闭包维数至少为 $d-1$。
+从图内可见，该闭包是母簇的真子集。
+在闭包中的每条链后面添上母簇，即得反向界。
+
+由主元化简，射影子分量的实点在图中的部分恰为仿射素理想的全部实零点。
+在实子分量中取内点与闭包仍和这一限制交换，故所得子区域一致。
+符号条件和图册如定理 \ref{thm:test} 所述也可限制。
+由此归纳，$\mathcal P(Z)$ 蕴含所选图内的 $\mathcal R_{16}$。
+而 \eqref{eq:failure} 的证明恰好在这张图内，对 $Z_0$ 的一个邻域排除了 $\mathcal R_{16}$。
+如前即得 Zariski 开集的结论。
+\end{proof}
+
 \heading{机器核验的范围}
-形式化证明使用 Lean~4.37.0-rc1 和 Mathlib \cite{mathlib}。
+证明使用 Lean~4.37.0-rc1 和 Mathlib \cite{mathlib}。
 有限 Cauchy--Binet 论证改编自 OpenAI 的代码 \cite{openai}，球面障碍和标量分式法则借鉴了 PaperLib \cite{gdm}。
+与 Mathlib 中 Grassmann 簇点集的独立对应改编自 Tau Ceti \cite{tau}。
 
-已核验的定理 \texttt{Boundary.open\_counterexample} 对上述仿射谓词 $\mathcal N$ 证明了 \eqref{eq:failure}。
-特别地，\texttt{Boundary.generic\_failure} 对 $\mathcal N$ 保留原题的全部尺寸与 Zariski 量词，并给出否定结论。
-证明在实际行空间像的十六个坐标内进行。
-它验证双向象限条件，计算各截片素理想的维数，并在假定递归必要条件成立时得到四个指定子对。
-对同一个外部矩阵邻域，两组图坐标的邻域可以按 \eqref{eq:frames} 分别固定。
-第四子对的条件定理把分量链作为输入，起点处的反证则从要否定的假设中推出这条链。
+定理 \texttt{Boundary.open\_counterexample} 给出仿射检验在开集上失效的结论 \eqref{eq:failure}。
+对 $\mathcal N$ 保留原题的全部尺寸与 Zariski 量词，就得到 \texttt{Boundary.generic\_failure} 所否定的断言。
+证明在实际行空间像的十六个坐标内，核验了双向象限条件和截片素理想的维数。
+对同一个外部矩阵开集，两组图坐标的邻域可以按 \eqref{eq:frames} 分别固定。
+反证时可以从递归假设中推出四层分量链。
 
-定理 \texttt{Boundary.transfer} 适用于任意一族谓词 $P_{k,n}$，前提是证明
+实区域还可以直接计算。
+沿四个固定的素理想依次应用 \eqref{eq:rec} 的末行，暂缓判断这些素理想是否对应边界分量。
+每一步所得的区域都包含在初始像的闭包内。
+反射点处的一个括号比严格为负，故反射点也在该闭包之外，第三层边界的论证依然适用。
+对所有充分靠近 $Z_0$ 的 $Z$，定理 \texttt{Boundary.Pivot.open\_two\_patches} 给出同一个第四层内点集中的八维和十二维开片，并排除其上的十二维图册。
+独立核验分量选择的 \texttt{FourStep.select\_four} 要求象限条件，以及初始区域和前三个诱导区域的有限多项式符号描述。
+引理 \ref{lem:flag} 用半代数性在纸面上给出这些描述。
+
+射影部分位于 \texttt{Boundary.Pivot.Plucker} 命名空间。
+定理 \ref{thm:planes} 的欧氏开集结论见 \texttt{global\_open\_family}，对任意非空实 Zariski 开集的结论见 \texttt{global\_counterexample}。
+限制到指定坐标图时，每一步的射影分量、整体 Krull 维数、全部实点及诱导区域都经过核验。
+由此得到无额外前提的 \texttt{global\_failure}。
+记 $\mathcal Z^+_{k,n}$ 为所有正的 $n\times(k+4)$ 矩阵所成的集合。
+对任意一族谓词 $G_{k,n}$，两个转移定理的结论都是对 $G$ 的全尺寸一般性断言的否定。
+它们分别要求
 \[
- \begin{gathered}
-  \forall k\geq1,\quad\forall n\geq k+4,\quad\forall Z\in\R^{n\times(k+4)},\\
-  \left(\min_{|I|=k+4}\Delta_I(Z)>0\ \land\ P_{k,n}(Z)\right)
-    \ \Longrightarrow\ \mathcal N_{k,n}(Z).
- \end{gathered}
+ \begin{aligned}
+  &\forall k\ge1,\ \forall n\ge k+4,\ \forall Z\in\mathcal Z^+_{k,n},&
+  G_{k,n}(Z)&\ \Longrightarrow\ \mathcal N_{k,n}(Z),\\
+  &\forall Z\in\mathcal Z^+_{4,10},&
+  G_{4,10}(Z)&\ \Longrightarrow\ \mathcal P(Z).
+ \end{aligned}
 \]
-取 $P_{k,n}$ 为正几何时，这一对应见定理 \ref{thm:test} 证明的第一部分。
-定理 \ref{thm:main} 的逐个正矩阵结论、复非正规性、正规化及附录 \ref{sec:divisor} 的奇异除子均属纸面成果。
-形式化谓词没有包含定向、典范形式和留数。
-配套源码映射给出实际打印的类型及公理依赖。
+第一行用于 \texttt{Boundary.transfer}，第二行用于 \texttt{global\_transfer}。
+对已发表的定义，这两条蕴涵由纸面上的 A.1 和 (P1) 推出。
+两项形式化检验均未包含定向、典范形式和留数。
+
+另有一条代数引理核验第 \ref{sec:fraction} 节最后的矛盾，其前提是整环上的取值与共轭相容，二次关系成立，分母在整环中非零，且判别式在该点为负。
+对每个正矩阵 $Z$ 实现这些前提的几何构造由纸面证明给出。
+逐个正矩阵的实点障碍、两点纤维、正规化及附录 \ref{sec:divisor} 的奇异除子亦然。
 第 6 题完整命题尚无 Lean Comparator 验收。
