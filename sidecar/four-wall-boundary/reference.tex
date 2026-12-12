@@ -1,7 +1,7 @@
 % Numerical citations in order of first use for the paper.
 \begingroup
 \small\raggedright
-\begin{thebibliography}{19}
+\begin{thebibliography}{22}
 \setlength{\itemsep}{3pt}
 \setlength{\parsep}{0pt}
 \bibitem{at}
@@ -12,8 +12,8 @@ JHEP \textbf{10} (2014), 030.
 
 \bibitem{atlas}
 \emph{Theoretical Physics Research Atlas}.
-\href{https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/06-tree-amplituhedron-positive-geometry.md}{Problem~6, Positive geometry of general tree $m=4$ amplituhedra}.
-\loc{English statement at revision}{英文题面版本} \texttt{a722fed} (2026).
+Problem~6, Positive geometry of general tree $m=4$ amplituhedra.
+\loc{English statement, revision}{英文题面版本} \texttt{a722fed} \loc{(16 November 2026)}{（2026 年 11 月 16 日）}.
 
 \bibitem{abl}
 N.~Arkani-Hamed, Y.~Bai and T.~Lam.
@@ -22,6 +22,11 @@ JHEP \textbf{11} (2017), 039.
 \arxiv{1703.04541v2}, \S\S2.1, 5.3, A.1--A.3.
 
 \ifbrief\else
+\bibitem{coste}
+M.~Coste.
+\emph{An introduction to semialgebraic geometry}.
+\arxiv{2611.31550v1}, Theorem~2.3 and Corollary~2.4.
+
 \bibitem{borsuk}
 K.~Borsuk.
 \href{https://doi.org/10.4064/fm-20-1-177-190}{\emph{Drei Sätze über die $n$-dimensionale euklidische Sphäre}}.
@@ -46,6 +51,23 @@ T.~Lam.
 \emph{The combinatorial geometry of particle physics}.
 \href{https://doi.org/10.1137/25M1804959}{Proceedings of the ICM 2026}, vol.~4.
 \arxiv{2509.25372}, \S7.
+\fi
+
+\ifbrief\else
+\bibitem{mathlib}
+The Mathlib Community.
+\href{https://github.com/leanprover-community/mathlib4/tree/31ce06eaadf4a200c0e1407c5f10953cf606b8f8}{\emph{Mathlib for Lean 4}}, \loc{revision}{版本} \texttt{31ce06ea}.
+
+\bibitem{openai}
+OpenAI.
+\href{https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/OAI/Probability/SpanningForest/CauchyBinet.lean}{\emph{Cauchy--Binet}}, OpenAI Math, \loc{revision}{版本} \texttt{231fff3d}, \loc{lines}{第} 1--43\loc{}{ 行}.
+
+\bibitem{gdm}
+The PaperLib contributors.
+\emph{Formal Papers and PaperLib}.
+Google DeepMind, \loc{revision}{版本} \texttt{6fbdced1}.
+\href{https://github.com/google-deepmind/formal-papers/tree/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Topology/BorsukUlam}{Borsuk--Ulam},
+\href{https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Geometry/RetractRational/RegularMap.lean}{RegularMap}.
 \fi
 
 \bibitem{lamcell}

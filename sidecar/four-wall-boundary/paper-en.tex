@@ -126,7 +126,9 @@ Its insertion sign is $(-1)^{j-1}$, canceling the sign in the covector.
 There are only finitely many coordinates to check.
 Iterating to $r=4$ gives an $8\times4$ matrix $Q$ with all four-row minors of $ZQ$ positive.
 Thus $\det(CZQ)>0$ by Cauchy--Binet for every full nonnegative frame $C$.
-The nonnegative Grassmannian is compact, and the image is closed and semialgebraic by continuity and semialgebraic projection.
+The nonnegative Grassmannian is compact, so its image is closed by continuity.
+The induced Plücker coordinates are linear combinations of the source Plücker coordinates.
+Semialgebraicity follows by projecting the graph in affine charts \cite[Theorem~2.3 and Corollary~2.4]{coste}.
 
 For a four-set $I$ in increasing order, let $\br{I}$ denote the determinant obtained by stacking the rows $Z_I$ below a frame of $Y$.
 On $\br{3456}\ne0$ the quotients
@@ -215,7 +217,15 @@ For each pivot label $h$ there is a unique $u$ solving
 \begin{equation}\label{eq:inverse}
  z_h+u Z_J\in Y.
 \end{equation}
-The solution is rational in a Grassmann chart.
+For explicit coordinates use $z_1,\ldots,z_8$ as a basis and order the columns as $(1,2,7,8\mid 3,4,5,6)$.
+Write a frame of $Y$ as $[P_Y\mid F_Y]$.
+The denominator bracket tests $\det P_Y\ne0$, and the graph matrix is $y=P_Y^{-1}F_Y$.
+With $z_h=(b_P,b_F)$ and $Z_J=[L_P\mid L_F]$ in this order, the row equation and the Schur complement give
+\[
+ u(L_F-L_P y)=b_P y-b_F,\qquad
+ \det(L_F-L_P y)=\frac{\br{J}}{\br{3456}}.
+\]
+This makes the rational inverse explicit.
 The resulting four rows span $Y$ near the point in question, since independence is open.
 Writing $u_{i\ell}$ for entry $\ell$ of $u_i$, recover
 \[
@@ -261,7 +271,7 @@ To check this, describe the semialgebraic parent region on each of finitely many
 Discard polynomials vanishing identically on the chart of the parent.
 Off the remaining zero sets membership is locally constant.
 The closures of these zero sets form a finite union of proper algebraic subsets of the irreducible parent.
-All parent regions are closed and semialgebraic by \eqref{eq:rec}.
+All parent regions remain closed and semialgebraic by \eqref{eq:rec}, since membership in a relative interior or closure is expressible by quantifying over real points and ball radii.
 
 The algebraic boundary consequently contains $V_j$ as a component, since it contains its dense patch and cannot contain the entire parent.
 Taking the relative interior and closure retains the open wall and all its local limits.
@@ -479,6 +489,7 @@ If $\det\GG\ne0$, there are exactly two complex completions of $D$.
 Their quotient planes in $Q_{\C}$ are complementary.
 When $\det\GG<0$ these two planes are nonreal and conjugate.
 When $\det\GG>0$ both are real.
+Conversely, if all four blocks inject into the quotient and there are exactly two distinct complex completions, then $\det\GG\ne0$.
 \end{lemma}
 
 \begin{proof}
@@ -489,6 +500,10 @@ The complement is a nondegenerate two-space.
 Its quadratic form has two simple projective roots over $\C$, and their mutual pairing is nonzero, giving complementary planes.
 If $\det\GG<0$ the four-space spanned by the $\ell_i$ has either one or three negative directions, so the complement is definite.
 If $\det\GG>0$ the four-space has signature $(2,2)$ and the complement has signature $(1,1)$.
+
+For the converse, exactly two complex isotropic lines force the orthogonal complement to have dimension two.
+In dimension at least three a single quadratic equation has infinitely many projective solutions over $\C$.
+The two roots in dimension two force nondegeneracy, so the four original vectors span a nondegenerate four-space.
 \end{proof}
 
 \subsection{Adapting the data to an arbitrary positive matrix}
@@ -635,6 +650,7 @@ ABL apply normality to boundary curves in \S5.3 and discuss a relaxation in \S5.
 Nonnormality alone says nothing about failure of a particular residue formula.
 The argument in Section~\ref{sec:gram} survives the relaxation as long as the real-point rule and manifold requirement of A.1 are retained.
 
+\Needspace{10\baselineskip}
 \subsection{What changes upstairs}
 
 \begin{lemma}\label{lem:branches}
@@ -815,19 +831,56 @@ For $d>0$ it also requires $\mathcal R_{d-1}$ for \emph{every} child of \eqref{e
 The empty region in a chart is allowed.
 Let $\mathcal N_{k,n}(Z)$ require $\mathcal R_{4k}(\C^{4k},S_{B,e}(Z))$ for every $B,e$ just described.
 
-This condition is necessary under A.1 and (P1).
-Indeed, restricting to an affine Grassmann chart commutes with relative interiors and relative closures on that open set.
-Complex Zariski closure also commutes with restriction to a Zariski open set.
-The nonempty restrictions of the irreducible components remain irreducible, retain dimension and give exactly the components there.
-An atlas restricts to open subsets, and semialgebraic membership is described in the chart by finitely many real polynomial signs.
-Induction gives the claimed implication.
-It uses no choice of a canonical form.
+To match the affine test precisely, represent $V$ by its prime ideal $P$ in the complex coordinate ring of affine space.
+Its dimension is the coheight of $P$, namely the Krull dimension of the quotient by $P$.
+Take the ideal of all complex polynomials vanishing on the actual real boundary.
+The children correspond to its minimal primes $Q$ satisfying $\dim Q+1=\dim P$, with dimension understood in this sense.
+The real locus is the simultaneous real zero set of the entire ideal.
+
+\Needspace{8\baselineskip}
+\begin{theorem}\label{thm:test}
+A.1 and (P1) imply $\mathcal N_{k,n}(Z)$ for every admissible size and positive $Z$.
+There is a Euclidean open neighborhood $\mathcal U$ of $Z_0$ in $\R^{10\times8}$ such that
+\begin{equation}\label{eq:failure}
+ \forall Z\in\mathcal U,\qquad \min_{|I|=8}\Delta_I(Z)>0\quad\land\quad
+ \neg\mathcal N_{4,10}(Z).
+\end{equation}
+Consequently every nonempty real Zariski open subset of this matrix space contains a positive matrix failing the test.
+\end{theorem}
+
+\begin{proof}
+A Grassmann graph chart is the nonvanishing set of a pivot Plücker coordinate.
+Its entries are signed Plücker ratios, and the reverse map uses the minors of the graph frame.
+It is open in the complex Zariski topology and on real points in the ordinary topology.
+Restriction to an open set commutes with taking interior and closure in that topology.
+Apply this first to the Euclidean boundary, then to the complex closure, and finally to the interior and closure within each real child.
+Nonempty restrictions of irreducible components remain irreducible, have the same function field and retain dimension.
+Any containment between two such restrictions would persist upon taking closure, so these are exactly the components on the chart.
+An atlas restricts to open subsets.
+Each conjunction of homogeneous sign conditions uses a single representative, so on the normalized chart it suffices to check the two possible signs of the common scale.
+Thus membership is determined by finitely many real polynomial signs.
+Induction on dimension gives the claimed implication.
+
+For \eqref{eq:failure} use the common external neighborhood of the two frames above.
+Choose $B$ to be the first eight rows of $Z$ and use pivot columns $1,2,7,8$.
+The strict corner is in this chart by the positive denominator in \eqref{eq:q}.
+The chart also contains the central patch near the opened frame by the tail minor test.
+If $\mathcal R_{16}$ held here, the four steps of Lemma~\ref{lem:flag} would force $\mathcal R_{12}$ on the fourth child.
+Its relative interior near the central patch has eight separating coordinates by \eqref{eq:rank}.
+This contradicts the chart condition as in the proof of Theorem~\ref{thm:main}\textup{(i)}.
+The last assertion follows because a nonempty Euclidean open set is Zariski dense.
+\end{proof}
 
 \input{scope-en}
 
+\Needspace{9\baselineskip}
 \section{Relation to earlier work}\label{sec:literature}
 
-The four proportional pairs at $t=0$ in \eqref{eq:D} are the degree-two four-mass box of \cite[Example~4.5]{lamcell} and \cite[Example~13.12]{gl}.
+At $t=0$ in \eqref{eq:D}, the frame of $D_0$ is obtained by multiplying the eight projected rows $pz_3,\ldots,pz_{10}$ on the left by
+\[
+ C_{\mathrm{box}}=(w_1,x_1w_1,w_2,x_2w_2,w_3,x_3w_3,w_4,x_4w_4).
+\]
+This is the degree-two four-mass box of \cite[Example~4.5]{lamcell} and \cite[Example~13.12]{gl}.
 Four-line Schubert problems also occur in scattering calculations \cite{yang}.
 Algebraic degree alone cannot decide what happens on a positive region.
 For example, \cite[Theorem~1.3]{degree} exhibits an $m=4$ positroid cell of degree two on which the positive map is injective.

@@ -1,8 +1,24 @@
 \heading{机器核验的范围}
-配套的 Lean~4 工程用复多项式环的素理想表示仿射分量，对全部方程的实零点集取相对拓扑。
-已经核验的模块包括 \eqref{eq:sample} 的外部子式、任意正数据下的括号符号、两个标架的局部反解、判别式检验和从十二维坐标图连续单射到八维空间的障碍。
-各项结论的前提并不相同，尤其两个具体的标架邻域使用了上述样本。
-形式化检验没有包含定向、正规性、微分形式和留数。
-上文从 ABL 整体定义推出仿射必要条件的论证属于纸面证明。
-配套源码映射列出已核验结论的精确陈述和依赖。
-图谱原命题尚无完整的 Comparator 验收。
+形式化证明使用 Lean~4.37.0-rc1 和 Mathlib \cite{mathlib}。
+有限 Cauchy--Binet 论证改编自 OpenAI 的代码 \cite{openai}，球面障碍和标量分式法则借鉴了 PaperLib \cite{gdm}。
+
+已核验的定理 \texttt{Boundary.open\_counterexample} 对上述仿射谓词 $\mathcal N$ 证明了 \eqref{eq:failure}。
+特别地，\texttt{Boundary.generic\_failure} 对 $\mathcal N$ 保留原题的全部尺寸与 Zariski 量词，并给出否定结论。
+证明在实际行空间像的十六个坐标内进行。
+它验证双向象限条件，计算各截片素理想的维数，并在假定递归必要条件成立时得到四个指定子对。
+对同一个外部矩阵邻域，两组图坐标的邻域可以按 \eqref{eq:frames} 分别固定。
+第四子对的条件定理把分量链作为输入，起点处的反证则从要否定的假设中推出这条链。
+
+定理 \texttt{Boundary.transfer} 适用于任意一族谓词 $P_{k,n}$，前提是证明
+\[
+ \begin{gathered}
+  \forall k\geq1,\quad\forall n\geq k+4,\quad\forall Z\in\R^{n\times(k+4)},\\
+  \left(\min_{|I|=k+4}\Delta_I(Z)>0\ \land\ P_{k,n}(Z)\right)
+    \ \Longrightarrow\ \mathcal N_{k,n}(Z).
+ \end{gathered}
+\]
+取 $P_{k,n}$ 为正几何时，这一对应见定理 \ref{thm:test} 证明的第一部分。
+定理 \ref{thm:main} 的逐个正矩阵结论、复非正规性、正规化及附录 \ref{sec:divisor} 的奇异除子均属纸面成果。
+形式化谓词没有包含定向、典范形式和留数。
+配套源码映射给出实际打印的类型及公理依赖。
+第 6 题完整命题尚无 Lean Comparator 验收。

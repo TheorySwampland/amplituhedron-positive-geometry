@@ -1,9 +1,26 @@
 \heading{Scope of machine checking.}
-The accompanying Lean~4 development uses prime ideals of complex polynomials to encode affine components, and real zeros of all their equations for the relative topology.
-The checked modules include the external minors of \eqref{eq:sample}, the bracket sign for arbitrary positive data, the two local frame inversions, the discriminant test and the obstruction to a continuous injection from a twelve-dimensional chart into eight coordinates.
-These assertions have different hypotheses.
-In particular the two explicit frame neighborhoods use the displayed sample.
-The formal test omits orientation, normality, forms and residues.
-The implication from the global ABL definition to the affine test just proved above is a mathematical argument.
-The accompanying source map records the exact statements of the checked results and their dependencies.
-There is no accepted Comparator verification of the full Atlas proposition.
+The formal proof uses Lean~4.37.0-rc1 and Mathlib \cite{mathlib}.
+The finite Cauchy--Binet argument is adapted from OpenAI \cite{openai}.
+The sphere obstruction and scalar fraction rules draw on PaperLib \cite{gdm}.
+
+The checked theorem \texttt{Boundary.open\_counterexample} proves \eqref{eq:failure} for the affine predicate $\mathcal N$ just defined.
+In particular \texttt{Boundary.generic\_failure} negates the assertion with all the original size and Zariski quantifiers applied to $\mathcal N$.
+The proof works in the sixteen coordinates of the actual row-space image.
+It verifies the two-sided orthant, computes dimensions of the primes of the slices and, assuming the recursive condition, obtains all four prescribed children.
+The two graph neighborhoods in \eqref{eq:frames} can be fixed throughout one open set of external matrices.
+The conditional fourth-child theorem takes the chain as input.
+The contradiction at the initial pair supplies the chain from the assumption it refutes.
+
+The theorem \texttt{Boundary.transfer} applies to any family of predicates $P_{k,n}$ provided one proves
+\[
+ \begin{gathered}
+  \forall k\geq1,\quad\forall n\geq k+4,\quad\forall Z\in\R^{n\times(k+4)},\\
+  \left(\min_{|I|=k+4}\Delta_I(Z)>0\ \land\ P_{k,n}(Z)\right)
+    \ \Longrightarrow\ \mathcal N_{k,n}(Z).
+ \end{gathered}
+\]
+For positive geometry this comparison is the first part of the proof of Theorem~\ref{thm:test}.
+The uniform result for every positive $Z$ in Theorem~\ref{thm:main}, complex nonnormality, normalization and the singular divisor in Appendix~\ref{sec:divisor} are paper results.
+The formal predicate omits orientation, canonical forms and residues.
+The companion source map gives the computed types and axiom dependencies.
+There is no Lean Comparator acceptance of the full statement of Problem~6.

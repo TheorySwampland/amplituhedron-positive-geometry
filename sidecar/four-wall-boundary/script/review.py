@@ -6,6 +6,7 @@ With --stage it copies only the four successfully checked PDFs to output/pdf.
 from argparse import ArgumentParser
 from hashlib import sha256
 from pathlib import Path
+import json
 import re
 from shutil import copyfile
 from subprocess import check_output
@@ -66,22 +67,56 @@ def read(*command):
     return check_output(command, text=True, encoding="utf-8")
 
 
-def inspect(name):
-    pdf = AUX / (name + ".pdf")
-    log = (AUX / (name + ".log")).read_text()
+def dependencies(name):
     deps = [name, "format", "reference"]
     if name.startswith("paper-"):
         deps += ["scope-" + name[-2:], "divisor-" + name[-2:]]
     else:
         deps += ["brief-scope-" + name[-2:]]
-    for dep in deps:
-        require(pdf.stat().st_mtime_ns >= (BASE / (dep + ".tex")).stat().st_mtime_ns,
-                f"Recompile {name} after {dep}.tex")
+    return [BASE / (dep + ".tex") for dep in deps]
+
+
+def fingerprint(path):
+    return sha256(path.read_bytes()).hexdigest()
+
+
+def staged_record():
+    return {name: {"file": fingerprint(PDF / (name + ".pdf")),
+                   "input": {p.name: fingerprint(p) for p in dependencies(name)}}
+            for name in ITEMS}
+
+
+def numbering(name):
+    data = (AUX / (name + ".aux")).read_text()
+    numbered = dict(re.findall(r"^\\newlabel\{([^}]+)\}\{\{([^}]+)\}", data, re.M))
+    bibliography = dict(re.findall(r"^\\bibcite\{([^}]+)\}\{([^}]+)\}", data, re.M))
+    labels, _, citations, _ = structure(source(name))
+    require(set(labels) == set(numbered), f"{name}: check numbered labels")
+    require(set(citations) == set(bibliography), f"{name}: check numbered bibliography")
+    if name.startswith("paper-"):
+        # These references are also used by the independent proof map.
+        cited = {"thm:main": "1.1", "thm:test": "7.1", "sec:scope": "7.3",
+                 "thm:divisor": "A.1", "eq:rec": "2", "eq:sample": "30",
+                 "eq:frames": "31", "eq:graph": "32", "eq:samplegram": "33",
+                 "eq:poly": "34", "eq:rank": "35", "eq:necessary": "36",
+                 "eq:failure": "37"}
+        require(cited.items() <= numbered.items(), f"{name}: check proof map numbering")
+    return numbered, bibliography
+
+
+def inspect(name):
+    pdf = AUX / (name + ".pdf")
+    log = (AUX / (name + ".log")).read_text()
+    for dep in dependencies(name):
+        require(pdf.stat().st_mtime_ns >= dep.stat().st_mtime_ns,
+                f"Recompile {name} after {dep.name}")
     errors = BAD_LOG.findall(log)
     require(not errors and "Output written on" in log, f"{name}: inspect TeX log {errors}")
     info = read("pdfinfo", pdf)
     meta = read("pdfinfo", "-meta", pdf)
     urls = set(re.findall(r"Annotation\s+(\S+)", read("pdfinfo", "-url", pdf)))
+    require(not any("theoretical-physics-research-atlas" in url.lower() for url in urls),
+            f"{name}: use the versioned Atlas citation without a private URL")
     body = read("pdftotext", "-layout", pdf, "-")
     require(not re.search(r"^Author:\s*\S+", info, re.M), f"{name}: author field")
     require(not FORBIDDEN.search(info + meta + body + "\n".join(urls)), f"{name}: unexpected private text")
@@ -120,7 +155,11 @@ if __name__ == "__main__":
     if not args.source_only:
         links = [inspect(name) for name in ITEMS]
         require(links[0] == links[1] and links[2] == links[3], "Bilingual URL sets differ")
+        for genre in ("paper", "significance"):
+            require(numbering(genre + "-en") == numbering(genre + "-zh"),
+                    f"{genre}: numbering differs by language")
         if args.stage:
             PDF.mkdir(parents=True, exist_ok=True)
             for name in ITEMS:
                 copyfile(AUX / (name + ".pdf"), PDF / (name + ".pdf"))
+            (PDF.parent / "review.json").write_text(json.dumps(staged_record(), indent=2) + "\n")
