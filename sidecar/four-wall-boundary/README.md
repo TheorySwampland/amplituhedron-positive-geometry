@@ -11,7 +11,7 @@
 
 [形式化映射](lean-map.md) · [核验范围](verification.md) · [复现说明](reproduce.md) · [公开工作对照](prior-art.md) · [Lean 源码指纹](lean-source.json)
 
-**阅读限制。** 纸面的全正矩阵证明与形式化的仿射必要条件范围不同。具体声明以前一段所列的核验记录为准。不能将任何一组局部结果、必要条件或公理输出称为图谱第 6 题完整 Comparator 验收。尚无独立的人类同行审稿结论。
+**核验边界。** 定理 7.1 的式 (37) 见 `Boundary.open_counterexample`。它在全部八十个实坐标中的一个开集上排除了仿射必要条件。`Boundary.generic_failure` 由此否定该条件的全尺寸一般性断言。若要改成任意外部谓词，须满足 `Boundary.transfer` 的全尺寸、逐个正矩阵蕴涵前提。纸面定理 1.1 的范围更广。第 6 题完整命题尚无 Comparator 验收，亦无独立的人类同行审稿结论。
 
 ## 稿源与增量
 
@@ -25,7 +25,7 @@
 
 ## 本地恢复
 
-在本目录执行。以下指令只读 Git 对象，最后一项在本目录忽略的 `tmp/` 下创建新的本地审阅副本，不切换工作树、不导出 Git 历史、不上传。
+在本目录执行。若 TeX 输入有更新，先按本机配置重新编译受影响的入口，再执行 `uv run --no-project --offline python -B script/review.py --stage`。它在检查全部四份日志和 PDF 后，更新 [PDF 与输入指纹](output/review.json)。组包时再次比对指纹，拒绝混用不同版本的输入和 PDF。以下指令只读 Git 对象，最后一项在本目录忽略的 `tmp/` 下创建新的本地审阅副本，不切换工作树、不导出 Git 历史、不上传。
 
 ```sh
 uv run --no-project --offline python -B script/certificate.py
@@ -36,4 +36,4 @@ uv run --no-project --offline python -B script/packet.py --assemble
 
 独立副本使用原始锁版的 Lean 源码、依赖清单、许可、审计入口和上游修改声明，重写说明文档内相对链接以便在独立仓库中导航。清单中的文件全部按 SHA-256 核对。请将副本视为本地送审材料。论文与 PDF 元数据匿名，代码保留第三方归属与原修改声明。没有替新稿或新代码指定公开许可证。
 
-编译和提交时保持本端材料与并行 Lean 工作分离。若 Lean 版本向前推进，先检查新提交及核验证据，按结果同步两种语言的范围说明和映射，再用 `script/packet.py --pin <commit>` 更新清单。只有源文件本身改过的 TeX 入口才需要重新生成。不要将其它单元的工作树草稿混入已锁定的版本。
+编译和提交时保持本端材料与并行 Lean 工作分离。若 Lean 版本向前推进，先检查新提交及核验证据，按结果同步两种语言的范围说明和映射，再用 `script/packet.py --pin <commit>` 更新清单。直接或间接输入有变化的 TeX 入口需要重新生成。不要将其它单元的工作树草稿混入已锁定的版本。

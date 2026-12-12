@@ -25,7 +25,7 @@ latexmk -xelatex -outdir=.aux -interaction=nonstopmode -halt-on-error significan
 latexmk -xelatex -outdir=.aux -interaction=nonstopmode -halt-on-error significance-zh.tex
 ```
 
-The [review script](script/review.py) compares equation blocks, labels, citations and cross-references across languages. After compilation it checks final log files, font embedding, link sets, extractable text, metadata and page extents using Poppler commands `pdftotext`, `pdffonts` and `pdfinfo`. The optional `--stage` copies the checked PDFs to `output/pdf`. Omit the switch for a read-only review.
+The [review script](script/review.py) compares equation blocks, labels, citations and cross-references across languages. After compilation it checks final log files, font embedding, link sets, extractable text, metadata and page extents using Poppler commands `pdftotext`, `pdffonts` and `pdfinfo`. The optional `--stage` copies the checked PDFs to `output/pdf` and records the input hashes with each PDF in [the review inventory](output/review.json). Omit the switch for a read-only review.
 
 ```sh
 uv run --no-project --offline python -B script/review.py --source-only
@@ -36,7 +36,7 @@ Compiler versions, timestamps, fonts and citation link wrapping can change PDF b
 
 ## Lean
 
-Use the [Lean project](../../research/recursive-boundary-lean/output/lean/) at the revision in [lean-source.json](lean-source.json). In a standalone copy the project directory is `lean/`. Its checked and unchecked entry points are listed separately in [verification.md](verification.md). Start with the pinned [toolchain](../../research/recursive-boundary-lean/output/lean/lean-toolchain), [Lake configuration](../../research/recursive-boundary-lean/output/lean/lakefile.toml) and [dependency manifest](../../research/recursive-boundary-lean/output/lean/lake-manifest.json). The Mathlib revision is `31ce06eaadf4a200c0e1407c5f10953cf606b8f8`. Retain the manifest and omit any path overrides from another machine.
+Use the [Lean project](../../research/recursive-boundary-lean/output/lean/) at the revision in [lean-source.json](lean-source.json). In a standalone copy the project directory is `lean/`. The main checked target is `Boundary.Main`. Its mathematical scope and the auxiliary audit are recorded in [verification.md](verification.md). Start with the pinned [toolchain](../../research/recursive-boundary-lean/output/lean/lean-toolchain), [Lake configuration](../../research/recursive-boundary-lean/output/lean/lakefile.toml) and [dependency manifest](../../research/recursive-boundary-lean/output/lean/lake-manifest.json). The Mathlib revision is `31ce06eaadf4a200c0e1407c5f10953cf606b8f8`. Retain the manifest and omit any path overrides from another machine.
 
 On an independent machine with Git, elan and network access, use the following commands **inside the copied Lean project**. These are restoration instructions. The writing and review of this article used existing build records and did not perform a second full Lean build.
 
@@ -44,18 +44,20 @@ On an independent machine with Git, elan and network access, use the following c
 export LEAN_NUM_THREADS=1
 elan toolchain install "$(cat lean-toolchain)"
 lake exe cache get
-lake build Boundary.Sample Boundary.Generic
-lake build Boundary.FourStep Boundary.Necessary
+lake build Boundary.Main
+lake env lean audit/Result.lean
 ```
 
-To reproduce the ingredient audit, build its explicit imports and pass the file to Lean. An audit reads the elaborated types and prints the transitive axioms. Check that the command exits successfully, and inspect the axiom lists rather than relying on a line count.
+The last command should exit successfully. Compare its output to [the result transcript](../../research/recursive-boundary-lean/output/lean/audit/Result.txt). Inspect the printed definitions of `Necessary` and `EverySize`, the neighborhood and real Zariski quantifiers, the type of `Boundary.generic_failure` and the premise of `Boundary.transfer`. Check the printed axiom lists for the individual declarations.
+
+The ingredient audit can be run in the same checkout. The command below collects its explicit imports into one incremental build. The transcript is [Kernel.txt](../../research/recursive-boundary-lean/output/lean/audit/Kernel.txt).
 
 ```sh
-awk '$1 == "import" { print $2 }' audit/Kernel.lean | xargs -n 1 lake build
+awk '$1 == "import" { print $2 }' audit/Kernel.lean | xargs lake build
 lake env lean audit/Kernel.lean
 ```
 
-The separate proposed result target is built with `lake build Boundary.Main` and inspected with `lake env lean audit/Result.lean`. A failed import is not a proof of the exported result. Consult the verification record before attributing a result to this target. There is no corresponding full Atlas Comparator test in this distribution.
+Both audits read elaborated types and print transitive axiom dependencies. There is no full Atlas Comparator test in this distribution. To check the bytes of a fresh standalone packet before any builds, run `shasum -a 256 -c SHA256SUMS` in its top directory, or use an equivalent SHA-256 checker.
 
 ## Source provenance
 
@@ -64,5 +66,7 @@ OpenAI's finite Cauchy–Binet argument and adaptations from Google DeepMind's P
 ## 中文复现说明
 
 在本目录运行上面的有理数核查和双语核对命令。四个 TeX 入口分别对应中英文全文与中英文重要性说明，共用文献表和排版设置。本机按既有 latexmk 设置读取首行引擎标记。其他机器可以显式选 XeLaTeX。独立副本中的 `lean/` 只需锁定的工具链、清单及所列源码与许可，不应包含原机器的缓存、路径覆盖或构建产物。
+
+独立副本可先在根目录用 `shasum -a 256 -c SHA256SUMS` 核对文件，再进入 `lean/` 按上面的顺序构建 `Boundary.Main`，分别用 `lake env lean audit/Result.lean` 与 `lake env lean audit/Kernel.lean` 核对两份记录。后者的导入目标可在同一工作树增量构建。
 
 先读[核验记录](verification.md)，再核对[定理映射](lean-map.md)中的隐式参数、正性、非退化性、相对内点和邻域量词。构建一个模块、打印某条定理的公理和用独立的 Comparator 核对完整题面是不同操作。文稿的全正矩阵范围、正规化结论和奇异除子加强须按各自的纸面证明阅读。

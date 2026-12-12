@@ -13,6 +13,8 @@ import json
 import re
 import tarfile
 
+from review import staged_record
+
 BASE = Path(__file__).resolve().parents[1]
 REPOSITORY = BASE.parents[1]
 PROJECT = "research/recursive-boundary-lean/output/lean"
@@ -53,12 +55,37 @@ def source_at(rev):
             # Keep third-party licenses and modification notices byte for byte.
             lean_file = (name == "Boundary.lean" or
                          (path.parts[0] in ("Boundary", "PaperLib", "audit") and path.suffix == ".lean"))
-            if name in CORE or path.parts[0] == "license" or lean_file:
+            audit_printout = path.parts[0] == "audit" and path.suffix == ".txt"
+            if name in CORE or path.parts[0] == "license" or lean_file or audit_printout:
                 files[name] = archive.extractfile(member).read()
     missing = CORE.difference(files)
     if missing or "Boundary/Basic.lean" not in files or not any(n.startswith("license/") for n in files):
         raise ValueError(f"Missing source or dependency records {missing}")
-    return dict(sorted(files.items()))
+    return audited_closure(files)
+
+
+LOCAL_IMPORT = re.compile(
+    r"^(?:public )?import\s+(Boundary(?:\.\w+)*|PaperLib(?:\.\w+)*)\s*$", re.M)
+
+
+def audited_closure(files):
+    """Export the local imports of recorded audits and the library entry."""
+    audits = {n.removesuffix(".txt") + ".lean" for n in files
+              if n.startswith("audit/") and n.endswith(".txt")}
+    if not {"audit/Kernel.lean", "audit/Result.lean"}.issubset(audits):
+        raise ValueError("Both interface and result transcripts are required")
+    pending = list(audits | {"Boundary.lean"})
+    found = set()
+    while pending:
+        name = pending.pop()
+        if name in found:
+            continue
+        if name not in files:
+            raise ValueError(f"Missing local import or audit source {name}")
+        found.add(name)
+        pending.extend(m.replace(".", "/") + ".lean"
+                       for m in LOCAL_IMPORT.findall(files[name].decode()))
+    return {n: files[n] for n in sorted(files) if not n.endswith(".lean") or n in found}
 
 
 def record(rev, files):
@@ -70,6 +97,28 @@ def record(rev, files):
     }
 
 
+def check_printout(files, name):
+    """Check the text of an existing Lean audit. This is not a kernel replay."""
+    source = files[name.removesuffix(".txt") + ".lean"].decode()
+    log = files[name].decode()
+    if re.search(r"(?:error:|sorryAx|/Users/|/home/|file://)", log):
+        raise ValueError(f"Check failed or nonportable audit {name}")
+    requests = re.findall(r"^#print axioms (\S+)", source, re.M)
+    pattern = r"^'([^'\n]+)' (?:depends on axioms:\s*\[([^\]]*)\]|does not depend on any axioms)"
+    printed = re.findall(pattern, log, re.M)
+    if len(requests) != len(printed) or not requests:
+        raise ValueError(f"Incomplete axiom output in {name}")
+    combined = set()
+    for requested, (full, raw) in zip(requests, printed, strict=True):
+        if not (full == requested or full.endswith("." + requested)):
+            raise ValueError(f"Unexpected declaration {full} in {name}, expected {requested}")
+        ax = {re.sub(r"\.\{[^}]*\}$", "", a.strip()) for a in raw.split(",") if a.strip()}
+        combined.update(ax)
+    if combined.difference({"propext", "Classical.choice", "Quot.sound"}):
+        raise ValueError(f"Inspect the axiom list in {name}: {sorted(combined)}")
+    print(f"{name}: {len(printed)} recorded queries, {sorted(combined)}")
+
+
 def inspect_sources(files):
     modules = set()
     imports = set()
@@ -78,16 +127,20 @@ def inspect_sources(files):
             continue
         modules.add(name.removesuffix(".lean").replace("/", "."))
         code = data.decode()
-        for m in re.finditer(r"^(?:public )?import\s+(Boundary(?:\.\w+)*|PaperLib(?:\.\w+)*)\s*$",
-                             code, re.M):
-            imports.add(m.group(1))
+        imports.update(LOCAL_IMPORT.findall(code))
     if not imports.issubset(modules):
         raise ValueError(f"Missing local imports {sorted(imports - modules)}")
     print(f"{len(files)} pinned files, {len(modules)} Lean files, {len(imports)} local import targets")
+    for name in files:
+        if name.startswith("audit/") and name.endswith(".txt"):
+            check_printout(files, name)
 
 
 def write_local(files):
     # Deliberately no Git history, hidden files, caches, submission utilities or private work notes.
+    receipt = BASE / "output" / "review.json"
+    if json.loads(receipt.read_text()) != staged_record():
+        raise ValueError("TeX or PDF changed after staging. Rebuild affected documents and run review.py --stage")
     output = {f"lean/{name}": data for name, data in files.items()}
     for name in TEX:
         output[name + ".tex"] = (BASE / (name + ".tex")).read_bytes()
@@ -97,7 +150,7 @@ def write_local(files):
     for name in MARKDOWN:
         text = (BASE / name).read_text().replace(RELATIVE, "lean/")
         output[name] = text.encode()
-    for name in ("script/certificate.py", "script/review.py", "lean-source.json"):
+    for name in ("script/certificate.py", "script/review.py", "lean-source.json", "output/review.json"):
         output[name] = (BASE / name).read_bytes()
     output["README.md"] = output["reproduce.md"]
     for name, data in output.items():
