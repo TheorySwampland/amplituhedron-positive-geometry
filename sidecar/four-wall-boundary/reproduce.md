@@ -36,7 +36,7 @@ Compiler versions, timestamps, fonts and citation link wrapping can change PDF b
 
 ## Lean
 
-Use the [Lean project](../../research/recursive-boundary-lean/output/lean/) at the revision in [lean-source.json](lean-source.json). In a standalone copy the project directory is `lean/`. Start with `Boundary.Global` for Theorem 7.2 or `Boundary.Main` for the affine Theorem 7.1. The [verification record](verification.md) lists the other targets and their precise scope. Start with the pinned [toolchain](../../research/recursive-boundary-lean/output/lean/lean-toolchain), [Lake configuration](../../research/recursive-boundary-lean/output/lean/lakefile.toml) and [dependency manifest](../../research/recursive-boundary-lean/output/lean/lake-manifest.json). The Mathlib revision is `31ce06eaadf4a200c0e1407c5f10953cf606b8f8`. Retain the manifest and omit any path overrides from another machine.
+Use the [Lean project](../../research/recursive-boundary-lean/output/lean/) at the revision in [lean-source.json](lean-source.json). In a standalone copy the project directory is `lean/`. The three main targets are `Boundary.Main` for the affine part of Theorem 7.1, `Boundary.Global` for the projective Theorem 7.2 and `Boundary.NormalRecursion` for Theorem 7.3. The [verification record](verification.md) lists the other targets and their precise scope. Start with the pinned [toolchain](../../research/recursive-boundary-lean/output/lean/lean-toolchain), [Lake configuration](../../research/recursive-boundary-lean/output/lean/lakefile.toml) and [dependency manifest](../../research/recursive-boundary-lean/output/lean/lake-manifest.json). The Mathlib revision is `31ce06eaadf4a200c0e1407c5f10953cf606b8f8`. Retain the manifest and omit any path overrides from another machine.
 
 On an independent machine with Git, elan and network access, use the following commands **inside the copied Lean project**. These are restoration instructions. The writing and review of this article used existing build records and did not perform a second full Lean build.
 
@@ -44,12 +44,13 @@ On an independent machine with Git, elan and network access, use the following c
 export LEAN_NUM_THREADS=1
 elan toolchain install "$(cat lean-toolchain)"
 lake exe cache get
-lake build Boundary.Global Boundary.Main
+lake build Boundary.Global Boundary.Main Boundary.NormalRecursion
 lake env lean audit/Global.lean
 lake env lean audit/Result.lean
+lake env lean audit/Normal.lean
 ```
 
-Each command must exit successfully. In the [global transcript](../../research/recursive-boundary-lean/output/lean/audit/Global.txt#L289-L334) check the dimension of the Grassmannian, `Restriction.descend`, the chart restriction, the ordinary open neighborhood, `global_counterexample`, `global_failure` and the premise of `global_transfer`. In the [affine transcript](../../research/recursive-boundary-lean/output/lean/audit/Result.txt#L639-L662) compare this premise to `Boundary.transfer`. The two implications have different quantifiers and consequents.
+Each command must exit successfully. In the [global transcript](../../research/recursive-boundary-lean/output/lean/audit/Global.txt#L289-L334) check the dimension of the Grassmannian, `Restriction.descend`, the chart restriction, the ordinary open neighborhood, `global_counterexample`, `global_failure` and the premise of `global_transfer`. In the [affine transcript](../../research/recursive-boundary-lean/output/lean/audit/Result.txt#L639-L662) compare this premise to `Boundary.transfer`. The two implications have different quantifiers and consequents. For the [normality audit](../../research/recursive-boundary-lean/output/lean/audit/Normal.txt#L126-L162), distinguish the local ring statement for the fixed prime from the failure of the recursion that would impose normality there.
 
 To reproduce the whole set of included audits in the **same checkout**, collect their direct imports into one incremental build and run the audit programs. The following loop deliberately avoids building the entire dependency library. It also avoids overwriting any saved transcript.
 
@@ -73,6 +74,6 @@ OpenAI's finite Cauchy–Binet argument, adaptations from Google DeepMind's Pape
 
 在本目录运行上面的有理数核查和双语核对命令。四个 TeX 入口分别对应中英文全文与中英文重要性说明，共用文献表和排版设置。本机按既有 latexmk 设置读取首行引擎标记。其他机器可以显式选 XeLaTeX。独立副本中的 `lean/` 只需锁定的工具链、清单及所列源码与许可，不应包含原机器的缓存、路径覆盖或构建产物。
 
-独立副本可先在根目录用 `shasum -a 256 -c SHA256SUMS` 核对文件，再进入 `lean/`。在同一个工作树内增量构建 `Boundary.Global` 和 `Boundary.Main`，核对 `audit/Global.lean` 与 `audit/Result.lean` 的输出。按上文循环可核对全部审计程序，结果与同名 `.txt` 逐项比对。整体射影版仅对尺寸 $(4,10)$ 要求外部蕴涵，仿射版则对全部合规尺寸要求蕴涵。
+独立副本可先在根目录用 `shasum -a 256 -c SHA256SUMS` 核对文件，再进入 `lean/`。在同一个工作树内增量构建 `Boundary.Global`、`Boundary.Main` 和 `Boundary.NormalRecursion`，核对 `audit/Global.lean`、`audit/Result.lean` 与 `audit/Normal.lean` 的输出。按上文循环可核对全部审计程序，结果与同名 `.txt` 逐项比对。整体射影版仅对尺寸 $(4,10)$ 要求外部蕴涵，仿射版则对全部合规尺寸要求蕴涵。
 
 先读[核验记录](verification.md)，再核对[定理映射](lean-map.md)中的隐式参数、正性、非退化性、相对内点和邻域量词。构建一个模块、打印某条定理的公理和用独立的 Comparator 核对完整题面是不同操作。文稿的全正矩阵范围、正规化结论和奇异除子加强须按各自的纸面证明阅读。

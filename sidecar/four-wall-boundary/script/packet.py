@@ -12,6 +12,7 @@ from tempfile import mkdtemp
 import json
 import re
 import tarfile
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from review import staged_record
 
@@ -73,7 +74,8 @@ def audited_closure(files):
     """Export the local imports of the documented builds and recorded audits."""
     audits = {n.removesuffix(".txt") + ".lean" for n in files
               if n.startswith("audit/") and n.endswith(".txt")}
-    expected = {f"audit/{name}.lean" for name in ("Kernel", "Result", "Projective", "Global", "Trace")}
+    expected = {f"audit/{name}.lean" for name in
+                ("Kernel", "Result", "Projective", "Global", "Trace", "Normal")}
     if not expected.issubset(audits):
         raise ValueError(f"Missing transcripts for {sorted(expected.difference(audits))}")
     pending = list(audits | {"Boundary.lean"})
@@ -138,6 +140,36 @@ def inspect_sources(files):
             check_printout(files, name)
 
 
+def local_archive(output, scratch):
+    """Make a portable ZIP with stable entry metadata and verify its bytes."""
+    buffer = BytesIO()
+    root = "four-wall-boundary/"
+    with ZipFile(buffer, "w") as packet:
+        for name, data in sorted(output.items()):
+            entry = ZipInfo(root + name)
+            entry.create_system = 3
+            entry.external_attr = 0o100644 << 16
+            packet.writestr(entry, data, compress_type=ZIP_DEFLATED, compresslevel=6)
+    data = buffer.getvalue()
+    checksum = digest(data)
+    location = scratch / f"four-wall-boundary-{checksum[:12]}.zip"
+    if location.is_symlink():
+        raise ValueError("Refusing a redirected packet path")
+    if not location.exists():
+        with location.open("xb") as target:
+            target.write(data)
+    if digest(location.read_bytes()) != checksum:
+        raise ValueError("A different archive is already present")
+    with ZipFile(location) as packet:
+        if sorted(packet.namelist()) != [root + n for n in sorted(output)]:
+            raise ValueError("Unexpected ZIP inventory")
+        for name, file_data in output.items():
+            if packet.read(root + name) != file_data:
+                raise ValueError(f"Archive differs at {name}")
+    print(f"Local ZIP: {location.relative_to(BASE)}")
+    print(f"ZIP SHA-256: {checksum}")
+
+
 def write_local(files):
     # Deliberately no Git history, hidden files, caches, submission utilities or private work notes.
     receipt = BASE / "output" / "review.json"
@@ -162,8 +194,17 @@ def write_local(files):
                     continue
                 if target == "lean/":
                     continue
-                if target.split("#", 1)[0] not in output:
+                local, _, anchor = target.partition("#")
+                if local not in output:
                     raise ValueError(f"Unresolved packet link in {name}: {target}")
+                if anchor.startswith("L"):
+                    span = re.fullmatch(r"L(\d+)(?:-L(\d+))?", anchor)
+                    if not span:
+                        raise ValueError(f"Invalid line range {target}")
+                    first = int(span.group(1))
+                    last = int(span.group(2) or first)
+                    if not 1 <= first <= last <= len(output[local].splitlines()):
+                        raise ValueError(f"Out-of-range link in {name}: {target}")
     output["SHA256SUMS"] = "".join(
         f"{digest(data)}  {name}\n" for name, data in sorted(output.items())).encode()
     scratch = BASE / "tmp"
@@ -178,13 +219,14 @@ def write_local(files):
         if file.read_bytes() != data:
             raise OSError(name)
     print(f"Local packet only: {directory.relative_to(BASE)}")
+    local_archive(output, scratch)
 
 
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     action = parser.add_mutually_exclusive_group()
     action.add_argument("--pin", metavar="COMMIT", help="write a new source inventory in this sidecar")
-    action.add_argument("--assemble", action="store_true", help="prepare a fresh local copy under tmp")
+    action.add_argument("--assemble", action="store_true", help="prepare a local copy and checked ZIP under tmp")
     args = parser.parse_args()
     saved = None if args.pin else json.loads(LOCK.read_text())
     rev = args.pin or saved["commit"]
