@@ -10,7 +10,7 @@ The script uses Python 3.10 or newer and only the standard library. No network o
 uv run --no-project --offline python -B script/certificate.py
 ```
 
-The expected normalized discriminant is $-152/42849$. The program also checks (33) and (34) by exact interpolation with proved degree bounds. This checks the rational example, including the convention that the six frame columns are fixed while solving the closed-wall quadratic. It is independent of the argument for arbitrary positive data.
+The two pencils in §6 give eigenvalues $3/4,2/3$ and a binary form with discriminant $-1$, respectively. In §7 the expected normalized discriminant is $-152/42849$. The program also checks (33) and (34) by exact interpolation with proved degree bounds. This checks the rational example, including the convention that the six frame columns are fixed while solving the closed-wall quadratic. It is independent of the argument for arbitrary positive data.
 
 ## TeX
 
@@ -36,7 +36,7 @@ Compiler versions, timestamps, fonts and citation link wrapping can change PDF b
 
 ## Lean
 
-Use the [Lean project](../../research/recursive-boundary-lean/output/lean/) at the revision in [lean-source.json](lean-source.json). In a standalone copy the project directory is `lean/`. The main checked target is `Boundary.Main`. Its mathematical scope and the auxiliary audit are recorded in [verification.md](verification.md). Start with the pinned [toolchain](../../research/recursive-boundary-lean/output/lean/lean-toolchain), [Lake configuration](../../research/recursive-boundary-lean/output/lean/lakefile.toml) and [dependency manifest](../../research/recursive-boundary-lean/output/lean/lake-manifest.json). The Mathlib revision is `31ce06eaadf4a200c0e1407c5f10953cf606b8f8`. Retain the manifest and omit any path overrides from another machine.
+Use the [Lean project](../../research/recursive-boundary-lean/output/lean/) at the revision in [lean-source.json](lean-source.json). In a standalone copy the project directory is `lean/`. Start with `Boundary.Global` for Theorem 7.2 or `Boundary.Main` for the affine Theorem 7.1. The [verification record](verification.md) lists the other targets and their precise scope. Start with the pinned [toolchain](../../research/recursive-boundary-lean/output/lean/lean-toolchain), [Lake configuration](../../research/recursive-boundary-lean/output/lean/lakefile.toml) and [dependency manifest](../../research/recursive-boundary-lean/output/lean/lake-manifest.json). The Mathlib revision is `31ce06eaadf4a200c0e1407c5f10953cf606b8f8`. Retain the manifest and omit any path overrides from another machine.
 
 On an independent machine with Git, elan and network access, use the following commands **inside the copied Lean project**. These are restoration instructions. The writing and review of this article used existing build records and did not perform a second full Lean build.
 
@@ -44,29 +44,35 @@ On an independent machine with Git, elan and network access, use the following c
 export LEAN_NUM_THREADS=1
 elan toolchain install "$(cat lean-toolchain)"
 lake exe cache get
-lake build Boundary.Main
+lake build Boundary.Global Boundary.Main
+lake env lean audit/Global.lean
 lake env lean audit/Result.lean
 ```
 
-The last command should exit successfully. Compare its output to [the result transcript](../../research/recursive-boundary-lean/output/lean/audit/Result.txt). Inspect the printed definitions of `Necessary` and `EverySize`, the neighborhood and real Zariski quantifiers, the type of `Boundary.generic_failure` and the premise of `Boundary.transfer`. Check the printed axiom lists for the individual declarations.
+Each command must exit successfully. In the [global transcript](../../research/recursive-boundary-lean/output/lean/audit/Global.txt#L289-L334) check the dimension of the Grassmannian, `Restriction.descend`, the chart restriction, the ordinary open neighborhood, `global_counterexample`, `global_failure` and the premise of `global_transfer`. In the [affine transcript](../../research/recursive-boundary-lean/output/lean/audit/Result.txt#L639-L662) compare this premise to `Boundary.transfer`. The two implications have different quantifiers and consequents.
 
-The ingredient audit can be run in the same checkout. The command below collects its explicit imports into one incremental build. The transcript is [Kernel.txt](../../research/recursive-boundary-lean/output/lean/audit/Kernel.txt).
+To reproduce the whole set of included audits in the **same checkout**, collect their direct imports into one incremental build and run the audit programs. The following loop deliberately avoids building the entire dependency library. It also avoids overwriting any saved transcript.
 
 ```sh
-awk '$1 == "import" { print $2 }' audit/Kernel.lean | xargs lake build
-lake env lean audit/Kernel.lean
+awk '$1 == "import" { print $2 }' audit/*.lean | sort -u | xargs lake build
+for src in audit/*.lean
+do
+  lake env lean "$src" || exit 1
+done
 ```
 
-Both audits read elaborated types and print transitive axiom dependencies. There is no full Atlas Comparator test in this distribution. To check the bytes of a fresh standalone packet before any builds, run `shasum -a 256 -c SHA256SUMS` in its top directory, or use an equivalent SHA-256 checker.
+Compare each output with the adjacent `.txt` file. Start with the printed definitions, then read the types and the transitive axiom lists. A successful audit of an abstract lemma does not check that its premises hold in a geometric example. There is no full Atlas Comparator test in this distribution.
+
+For a freshly assembled standalone packet use `shasum -a 256 -c SHA256SUMS` in its top directory before any builds, or use an equivalent SHA-256 checker.
 
 ## Source provenance
 
-OpenAI's finite Cauchy–Binet argument and adaptations from Google DeepMind's PaperLib are identified in the [comparison](prior-art.md). Preserve [the sphere adaptation record](../../research/recursive-boundary-lean/output/lean/PaperLib/Topology/BorsukUlam/ORIGIN), the adjacent license files and the notices in the sources. The transitive dependency commits are in the pinned Lake manifest. No license for newly written material is inferred from the licenses of its dependencies.
+OpenAI's finite Cauchy–Binet argument, adaptations from Google DeepMind's PaperLib and the Tau Ceti point-set equivalence are identified in the [comparison](prior-art.md). Preserve [the sphere adaptation record](../../research/recursive-boundary-lean/output/lean/PaperLib/Topology/BorsukUlam/ORIGIN), the [Tau Ceti license](../../research/recursive-boundary-lean/output/lean/license/TauCeti-LICENSE), all other license files and the modification notices in the sources. The transitive dependency commits are in the pinned Lake manifest. No license for newly written material is inferred from the licenses of its dependencies.
 
 ## 中文复现说明
 
 在本目录运行上面的有理数核查和双语核对命令。四个 TeX 入口分别对应中英文全文与中英文重要性说明，共用文献表和排版设置。本机按既有 latexmk 设置读取首行引擎标记。其他机器可以显式选 XeLaTeX。独立副本中的 `lean/` 只需锁定的工具链、清单及所列源码与许可，不应包含原机器的缓存、路径覆盖或构建产物。
 
-独立副本可先在根目录用 `shasum -a 256 -c SHA256SUMS` 核对文件，再进入 `lean/` 按上面的顺序构建 `Boundary.Main`，分别用 `lake env lean audit/Result.lean` 与 `lake env lean audit/Kernel.lean` 核对两份记录。后者的导入目标可在同一工作树增量构建。
+独立副本可先在根目录用 `shasum -a 256 -c SHA256SUMS` 核对文件，再进入 `lean/`。在同一个工作树内增量构建 `Boundary.Global` 和 `Boundary.Main`，核对 `audit/Global.lean` 与 `audit/Result.lean` 的输出。按上文循环可核对全部审计程序，结果与同名 `.txt` 逐项比对。整体射影版仅对尺寸 $(4,10)$ 要求外部蕴涵，仿射版则对全部合规尺寸要求蕴涵。
 
 先读[核验记录](verification.md)，再核对[定理映射](lean-map.md)中的隐式参数、正性、非退化性、相对内点和邻域量词。构建一个模块、打印某条定理的公理和用独立的 Comparator 核对完整题面是不同操作。文稿的全正矩阵范围、正规化结论和奇异除子加强须按各自的纸面证明阅读。

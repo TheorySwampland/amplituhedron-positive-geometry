@@ -1,28 +1,44 @@
 # Verification record
 
-The [file inventory](lean-source.json) pins the Lean source at `7089a708cecf8d0596b1189200bf0b763ac40041` and records the SHA-256 of each exported file. The import closure of `Boundary.Main` contains 63 modules in `Boundary` and three in `PaperLib`. The packet adds the library entry, both audit programs, both transcripts and the dependency and license records. The main module [Boundary.Main](../../research/recursive-boundary-lean/output/lean/Boundary/Main.lean) compiled with Lean 4.37.0-rc1 and [Mathlib 31ce06ea](https://github.com/leanprover-community/mathlib4/tree/31ce06eaadf4a200c0e1407c5f10953cf606b8f8). See [the proof map](lean-map.md) for notation, dimensions and the distinction between the two reference frames. This record was made from the existing successful incremental builds and separate import audits. No second full Lean build was run to prepare the articles.
+The [source inventory](lean-source.json) pins the exported Git revision, project tree and SHA-256 for each Lean source, audit and dependency record. These proofs use Lean 4.37.0-rc1 and [Mathlib 31ce06ea](https://github.com/leanprover-community/mathlib4/tree/31ce06eaadf4a200c0e1407c5f10953cf606b8f8). The [proof map](lean-map.md) identifies the coordinates, exact hypotheses and conversion between real planes and projective points. The article numbers are the same in both languages.
 
-## What the result establishes
+## What was proved
 
-The paper's Theorem 7.1 has two parts. The implication from the global ABL axioms to the local test $\mathcal N$ is justified on paper by restriction to open charts. The failure of this test in (37), including the matrix and genericity quantifiers below, is checked in Lean. The [printed definitions](../../research/recursive-boundary-lean/output/lean/audit/Result.txt#L1-L109) are part of the statement. For the quantifier over all children, read [the two defining clauses of `Required`](../../research/recursive-boundary-lean/output/lean/Boundary/Affine.lean#L98-L101) directly. The elaborator prints this recursion using `Nat.brecOn`. In particular, `Necessary` tests **every** invertible real target basis and **every** placement of pivot and free columns. It is rejected by a particular chart when $(k,n)=(4,10)$.
+The theorems below use the full space of eighty real matrix entries and the same rational sample $Z_0$ in (30). They do not quotient the parameter space by a change of basis. In this table, $U$ is an arbitrary **nonempty real Zariski open set** of matrices. Positive means that every ordered maximal minor is strictly positive.
 
-| Checked declaration in `Boundary` | Content |
-| --- | --- |
-| [`eventually_not_necessary` and `open_counterexample`](../../research/recursive-boundary-lean/output/lean/audit/Result.txt#L639-L646) | An open set $V\subset\mathbb R^{10\times8}$ contains the displayed sample. **Every** $Z\in V$ is positive and violates `Necessary 4 10 Z`. The statement has no premise about the sample or its neighborhood. |
-| [`counterexample_in_every_open`](../../research/recursive-boundary-lean/output/lean/audit/Result.txt#L647-L650) | For every $U$ in the original matrix space, if $U$ is real Zariski open and nonempty, some $Z\in U$ is positive and violates that same test. No quotient by changes of basis is taken. |
-| [`fixed_failure` and `generic_failure`](../../research/recursive-boundary-lean/output/lean/audit/Result.txt#L651-L654) | No nonempty real Zariski open set works for all its positive matrices at this size. Thus the analogous every-size statement for the affine test is false. |
-| [`transfer`](../../research/recursive-boundary-lean/output/lean/audit/Result.txt#L655-L662) | Conditional on $\forall k,n\in\mathbb N$ with $1\leq k$ and $k+4\leq n$, and $\forall Z\in\mathbb R^{n\times(k+4)}$ with positive ordered maximal minors, $P(k,n,Z)\Rightarrow\mathcal N_{k,n}(Z)$, the every-size statement for the supplied family $P$ is false. Lean does not instantiate $P$ with a complete definition of ABL positive geometry. |
+| Statement in the article | Checked conclusion | Evidence |
+| --- | --- | --- |
+| Theorem 7.1, equation (37) | `Boundary.open_counterexample` gives an ordinary open neighborhood of $Z_0$ on which every $Z$ is positive and fails the affine condition $\mathcal N_{4,10}(Z)$. `Boundary.counterexample_in_every_open` gives one such $Z$ in each $U$. | [Result, lines 639–650](../../research/recursive-boundary-lean/output/lean/audit/Result.txt#L639-L650) |
+| Theorem 7.1, genericity | `Boundary.fixed_failure` rules out a suitable $U$ at this size. `Boundary.generic_failure : ¬ Boundary.GenericRecursion` refutes the every-size assertion for the affine predicate. Neither takes an extra hypothesis. | [Result, lines 651–654](../../research/recursive-boundary-lean/output/lean/audit/Result.txt#L651-L654) |
+| Theorem 7.2, ordinary and Zariski neighborhoods | `global_open_family` and `global_counterexample` give the analogous neighborhood and the counterexample in every $U$ for $\mathcal P(Z)$ on real four-planes, with **global projective Krull dimension**. | [Global, lines 318–329](../../research/recursive-boundary-lean/output/lean/audit/Global.txt#L318-L329) |
+| Theorem 7.2, genericity | `global_failure : ¬ GenericPositive GlobalTest` has no external premise. This is the fixed-size generic statement for the necessary projective recursion in §7.4. | [Global, lines 330–331](../../research/recursive-boundary-lean/output/lean/audit/Global.txt#L330-L331) |
+| §7.4, alternative dimension witness | `planes_failure` proves failure of the version with a dimension witness on a nonempty chart. Its statement and proof are separate from the global dimension calculation. | [Projective, lines 462–477](../../research/recursive-boundary-lean/output/lean/audit/Projective.txt#L462-L477) |
+| Theorem 1.1(i), real sets near $Z_0$ | `Boundary.Pivot.open_two_patches` gives a fourth prime of dimension twelve, open patches of dimensions eight and twelve in the **same** iterated real interior, and no atlas modeled on twelve-space. The real operations are evaluated on four prescribed primes. | [Trace, definitions](../../research/recursive-boundary-lean/output/lean/audit/Trace.txt#L51-L64) and [Trace, lines 151–163](../../research/recursive-boundary-lean/output/lean/audit/Trace.txt#L151-L163) |
 
-The following signatures from the checked source retain the implicit predicate and the entire premise. `GenericRecursion` abbreviates `EverySize Necessary`. The results about that predicate have no missing geometric hypothesis.
+Unqualified lowercase declarations in the projective rows are in `Boundary.Pivot.Plucker`. The global dimension calculation and the final statements appear together in [the audit of the global test](../../research/recursive-boundary-lean/output/lean/audit/Global.txt#L289-L334), first checked at revision `119de2ce015163c6a2453024085ef07abe280c13`. The later inventory includes that result. The theorem for **every** positive matrix in Theorem 1.1 has wider scope than this neighborhood.
+
+## What must be supplied for a transfer
+
+Let $G(k,n,Z)$ be any family of predicates. `EverySize G` requires, for every $k,n\in\mathbb N$ with $1\leq k$ and $k+4\leq n$, a nonempty real Zariski open in $\mathbb R^{n\times(k+4)}$ on which all positive matrices satisfy $G$. The [printed definitions](../../research/recursive-boundary-lean/output/lean/audit/Result.txt#L1-L109) retain the original matrix quantifiers. The [affine clauses](../../research/recursive-boundary-lean/output/lean/Boundary/Affine.lean#L98-L101) and [global clauses](../../research/recursive-boundary-lean/output/lean/audit/Global.txt#L1-L11) retain the universal quantifier over children.
+
+Each transfer below concludes `¬ EverySize G` from its own premise. These are separate sufficient hypotheses. The implicit family is included in the following signatures.
 
 ```lean
-theorem generic_failure : ¬ GenericRecursion
-
-theorem transfer {P : ∀ k n : ℕ, Mat n (k + 4) ℝ → Prop}
+theorem Boundary.transfer {P : ∀ k n : ℕ, Mat n (k + 4) ℝ → Prop}
     (himp : ∀ k n, 1 ≤ k → k + 4 ≤ n →
       ∀ Z : Mat n (k + 4) ℝ, Positive Z → P k n Z → Necessary k n Z) :
     ¬ EverySize P
+
+theorem Boundary.Pivot.Plucker.global_transfer
+    {G : ∀ k n : ℕ, Mat n (k+4) ℝ → Prop}
+    (hi : ∀ Z : Data, Positive Z → G 4 10 Z → GlobalTest Z) :
+    ¬ EverySize G
 ```
+
+* [The affine transfer](../../research/recursive-boundary-lean/output/lean/audit/Result.txt#L655-L662) requires the implication at **all admissible sizes**. `Necessary` tests **every** invertible real target basis and **every** placement of pivot and free columns. The contradiction needs only one of these charts.
+* [The global transfer](../../research/recursive-boundary-lean/output/lean/audit/Global.txt#L332-L334) requires the implication on **every positive** real $10\times8$ matrix, only at $(k,n)=(4,10)$. It makes no genericity assumption on the implication. The [chart-witness transfer](../../research/recursive-boundary-lean/output/lean/audit/Projective.txt#L475-L477) has this same quantifier with `PlaneTest` in the consequent.
+
+For ABL, the implication to these tests is explained on paper in §§1, 7.3 and 7.4. Within the projective test, [restriction to the selected chart](../../research/recursive-boundary-lean/output/lean/audit/Global.txt#L289-L317) is checked. The projective component condition and its dimension, the whole real locus, ordinary relative interiors and closures, the sign conditions and the topological atlas enter this restriction. The test does not define the complete ABL predicate.
 
 ## Where the hypotheses enter
 
@@ -33,18 +49,35 @@ theorem transfer {P : ∀ k n : ℕ, Mat n (k + 4) ℝ → Prop}
 * [`Pivot.fourth_defect`](../../research/recursive-boundary-lean/output/lean/audit/Result.txt#L591-L613) takes positivity, both neighborhood conditions and the specified chain. It rejects `Required 12` for the child and produces an open neighborhood at the reference point whose intersection with the fourth relative interior is homeomorphic to a nonempty open subset of eight-space. No assumption about normality is used.
 * [`Pivot.recursion_fails`](../../research/recursive-boundary-lean/output/lean/audit/Result.txt#L614-L619) no longer takes the chain as input. In the contradiction argument, the assumed initial `Required 16` forces the chain. If a preceding requirement fails, the initial recursive test already fails. [Restriction to the leading-row chart](../../research/recursive-boundary-lean/output/lean/audit/Result.txt#L620-L633) takes this contradiction back to the original external matrix.
 
-## Audit
+## Real traces and component selection
 
-[The ingredient audit](../../research/recursive-boundary-lean/output/lean/audit/Kernel.lean) produced [136 axiom queries](../../research/recursive-boundary-lean/output/lean/audit/Kernel.txt). [The result audit](../../research/recursive-boundary-lean/output/lean/audit/Result.lean) imports `Boundary.Main` and produced [49 axiom queries](../../research/recursive-boundary-lean/output/lean/audit/Result.txt). Some declarations occur in both. Every printed list is contained in `propext`, `Classical.choice` and `Quot.sound`. The result audit includes the [full statement and dependencies of the final declarations](../../research/recursive-boundary-lean/output/lean/audit/Result.txt#L639-L662). The local packet program compares the names, counts and printed axiom lists to the recorded requests. That textual check is separate from compilation.
+These conclusions have different inputs.
 
-These are successful builds and import audits. They do not constitute an independent kernel replay or a Lean Comparator comparison against a frozen positive-geometry statement. No complete Comparator declaration for Problem 6 was available at the time of this audit. The paper proves its all-positive theorem, complex incidence and nonnormality results, normalization model and Appendix A independently. The affine test includes neither the orientations nor the unique nonzero canonical forms and their residues.
+* [`FourStep.real_traces`](../../research/recursive-boundary-lean/output/lean/audit/Trace.txt#L70-L75) requires only the orthant. For the four fixed primes, each successive induced set contains its prescribed local face and is contained in the closure of the initial region. The initial image need not have been proved closed. [`FourStep.select_four`](../../research/recursive-boundary-lean/output/lean/audit/Trace.txt#L76-L82) additionally assumes `FiniteSigns` for $S,S_1,S_2,S_3$. It selects all four successive components. Lemma 2.2 provides the semialgebraicity argument in the article.
+* [`Pivot.boundary_of_trace`](../../research/recursive-boundary-lean/output/lean/audit/Trace.txt#L128-L150) uses positive $Z$, $M$ equal to its normalization by the leading block, positivity and the identity leading block for $M$, and `OpenData` for all graphs sufficiently near the first graph. The reflected points are outside the **closure** of the full image. This gives the actual third boundary membership without a `Chain` premise.
+* [`Pivot.two_patches`](../../research/recursive-boundary-lean/output/lean/audit/Trace.txt#L151-L158) starts from positive $Z$, $M$ equal to its normalization and both graph neighborhood conditions. [`TwoPatches M`](../../research/recursive-boundary-lean/output/lean/audit/Trace.txt#L51-L64) is quantified over proofs of `Positive M` and `InBasis M`. The neighborhood theorem [`Pivot.open_two_patches`](../../research/recursive-boundary-lean/output/lean/audit/Trace.txt#L159-L163) supplies both facts and the two-patch assertion. Thus the two open sets are verified for the same real iteration, independently of the finite sign hypothesis for component selection.
+
+## Audit and limits
+
+| Entry and transcript | Recorded axiom queries | Function |
+| --- | ---: | --- |
+| [Kernel](../../research/recursive-boundary-lean/output/lean/audit/Kernel.lean) · [output](../../research/recursive-boundary-lean/output/lean/audit/Kernel.txt) | 136 | Ingredients of the affine construction |
+| [Result](../../research/recursive-boundary-lean/output/lean/audit/Result.lean) · [output](../../research/recursive-boundary-lean/output/lean/audit/Result.txt) | 49 | Affine proof and all-size quantifiers |
+| [Projective](../../research/recursive-boundary-lean/output/lean/audit/Projective.lean) · [output](../../research/recursive-boundary-lean/output/lean/audit/Projective.txt) | 42 | Restriction, real points and the chart dimension witness |
+| [Global](../../research/recursive-boundary-lean/output/lean/audit/Global.lean) · [output](../../research/recursive-boundary-lean/output/lean/audit/Global.txt) | 22 | Global dimension and recursion on real planes |
+| [Trace](../../research/recursive-boundary-lean/output/lean/audit/Trace.lean) · [output](../../research/recursive-boundary-lean/output/lean/audit/Trace.txt) | 13 | Direct iteration, two patches and the separate component criterion |
+
+The lists overlap. Every printed list of transitive axioms is contained in `propext`, `Classical.choice` and `Quot.sound`. The packet program matches requests to declarations and checks the saved lists. These are existing successful incremental builds and separate import audits. The textual checks did not run a second full build or perform an independent kernel replay.
+
+The proofs do not formalize the choice of orientation, the unique nonzero canonical form, its poles or the recursive residues. There is **no Lean Comparator acceptance of the complete statement of Problem 6**. The all-positive result, complex incidence geometry, two-point fiber, local normalization and Appendix A have their own mathematical proofs.
 
 ## 中文核验边界
 
-定理 7.1中式 (37) 及其 Zariski 推论已由 Lean 核验。被否定的是保留所有实点、欧氏边界、复消失理想的余维一极小素分量、实子区域和局部流形图册的仿射递归必要条件。结论覆盖样本周围全部八十个实坐标中的一个非空欧氏开集，进而在每个非空实 Zariski 开集中给出至少一个正矩阵反例。定理 1.1 的逐个正矩阵结论仍按纸面证明阅读。
-
-第四层八维开片定理以指定分量链为前提。初始必要条件的否证由反设和双向象限定理推出这条链。向任意谓词 $P$ 转移时，必须对所有合规尺寸、每个正矩阵证明 $P$ 蕴含该必要条件。对 ABL 原定义的这一步见第 7.3 节。基础接口和主结论的公理输出分别有 136、49 项，存在重叠，所列传递公理仅有 `propext`、`Classical.choice` 和 `Quot.sound`。尚无第 6 题完整命题的 Comparator 验收。
+* 定理 7.1 的式 (37) 及其 Zariski 推论由仿射版核验。`Boundary.generic_failure` 否定的是仿射必要条件在题面全部尺寸和矩阵量词下的断言。
+* 定理 7.2 对应 `Boundary.Pivot.Plucker.global_failure` 及其开集形式。它在 $(4,10)$ 直接使用实四平面、实际相对边界的复齐次闭包、非零射影点上的不可约分量与整体 Krull 维数。到指定坐标图的限制已经核验。含样本的反例开集允许全部八十个实矩阵条目同时变化。逐个正矩阵的结论仍读定理 1.1 的纸面证明。
+* 四个指定素理想的实区域可直接按式 (2) 计算。在同一个第四层内点集中，八维与十二维开片均已核验。另行认定四个素理想为逐层边界分量时，`FourStep.select_four` 要求象限及四个母区域的有限符号描述。否定起始递归的反证从递归假设获得各层条件。
+* 转移到任意外部谓词时，仿射版要求对全部合规尺寸和正矩阵证明蕴涵。整体射影版只要求在 $(4,10)$ 处对每个正矩阵证明它蕴含 `GlobalTest`。对 ABL 原定义的比较见正文。定向、(P2) 及完整题面均没有借此获得 Comparator 验收。
 
 ## Independent arithmetic
 
-The standard-library [exact check](script/certificate.py) was run separately. It recomputed all 45 ordered external minors, all 210 ordered source minors at the corner, the denominator 8 and the derivative matrix $8I_4$. The two pivot pairs are $(6144,68)$ and $(384,16)$. The normalized discriminant is $-152/42849$. The polynomials in (33) and (34) are $2^{23}t(29t-24)$ and $64(1-r^2)$, respectively. The degree bounds follow from column multilinearity and the affine dependence on $r$. The program compares five and three exact values. These calculations do not supply a geometric boundary membership argument.
+The standard-library [exact check](script/certificate.py) was run separately. It recovers the eigenvalues $3/4,2/3$ in §6.1 and the binary form $(d^2+e^2)/2$ with discriminant $-1$ in §6.3. It recomputed all 45 ordered external minors, all 210 ordered source minors at the corner, the denominator 8 and the derivative matrix $8I_4$. The two pivot pairs are $(6144,68)$ and $(384,16)$. The normalized discriminant is $-152/42849$. The polynomials in (33) and (34) are $2^{23}t(29t-24)$ and $64(1-r^2)$, respectively. The degree bounds follow from column multilinearity and the affine dependence on $r$. The program compares five and three exact values. These calculations do not supply a geometric boundary membership argument.

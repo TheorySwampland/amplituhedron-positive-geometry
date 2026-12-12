@@ -7,11 +7,13 @@
 | 研究论文 | [全文 PDF](output/pdf/paper-zh.pdf) · [TeX](paper-zh.tex) | [Article PDF](output/pdf/paper-en.pdf) · [TeX](paper-en.tex) |
 | 独立说明 | [成果意义 PDF](output/pdf/significance-zh.pdf) · [TeX](significance-zh.tex) | [Significance PDF](output/pdf/significance-en.pdf) · [TeX](significance-en.tex) |
 
-按 ABL v2 第 2.1 节和附录 A 的实点递归，$(k,n)=(4,10)$ 时每个正外部矩阵都给出反例。正文的定理 1.1 分两条证明。第 2、3 节共用同一条逐层边界链。第 4、5 节的八维相对开片排除十二维流形结构。第 6 节用另一条两点纤维排除通常正规性，并刻画正规化丢失的实点。第 7 节可独立复核两个标架和外部开集。附录继续取集合边界，直到一个八维除子完全落在九维母簇的奇异集。
+按 ABL v2 第 2.1 节和附录 A 的实点递归，$(k,n)=(4,10)$ 时每个正外部矩阵都给出反例。正文的定理 1.1 分两条证明。第 2、3 节共用同一条逐层边界链。第 4、5 节的八维相对开片排除十二维流形结构。第 6 节用两点纤维独立排除通常正规性，刻画正规化丢失的实点，并给出一个整分式证书。第 7 节可独立复核两个标架、外部开集和射影限制。附录继续取集合边界，直到一个八维除子完全落在九维母簇的奇异集。
 
 [形式化映射](lean-map.md) · [核验范围](verification.md) · [复现说明](reproduce.md) · [公开工作对照](prior-art.md) · [Lean 源码指纹](lean-source.json)
 
-**核验边界。** 定理 7.1 的式 (37) 见 `Boundary.open_counterexample`。它在全部八十个实坐标中的一个开集上排除了仿射必要条件。`Boundary.generic_failure` 由此否定该条件的全尺寸一般性断言。若要改成任意外部谓词，须满足 `Boundary.transfer` 的全尺寸、逐个正矩阵蕴涵前提。纸面定理 1.1 的范围更广。第 6 题完整命题尚无 Comparator 验收，亦无独立的人类同行审稿结论。
+**核验边界。** 定理 7.1 的式 (37) 见 `Boundary.open_counterexample`，全尺寸仿射必要断言的否定见 `Boundary.generic_failure`。定理 7.2 见 [Global 的原始输出](../../research/recursive-boundary-lean/output/lean/audit/Global.txt#L289-L334)，在实四平面上递归，用复射影点的整体 Krull 维数判定余维。`global_failure` 无外部前提，`global_transfer` 要求未来的完整谓词在 $(4,10)$ 的每个正矩阵上蕴含这一检验。仿射版的 `Boundary.transfer` 则要求所有合规尺寸上的蕴涵。
+
+[直接开片证明](../../research/recursive-boundary-lean/output/lean/audit/Trace.txt#L151-L163)在同一个第四层内点集上给出八维和十二维开片。此处无需假定递归成功。对四个指定素理想逐层核验分量身份时，仍要区分反证中的假设与单独选择定理的有限符号前提。Lean 的外部范围是有理样本在全部八十个实坐标中的一个开集。每个非空实 Zariski 开集都与之相交。定理 1.1 在每个正矩阵上的结论由论文给出。完整的定向、(P2) 与第 6 题 Comparator 均未验收。尚无独立的人类同行审稿结论。
 
 ## 稿源与增量
 
@@ -19,8 +21,8 @@
 
 * 主源为 `research-atlas-cache` 的 `problem/0006-tree-amplituhedron-positive-geometry/attempt/20261211-boundary-projection/` 下 `6e83ecdb93e0e2034344cb4a3a36c9bb72096a47` 的 `output/four-wall.tex` 及 `9004dfc00d6c69adc15428390cb2fd32b378321c` 的 `review.md`、`source.md`。全正矩阵的符号论证、第四层关联簇与两点纤维已有其稿源。附录取自同一尝试的 `work/divisor.md`，将其前三步合并为一个三参数象限。未将另带前提的折叠与九形式留数草稿纳入结论。
 * [独立复核](../../../../research-discussion/zoo/lean/review/amplituhedron-update.md) 给出整数数据、两个标架、商图与秩方程等线索。参考快照的 SHA-256 为 `ec7bc7dfddc66b36e971fb21e45fb189f64a9c3bd914bb3baa95e340be8da64c`。
-* 同仓 [Lean 单元](../../research/recursive-boundary-lean/ENTRY.md) 的[几何对应](../../research/recursive-boundary-lean/work/Correspondence.md)、[进度](../../research/recursive-boundary-lean/work/STATE.md)及实际源码用于核对量词。本文采用其行参数有理逆、开口恒等式、显式核心极限、反射、两帧反解和球面维数障碍。文中进一步将固定第四比值的反解用于任意正数据，给出两支相交的局部解析模型。机器核验另列。
-* 两稿在同一坐标图上解释开、闭两组数据为何能配合。精确核算还原两张图的主元、负判别式与两个低次多项式。代码复用自何处、哪些工作仅作比较，均记录在[公开工作对照](prior-art.md)与[源码清单](lean-source.json)。
+* 同仓 [Lean 单元](../../research/recursive-boundary-lean/ENTRY.md) 的[几何对应](../../research/recursive-boundary-lean/work/Correspondence.md)、[射影对应](../../research/recursive-boundary-lean/work/Projective.md)、[进度](../../research/recursive-boundary-lean/work/STATE.md)及实际源码用于核对量词。本文采用其行参数有理逆、开口恒等式、显式核心极限、反射、两帧反解和球面维数障碍。文中进一步将固定第四比值的反解用于任意正数据，给出两支相交的局部解析模型。第 6.3 节沿独立整闭性检验的思路，取实矩阵 $J$ 构造判别式为负一的二次型，并用显式复曲线验证分母为非零芽。机器核验另列。
+* 两稿在同一坐标图上解释开、闭两组数据为何能配合。精确核算还原两个局部环例子的特征值和二次型、两张图的主元、负判别式与两个低次多项式。代码复用自何处、哪些工作仅作比较，均记录在[公开工作对照](prior-art.md)与[源码清单](lean-source.json)。
 * 已经独立核查几何、公式、行文和双语一致性。终校以 [review.py](script/review.py) 比对两稿的公式、引用和书目键，检查最终日志、字体、元数据、链接和文字边界，再抽看首页、公式密集页、短页与参考文献。
 
 ## 本地恢复

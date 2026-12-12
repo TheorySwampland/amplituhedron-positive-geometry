@@ -21,7 +21,8 @@ PROJECT = "research/recursive-boundary-lean/output/lean"
 LOCK = BASE / "lean-source.json"
 RELATIVE = "../../" + PROJECT + "/"
 CORE = {"lakefile.toml", "lake-manifest.json", "lean-toolchain",
-        "PaperLib/LICENSE", "PaperLib/Topology/BorsukUlam/ORIGIN"}
+        "PaperLib/LICENSE", "PaperLib/Topology/BorsukUlam/ORIGIN",
+        "license/TauCeti-LICENSE"}
 PAPERS = ("paper-en", "paper-zh", "significance-en", "significance-zh")
 TEX = PAPERS + ("format", "reference", "scope-en", "scope-zh", "brief-scope-en",
                 "brief-scope-zh", "divisor-en", "divisor-zh")
@@ -69,11 +70,12 @@ LOCAL_IMPORT = re.compile(
 
 
 def audited_closure(files):
-    """Export the local imports of recorded audits and the library entry."""
+    """Export the local imports of the documented builds and recorded audits."""
     audits = {n.removesuffix(".txt") + ".lean" for n in files
               if n.startswith("audit/") and n.endswith(".txt")}
-    if not {"audit/Kernel.lean", "audit/Result.lean"}.issubset(audits):
-        raise ValueError("Both interface and result transcripts are required")
+    expected = {f"audit/{name}.lean" for name in ("Kernel", "Result", "Projective", "Global", "Trace")}
+    if not expected.issubset(audits):
+        raise ValueError(f"Missing transcripts for {sorted(expected.difference(audits))}")
     pending = list(audits | {"Boundary.lean"})
     found = set()
     while pending:
