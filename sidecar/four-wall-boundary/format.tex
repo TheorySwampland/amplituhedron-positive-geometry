@@ -34,8 +34,8 @@
 \IfFileExists{yurie-thm.sty}{
   \usepackage{yurie-thm}
   \ifchinese
-    \patchcmd{\theorem}{Theorem}{定理}{}{\PackageWarning{format}{Check the theorem heading}}
-    \patchcmd{\lemma}{Lemma}{引理}{}{\PackageWarning{format}{Check the lemma heading}}
+    \patchcmd{\theorem}{{Theorem}}{{定理}}{}{\PackageWarning{format}{Check the theorem heading}}
+    \patchcmd{\lemma}{{Lemma}}{{引理}}{}{\PackageWarning{format}{Check the lemma heading}}
   \fi
 }{
   \theoremstyle{plain}

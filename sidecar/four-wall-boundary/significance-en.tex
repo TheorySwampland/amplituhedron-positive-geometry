@@ -1,0 +1,121 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\newif\ifchinese
+\chinesefalse
+\newif\ifbrief
+\brieftrue
+\newcommand{\metatitle}{Why the fourth boundary matters}
+\newcommand{\metasubject}{The significance and limits of a counterexample for the tree amplituhedron}
+\newcommand{\runningtitle}{Why the fourth boundary matters}
+\newcommand{\runningtopic}{Tree amplituhedron}
+\input{format}
+\begin{document}
+\paperhead{Why the fourth boundary matters}{The scope of the tree amplituhedron counterexample}
+
+\noindent
+A closed ball can fail a recursive test for positive geometry.
+For the tree amplituhedron with ten external vectors and $k=m=4$, the fourth step forces a region whose interior is twelve-dimensional in one place and eight-dimensional in another.
+This happens for \emph{every} positive external matrix of this size.
+The example separates the topology of the full scattering region from the real algebraic geometry of its successive boundaries.
+
+\section*{What question does this answer?}
+
+The amplituhedron was introduced to give a geometric description of scattering amplitudes \cite{at}.
+Let $Z$ be a real $n\times(k+4)$ matrix whose maximal minors in increasing row order are all positive.
+Take all full $k\times n$ matrices $C$ whose maximal minors in increasing column order are nonnegative.
+The planes $\Row(CZ)$ form the real region $\A_{n,k,4}(Z)$ in $\Gr(k,\C^{k+4})$.
+
+Problem~6 of the Theoretical Physics Research Atlas \cite{atlas} asks whether, for every $k\geq1$ and $n\geq k+4$, some nonempty real Zariski open set of matrices has the following property.
+For all positive $Z$ in it, the pair with a choice of orientation is a positive geometry in the sense of Arkani-Hamed, Bai and Lam (ABL) \cite{abl}.
+Under their stated real-point rule the answer is \textbf{no}.
+At $(k,n)=(4,10)$ positive matrices form a nonempty ordinary open set.
+For example, take ten ordered points on the moment curve with first coordinate one.
+No proper real algebraic exceptional set can contain an ordinary open set.
+One isolated matrix would not have settled this question.
+
+\section*{Why a lower-dimensional open set counts}
+
+ABL take the interior of a closed region $S$ relative to \emph{all} real points of its complex ambient variety $V$.
+It must be an oriented real manifold of dimension $\dim_{\C}V$, with closure $S$.
+For each irreducible divisor $D$ of the complex Zariski closure of the actual boundary $\partial_V S$, the assigned region is
+\[
+ S_D=\overline{\Int_{D(\R)}\bigl(D(\R)\cap\partial_V S\bigr)}^{\,\Euc}.
+\]
+Axiom (P1) repeats the test on every such pair.
+The canonical form and its residues are a further requirement, (P2).
+
+A simple model illustrates the issue.
+The complex curve $x^2+y^2=0$ consists of two conjugate lines, yet its whole real locus is one point.
+That point is open in the real locus.
+In the amplituhedron the global boundary component is irreducible.
+Locally two complex branches of dimension twelve meet along a locus of dimension eight.
+On the side where conjugation interchanges the branches, a real point must belong to both.
+To turn this observation into a counterexample one must prove that the preceding boundary actually reaches an open set of these real points.
+
+\newpage
+\section*{How the example forces the fourth step}
+
+Write $z_i$ for the rows of $Z$ and $[Y;I]$ for the determinant with four rows spanning $Y$ above the four rows of $Z$ indexed by $I$.
+The successive vanishing brackets are indexed by
+\[
+ (1,2,3,4),\quad (1,2,5,6),\quad (1,2,7,8),\quad (1,2,9,10).
+\]
+\heading{The selected component.}
+A source frame supported row by row on the central pair $1,2$ and one of four disjoint pairs admits four independent adjacent column additions.
+One can recover the sixteen parameters from the image by solving four linear systems.
+In that chart all nonnegative openings are attained, and a negative opening violates an inequality for every possible preimage.
+The successive boundaries therefore give dimensions $16,15,14,13,12$.
+The simultaneous zero set also contains a thirteen-dimensional locus, so one needs the successive real boundary operations.
+
+\heading{The missing real lifts.}
+Put $U=\bb{z_1,z_2}$ and $H=\R^8/U$.
+For a four-plane containing $U$, its image $D$ in $H$ is a two-plane.
+In the projective three-space of $H/D$, the four remaining pairs give four lines on the chart of interest.
+The complex choices of a four-plane containing $D$ and meeting all four blocks correspond to their common transversals.
+An explicit determinant starts at zero and becomes negative when the fourth opening is made slightly positive.
+There are then two conjugate choices and no real one.
+Nearby real points of the fourth component must contain $U$.
+They have just $\dim\Gr(2,6)=8$ real coordinates.
+
+\heading{The actual boundary.}
+A limit of positive parameters reaches these points from the thirteen-dimensional region.
+Reflecting the first central direction gives limits from outside that region in the same parent variety.
+An explicit inverse for the projected frame shows that the attained points cover an eight-dimensional open set.
+The displayed rule retains it, alongside the twelve-dimensional patch.
+A continuous injection from a twelve-dimensional chart into eight coordinates is impossible.
+
+\section*{What changes if one normalizes?}
+
+Independently, a proper birational incidence map onto the fourth component has a fiber of exactly two points.
+In quotient coordinates the two choices are eigenlines with eigenvalues $3/4$ and $2/3$.
+A normal target could not have this fiber \cite{stacks}.
+This contradicts the usual normality assumption in ABL Appendix~A.2.
+Dropping that assumption leaves the real obstruction of A.1 intact.
+
+Over the open set of two distinct transversals, the incidence map is the normalization.
+On the conjugate side, neither point above an affected real point is real.
+Taking real points \emph{after} normalization therefore removes the patch that caused the contradiction.
+A recursion on a modified space, or on smooth real points alone, is a different question.
+See \cite[Remark~3]{invitation} for related modifications.
+
+\newpage
+\section*{What is new, and what survives?}
+
+The degree-two projection with four pairs of proportional columns is the known four-mass box \cite{lamcell,gl}.
+Here it occurs on a forced descendant.
+The new argument determines the side reached by the preceding positive region for arbitrary positive $Z$ of this size and proves relative openness there.
+It identifies a failed axiom directly.
+Positive genus in the original ambient space can occur even for a positive geometry \cite{genus}.
+The theorem for generic positive data with $m=2$ \cite{kps} remains separate.
+
+The tree BCFW triangulation \cite{eltt}, its extension to loop tilings \cite{galashin}, results on linear sections and topology \cite{juan}, and the closed-ball theorem for the full $m=4$ region \cite{ball} are compatible with this failure.
+They control the whole region or its decomposition.
+They do not require a manifold interior in every successive real algebraic component.
+
+For scattering theory the conclusion concerns the proposed geometric foundation.
+It does not invalidate known tree amplitude formulas, test a specific residue at a pole, or settle a loop-level assertion.
+Any replacement definition must say which real points and which branches carry further residues.
+
+\input{brief-scope-en}
+\input{reference}
+\end{document}
