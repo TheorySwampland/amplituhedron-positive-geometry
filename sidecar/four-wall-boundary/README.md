@@ -24,7 +24,7 @@
 本节给出私有工作区内的恢复坐标，不进入审阅 PDF 或独立分发包。
 
 * 主源为 `research-atlas-cache` 的 `problem/0006-tree-amplituhedron-positive-geometry/attempt/20261211-boundary-projection/` 下 `6e83ecdb93e0e2034344cb4a3a36c9bb72096a47` 的 `output/four-wall.tex` 及 `9004dfc00d6c69adc15428390cb2fd32b378321c` 的 `review.md`、`source.md`。全正矩阵的符号论证、第四层关联簇与两点纤维已有其稿源。附录取自同一尝试的 `work/divisor.md`，将其前三步合并为一个三参数象限。未将另带前提的折叠与九形式留数草稿纳入结论。
-* [独立复核](../../../../research-discussion/zoo/lean/review/amplituhedron-update.md) 给出整数数据、两个标架、商图与秩方程等线索。参考快照的 SHA-256 为 `ec7bc7dfddc66b36e971fb21e45fb189f64a9c3bd914bb3baa95e340be8da64c`。
+* [独立复核](../../../../research-task/task/research-swarm/lean/review/amplituhedron-update.md) 给出整数数据、两个标架、商图与秩方程等线索。参考快照的 SHA-256 为 `ec7bc7dfddc66b36e971fb21e45fb189f64a9c3bd914bb3baa95e340be8da64c`。
 * 同仓 [Lean 单元](../../research/recursive-boundary-lean/ENTRY.md) 的[几何对应](../../research/recursive-boundary-lean/work/Correspondence.md)、[射影对应](../../research/recursive-boundary-lean/work/Projective.md)、[局部环对应](../../research/recursive-boundary-lean/work/Normal.md)、[进度](../../research/recursive-boundary-lean/work/STATE.md)及实际源码用于核对量词。本文采用其行参数有理逆、开口恒等式、显式核心极限、反射、两帧反解和球面维数障碍。文中进一步将固定第四比值的反解用于任意正数据，给出两支相交的局部解析模型。第 6.3 节沿独立整闭性检验的思路，取实矩阵 $J$ 构造判别式为负一的二次型，并用显式复曲线验证分母为非零芽。机器核验另列。
 * 两稿在同一坐标图上解释开、闭两组数据为何能配合。精确核算还原两点纤维的特征值、局部环例子的二次型、两张图的主元、负判别式与两个低次多项式。代码复用自何处、哪些工作仅作比较，均记录在[公开工作对照](prior-art.md)与[源码清单](lean-source.json)。
 * 已经独立核查几何、公式、行文和双语一致性。终校以 [review.py](script/review.py) 比对两稿的公式、引用和书目键，检查最终日志、字体、元数据、链接和文字边界，再抽看首页、公式密集页、短页与参考文献。
