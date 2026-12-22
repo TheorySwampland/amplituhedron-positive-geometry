@@ -20,7 +20,7 @@ A physical support is a four-element subset \(I=\{i,i+1,j,j+1\}\), where the two
 D_I=\{Y:\det[\,Y;Z_I\,]=0\},
 \]
 
-where the rows \(Z_I\) are placed in increasing numerical order. A different ordering changes only the equation's overall sign. These are the physical vanishing hypersurfaces in [Koefler–Pavlov–Sinn, Proposition “prop:m=4_alg_boundary”](../input/arxiv-2601.11142v2/source/main.tex), source lines 235–244. That proposition's identification of every such hypersurface with an algebraic-boundary component needs qualification at minimal \(n\); see [the explicit example in the basic reduction](base-reduction.md#facet-caution). The arguments here concern all physical supports and do not require each hypersurface to be an actual facet.
+where the rows \(Z_I\) are placed in increasing numerical order. A different ordering changes only the equation's overall sign. These are the physical vanishing hypersurfaces in [Koefler–Pavlov–Sinn, Proposition “prop:m=4_alg_boundary”](../input/arxiv-2601.11142v2/README.md), source lines 235–244. That proposition's identification of every such hypersurface with an algebraic-boundary component needs qualification at minimal \(n\); see [the explicit example in the basic reduction](base-reduction.md#facet-caution). The arguments here concern all physical supports and do not require each hypersurface to be an actual facet.
 
 ## Positive expansion
 
@@ -96,7 +96,7 @@ Koefler–Pavlov–Sinn choose \(4k-1\) pairwise disjoint physical supports when
 g(E)=1+\frac{3k-5}{2}\deg\operatorname{Gr}(k,k+4).
 \]
 
-The curve and genus statements are imported from [their \(m=4\) section, Lemmas “lem:m=4_Kleimann” and “lem:m=4_genus_residual_curve”](../input/arxiv-2601.11142v2/source/main.tex), source lines 757–806. Since \(4k-1>k\) for every \(k\geq1\), equation (5) proves
+The curve and genus statements are imported from [their \(m=4\) section, Lemmas “lem:m=4_Kleimann” and “lem:m=4_genus_residual_curve”](../input/arxiv-2601.11142v2/README.md), source lines 757–806. Since \(4k-1>k\) for every \(k\geq1\), equation (5) proves
 
 \[
 E(\mathbb R)\cap\mathcal A_{n,k,4}(Z)=\varnothing.
@@ -119,7 +119,7 @@ Deeper recursion is different: a singular or reducible physical-divisor intersec
 
 For an actual counterexample one would need a genuine recursive boundary pair that fails an axiom, for example a boundary curve with positive geometric genus, a nonempty boundary with forced zero canonical form, or an incompatible residue assignment after accounting for all branches. A high-genus component of a complex intersection without a relatively open positive part does not suffice.
 
-Likewise, a pinched or nodal boundary is not automatically a counterexample. [Arkani-Hamed–Bai–Lam, the degenerate cubic example](../input/arxiv-1703.04541v2/source/positive.tex), source lines 899–909, shows how two normalization points over one node carry separate endpoint residues. Appendix A, lines 4496–4540, discusses normality and the possibility of non-normal examples. Any proposed obstruction must specify the branch conventions it uses.
+Likewise, a pinched or nodal boundary is not automatically a counterexample. [Arkani-Hamed–Bai–Lam, the degenerate cubic example](../input/arxiv-1703.04541v2/README.md), source lines 899–909, shows how two normalization points over one node carry separate endpoint residues. Appendix A, lines 4496–4540, discusses normality and the possibility of non-normal examples. Any proposed obstruction must specify the branch conventions it uses.
 
 Finally, because the target proposition is Zariski-generic, one exceptional positive \(Z\) cannot refute it. A failure on a nonempty Euclidean-open set of positive matrices would suffice to obstruct every nonempty real Zariski-open \(U_{n,k}\), since such a Euclidean-open set is Zariski dense. No such failure has been found here.
 

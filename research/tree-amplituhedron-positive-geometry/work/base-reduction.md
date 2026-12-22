@@ -4,9 +4,9 @@ This note records deductions for the proposition in [the authoritative problem](
 
 ## Established case
 
-For $k=1$, the image is the projective cyclic polytope with vertices given by the rows of $Z$. Every projective polytope is a positive geometry, including its recursively induced faces. This proves the proposition for every positive $Z$, without a further generic restriction. See [Arkani-Hamed–Bai–Lam, §6.1](../input/arxiv-1703.04541v2/source/positive.tex), especially the subsections on projective and cyclic polytopes.
+For $k=1$, the image is the projective cyclic polytope with vertices given by the rows of $Z$. Every projective polytope is a positive geometry, including its recursively induced faces. This proves the proposition for every positive $Z$, without a further generic restriction. See [Arkani-Hamed–Bai–Lam, §6.1](../input/arxiv-1703.04541v2/README.md), especially the subsections on projective and cyclic polytopes.
 
-For $n=k+4$, positivity says $\det Z>0$. The map $C\mapsto CZ$ is an algebraic automorphism of $\operatorname{Gr}(k,k+4)$, carrying the nonnegative Grassmannian and its full positroid boundary recursion to the amplituhedron. The positive-Grassmannian theorem in [Arkani-Hamed–Bai–Lam, §5.4](../input/arxiv-1703.04541v2/source/positive.tex) therefore proves this family. One can take $U_{k+4,k}=\{\det Z\ne0\}$.
+For $n=k+4$, positivity says $\det Z>0$. The map $C\mapsto CZ$ is an algebraic automorphism of $\operatorname{Gr}(k,k+4)$, carrying the nonnegative Grassmannian and its full positroid boundary recursion to the amplituhedron. The positive-Grassmannian theorem in [Arkani-Hamed–Bai–Lam, §5.4](../input/arxiv-1703.04541v2/README.md) therefore proves this family. One can take $U_{k+4,k}=\{\det Z\ne0\}$.
 
 Neither argument extends to all $k\ge2$, $n\ge k+5$: the amplituhedron map then has positive-dimensional generic fibers on the full Grassmannian.
 

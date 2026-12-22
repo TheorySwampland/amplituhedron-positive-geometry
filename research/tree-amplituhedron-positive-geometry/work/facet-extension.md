@@ -53,7 +53,7 @@ The induced oriented boundary regions on $W$ interior-triangulate the empty set:
 
 To see this locally, take a generic real point of $W$ away from all lower boundary loci and a transverse real two-dimensional slice. The branches $D_i$ are transverse smooth arcs through the origin. The oriented region $S$ is a union of sectors there. Each sector contributes two oriented boundary rays, and their endpoint contributions cancel. This is the elementary boundary-of-boundary identity for the local oriented two-chain. It gives (1) with precisely the orientations induced by the normal-last residue convention.
 
-If no boundary region has a relatively open real part on $W$, all the $\rho_i$ are zero. Otherwise it suffices to check (1) on a dense subset of those real regions. The signed-triangulation theorem of [Arkani-Hamed–Bai–Lam, §3.2 and Appendix B](../input/arxiv-1703.04541v2/source/positive.tex) then gives the rational-form identity
+If no boundary region has a relatively open real part on $W$, all the $\rho_i$ are zero. Otherwise it suffices to check (1) on a dense subset of those real regions. The signed-triangulation theorem of [Arkani-Hamed–Bai–Lam, §3.2 and Appendix B](../input/arxiv-1703.04541v2/README.md) then gives the rational-form identity
 
 \[
 \boxed{\ \sum_i\rho_i=0.\ }

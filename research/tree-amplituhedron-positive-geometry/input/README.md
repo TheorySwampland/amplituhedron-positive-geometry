@@ -3,10 +3,10 @@
 | 输入 | 来源 | 权威性 |
 | --- | --- | --- |
 | [Physics Atlas #6](06-tree-amplituhedron-positive-geometry.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/problems/06-tree-amplituhedron-positive-geometry.md)，提交 `8de03b0` | 本次研究目标的依据 |
-| [*Amplituhedra and origami, II: loop level*](arxiv-2606.03439v2/source/loop_ampl.tex) | [arXiv:2606.03439v2](https://arxiv.org/abs/2606.03439v2) | 参考；题面所引文献；题面未标版本，此为获取时的最新版 |
-| [*The Lagrangian Amplituhedron*](arxiv-2608.28561v1/source/Reflected_Lagrangian.tex) | [arXiv:2608.28561v1](https://arxiv.org/abs/2608.28561v1) | 参考；题面所引文献 |
-| [*Positive Genus Pairs from Amplituhedra*](arxiv-2601.11142v2/source/main.tex) | [arXiv:2601.11142v2](https://arxiv.org/abs/2601.11142v2) | 参考；题面所引文献 |
-| [*Positive Geometries and Canonical Forms*](arxiv-1703.04541v2/source/positive.tex) | [arXiv:1703.04541v2](https://arxiv.org/abs/1703.04541v2) | 参考；题面所引文献；题面未标版本，此为获取时的最新版 |
+| [*Amplituhedra and origami, II: loop level*](arxiv-2606.03439v2/README.md) | [arXiv:2606.03439v2](https://arxiv.org/abs/2606.03439v2) | 参考；题面所引文献；题面未标版本，此为获取时的最新版 |
+| [*The Lagrangian Amplituhedron*](arxiv-2608.28561v1/README.md) | [arXiv:2608.28561v1](https://arxiv.org/abs/2608.28561v1) | 参考；题面所引文献 |
+| [*Positive Genus Pairs from Amplituhedra*](arxiv-2601.11142v2/README.md) | [arXiv:2601.11142v2](https://arxiv.org/abs/2601.11142v2) | 参考；题面所引文献 |
+| [*Positive Geometries and Canonical Forms*](arxiv-1703.04541v2/README.md) | [arXiv:1703.04541v2](https://arxiv.org/abs/1703.04541v2) | 参考；题面所引文献；题面未标版本，此为获取时的最新版 |
 | [*The $m=2$ amplituhedron is a positive geometry*](../work/m2-source/article.tex) | [arXiv:2610.27903v2](https://arxiv.org/abs/2610.27903v2)，Joris Koefler、Dmitrii Pavlov、Rainer Sinn；v2：2026-11-04，首次提交：2026-10-20 | 参考；近期文献，已证明 m=2 情形，不是本题的完整解答 |
 
 * 题面原样保存，仅把相对链接改为来源仓库同一提交的链接。

@@ -96,7 +96,7 @@ This is a theorem about complete regularized first-boundary pairs, not merely co
 
 ## Real admissibility in codimension at least two
 
-[Arkani-Hamed–Bai–Lam, Appendix A](../input/arxiv-1703.04541v2/source/positive.tex) requires a regular closed region with an oriented real-manifold interior. Its recursive boundary components are the **codimension-one** components of the algebraic boundary, with the relative-interior closure convention used above. The divisorial theorem alone does not establish the interior requirement at positive singular target points.
+[Arkani-Hamed–Bai–Lam, Appendix A](../input/arxiv-1703.04541v2/README.md) requires a regular closed region with an oriented real-manifold interior. Its recursive boundary components are the **codimension-one** components of the algebraic boundary, with the relative-interior closure convention used above. The divisorial theorem alone does not establish the interior requirement at positive singular target points.
 
 A convenient minimal sufficient condition is
 
