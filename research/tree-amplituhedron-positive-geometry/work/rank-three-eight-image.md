@@ -79,7 +79,7 @@ For generic $P=Y\cap E$, the condition $P\cap F\ne0$ describes an irreducible fi
 
 ## Residual model 18683
 
-Put $L=L_{12}$, $A=L_{34}$, $B=L_{56}$, $C=L_{78}$ and $E=L_{123456}=L+A+B$. The [nine-dimensional linkage theorem](rank-three-u-closure.md#residual-component-linked-to-x12) gives a reduced complete intersection
+Put $L=L_{12}$, $A=L_{34}$, $B=L_{56}$, $C=L_{78}$ and $E=L_{123456}=L+A+B$. The [nine-dimensional linkage theorem](rank-three-u-closure.md#residual-component-linked-to-x_12) gives a reduced complete intersection
 
 $$
 D_{1256}\cap D_{1234}\cap D_{1278}

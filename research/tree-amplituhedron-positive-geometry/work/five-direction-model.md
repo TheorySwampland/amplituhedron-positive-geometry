@@ -11,7 +11,7 @@ $$
 \qquad \operatorname{rank}C_{345678}\leq2.
 $$
 
-This is ID 19071 in the [closure catalog](rank-three/closure-catalog.json). Its reduced image closure is normal and Gorenstein, of dimension eight. The proof uses geometric linkage with the two nine-dimensional components already established in [the U closure note](rank-three-u-closure.md#residual-component-linked-to-x12).
+This is ID 19071 in the [closure catalog](rank-three/closure-catalog.json). Its reduced image closure is normal and Gorenstein, of dimension eight. The proof uses geometric linkage with the two nine-dimensional components already established in [the U closure note](rank-three-u-closure.md#residual-component-linked-to-x_12).
 
 Put
 

@@ -81,7 +81,7 @@ C'=C+h v^{\mathsf T}A,\qquad v\in\mathbb C^c.
 \tag{7}
 \]
 
-Every maximal source minor is affine in v. Thus all parent nonbasis equations become linear, and the full complex fiber is an affine-linear subspace. Its projective Plücker closure is linear. The no-indeterminacy and target-volume argument from [nine-middle-fiber-admissibility.md](nine-middle-fiber-admissibility.md#plucker-linearity-and-convexity) makes its entire positive fiber a compact convex polytope in a common affine chart.
+Every maximal source minor is affine in v. Thus all parent nonbasis equations become linear, and the full complex fiber is an affine-linear subspace. Its projective Plücker closure is linear. The no-indeterminacy and target-volume argument from [nine-middle-fiber-admissibility.md](nine-middle-fiber-admissibility.md#plücker-linearity-and-convexity) makes its entire positive fiber a compact convex polytope in a common affine chart.
 
 The dimension in (6) is combinatorial on \(\mathcal N\), not a sampled matrix rank. If \(I_a(\mathcal N)\) is its forward cyclic greedy basis, the twist formula gives
 

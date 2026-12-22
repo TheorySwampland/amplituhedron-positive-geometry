@@ -69,7 +69,7 @@ H^d(Q,Q\setminus\{y\})
 
 If F meets the source boundary, it is connected by acyclicity and (2) makes this group zero.
 
-If instead \(y\in\operatorname{Int}_{W(\mathbb R)}Q\), excision identifies the left side with the local top cohomology of \(W(\mathbb R)\). It is nonzero: W is normal, hence \(R_1\), and y is a limit of smooth real d-dimensional points. The latter property follows from the dense birational isomorphism locus and regular closure of Q. The [local top-cohomology lemma](rank-three-u-closure.md#local-top-cohomology-from-r1) proves the required nonvanishing even when y is singular.
+If instead \(y\in\operatorname{Int}_{W(\mathbb R)}Q\), excision identifies the left side with the local top cohomology of \(W(\mathbb R)\). It is nonzero: W is normal, hence \(R_1\), and y is a limit of smooth real d-dimensional points. The latter property follows from the dense birational isomorphism locus and regular closure of Q. The [local top-cohomology lemma](rank-three-u-closure.md#local-top-cohomology-from-r_1) proves the required nonvanishing even when y is singular.
 
 Consequently
 

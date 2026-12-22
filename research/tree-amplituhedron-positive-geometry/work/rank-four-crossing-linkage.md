@@ -205,7 +205,7 @@ $$
 
 Thus its source four-plane contains a nonzero vector supported respectively on $1234$, $1256$, and $1289$. Projection sends each such vector to a nonzero vector, since a full-support kernel cannot be supported on four labels. The image closure $X$ of (1) therefore lies in (12).
 
-The established [source calculation](rank-four-separated-boundary.md#a-first-unsupported-configuration) gives $\dim\Pi=\dim X=13$ and birationality. To choose the correct component of (12), it suffices to show that a generic image does not meet $L_{12}$.
+The established [source calculation](rank-four-separated-boundary.md#the-first-crossing-configuration) gives $\dim\Pi=\dim X=13$ and birationality. To choose the correct component of (12), it suffices to show that a generic image does not meet $L_{12}$.
 
 At a generic source point, write $C_4=tC_3$ with $C_3\ne0$ and $t\ne\kappa_4/\kappa_3$. Also, the line spanned by $C_3$ is independent of the generic three-plane spanned by $C_{56789}$, so together those columns span $\mathbb C^4$. These are nonempty open conditions on the exact source (1).
 
