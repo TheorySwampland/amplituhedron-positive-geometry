@@ -2,7 +2,7 @@
 
 | 输入 | 来源 | 权威性 |
 | --- | --- | --- |
-| [Physics Atlas #6](06-tree-amplituhedron-positive-geometry.md) | [theoretical-physics-research-atlas](https://github.com/yuriever/theoretical-physics-research-atlas/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/problems/06-tree-amplituhedron-positive-geometry.md)，提交 `8de03b0` | 本次研究目标的依据 |
+| [Physics Atlas #6](06-tree-amplituhedron-positive-geometry.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/problems/06-tree-amplituhedron-positive-geometry.md)，提交 `8de03b0` | 本次研究目标的依据 |
 | [*Amplituhedra and origami, II: loop level*](arxiv-2606.03439v2/source/loop_ampl.tex) | [arXiv:2606.03439v2](https://arxiv.org/abs/2606.03439v2) | 参考；题面所引文献；题面未标版本，此为获取时的最新版 |
 | [*The Lagrangian Amplituhedron*](arxiv-2608.28561v1/source/Reflected_Lagrangian.tex) | [arXiv:2608.28561v1](https://arxiv.org/abs/2608.28561v1) | 参考；题面所引文献 |
 | [*Positive Genus Pairs from Amplituhedra*](arxiv-2601.11142v2/source/main.tex) | [arXiv:2601.11142v2](https://arxiv.org/abs/2601.11142v2) | 参考；题面所引文献 |
